@@ -1,34 +1,34 @@
 {
   "layout": 3,
-  "last_run": "2026-11-28 13:08:50",
+  "last_run": "2026-11-28 20:59:10",
   "last_full": "2026-11-28 03:57:22",
   "last_mode": "delta",
-  "date_gte": "2026-11-27 21:57:22",
-  "newest_record_date": "2026-11-28 11:26:24.420681",
+  "date_gte": "2026-11-28 07:08:50",
+  "newest_record_date": "2026-11-28 20:33:16.912482",
   "fetched": {
-    "domain": 42,
+    "domain": 58,
     "url": 0,
     "ip": 0,
     "ip6": 0,
     "ip6net": 0
   },
   "counts": {
-    "domains.txt": 482390,
+    "domains.txt": 482424,
     "urls.txt": 6927,
     "ipv4.txt": 16974,
     "ipv6.txt": 6,
     "ipv6net.txt": 0,
-    "url-list.txt": 506297,
+    "url-list.txt": 506331,
     "domains-from-urls.txt": 3305
   },
   "category_counts": {
-    "categories/domains-BP.txt": 260785,
+    "categories/domains-BP.txt": 260790,
     "categories/domains-CA.txt": 184,
     "categories/domains-MC.txt": 42101,
     "categories/domains-MD.txt": 66798,
     "categories/domains-MI.txt": 197,
     "categories/domains-MU.txt": 759,
-    "categories/domains-PH.txt": 111583,
+    "categories/domains-PH.txt": 111612,
     "categories/ipv4-BP.txt": 106,
     "categories/ipv4-CA.txt": 1054,
     "categories/ipv4-MC.txt": 10590,
@@ -45,7 +45,7 @@
     "categories/urls-PH.txt": 272
   },
   "delta_vs_previous": {
-    "domains_added": 37,
+    "domains_added": 34,
     "domains_removed": 0
   },
   "changed_files": [

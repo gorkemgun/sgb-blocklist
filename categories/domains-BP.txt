@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 260785
-# Last change: 2026-11-28 13:08:50 UTC (sync mode: delta)
+# Records: 260790
+# Last change: 2026-11-28 20:59:10 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -28503,6 +28503,7 @@ arzumindirim444.com
 arzumindirima.com
 arzumindirimal499.com
 arzumindirimkeyfiss.com
+arzumindirimkeyyff.com
 arzumindirimleri.com
 arzumindirimszl.com
 arzumlindirim.com
@@ -99981,6 +99982,7 @@ garantihesabim.com
 garantihii-spromosyonn25bin.com
 garantihiiiiiii-promosyonn25bin.com
 garantihizli-giris.com
+garantihizli.duckdns.org
 garantihizlibasvuru2024.com
 garantihizlibasvurular.com
 garantihizlibasvurular2024.com
@@ -162038,6 +162040,7 @@ mhrsrandevuekranlarimizdirr.duckdns.org
 mhrsrandevuhekim.duckdns.org
 mhrsrandevulari.com
 mhrsrandevularinizbasladi.duckdns.org
+mhrsrandevum-enabiz.online
 mhrsrandevum.net
 mhrsrandevumtr.com
 mhrsrandevumuolustur.site
@@ -174855,6 +174858,7 @@ online-sorgulamalariniz-bu-ekrandan.site
 online-sorgulamamobil-portal.tk
 online-sorguservisi2025.my
 online-sorguve-aktarmaekrani.sbs
+online-sozlesme.odeme-birim-10.sbs
 online-sozlesme.servisinguvenli-45.sbs
 online-sponsor-web-tr.click
 online-sponsor-web-tr.rest
@@ -184189,6 +184193,7 @@ pazarama.indirimsepetinde.com
 pazarama.islemkanali.com
 pazarama.kargohizi.com
 pazarama.kargoilesiparis.com
+pazarama.kargomhizlikapimda.com
 pazarama.magazamda-ilanim.com
 pazarama.odeme-onay-1281.com
 pazarama.odeme-onay-1293.com

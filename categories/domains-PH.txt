@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 111583
-# Last change: 2026-11-28 13:08:50 UTC (sync mode: delta)
+# Records: 111612
+# Last change: 2026-11-28 20:59:10 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -237,6 +237,7 @@
 101-de-ramazana-ozel-kampanya.sepete-ekle-mobilde-store-tr.cfd
 101-de-sadece-online-ozel-extra-mobil-indirimleri-shop-tr.plus
 101-eozel.xyz
+101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-tr.bilcep.online
@@ -253,6 +254,7 @@
 101-extra-mobil-alisveris-mobil.trendextracep.online
 101-extra-mobil-bugune-ozel-indirim-sepeti-cepte-alisveris-tr.bilgicep-tr.online
 101-extra-mobil-bugune-ozel-indirimli-alisveris-bilgi-cep-tr.birsepet-tr.site
+101-extra-mobil-bugune-ozel-online-tr.alisversinde.top
 101-extra-mobil-indirimli-urunler-sadece-bugune-ozel-tr.hemenkap.online
 101-extra-mobil-online-alisveris-ozel-shop-urun-bilgileri-tr.bilgim-tr.site
 101-extra-mobil-online-alisveris-ozel-shop-urun-bilgileri-tr.shops-bilgilendirme.online
@@ -355,6 +357,7 @@
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.marketsepeti.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.sepetra-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-sepet-tr.max-shop-tr.online
+101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
 101-extra-sadece-bugune-ozel-mobil-firsat-indirimleri-tr.trendceps.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-tr.eticaret-mobil.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
@@ -403,6 +406,7 @@
 101-extra-sadece-online-ozel-indirimli-alisveris-sepette-mobil.sepetss-tr.online
 101-extra-sadece-online-ozel-mobil-alisveris-indirimleri-sepete.ekle-tr.online
 101-extra-sadece-online-ozel-mobil-indirim-sepeti-tr.services
+101-extra-sadece-online-ozel-mobil-tr.shopinger.top
 101-extra-sadece-online-ozel-shop-urun-bilgileri-alisveris.bilgiselshopier.site
 101-extra-sadece-online-sepet-ozel-indirim-shop-mobilde-tr.cepsel-tr.online
 101-extra-sepette-indirim-sadece-bugune-ozel-tr.getshop-tr.online
@@ -432,6 +436,7 @@
 101-mobil-extra-sadece-bugune-ozel-alisveris-sepeti-tr.ser99854.site
 101-mobil-extra-sadece-bugune-ozel-alisveris-sepetinde.extrabuy.online
 101-mobil-extra-sadece-bugune-ozel-alisveris-tr.e-sepets.online
+101-mobil-extra-sadece-bugune-ozel-alisveris-tr.trendde.top
 101-mobil-extra-sadece-bugune-ozel-alisverisde-tr.shopnot.online
 101-mobil-extra-sadece-bugune-ozel-asveris-indirimleri-tr.e-shopta-mobils-tr.online
 101-mobil-extra-sadece-bugune-ozel-indirim-online-alisverisde.mix-shop.online
@@ -549,6 +554,7 @@
 101hizlimarketleri.online
 101hizlisepet.online
 101hizmeti-17temmuz.xyz
+101homenst.duckdns.org
 101indirim.com
 101indirimisakinkairma.com.tr
 101indirimli-market-kerem.xyz
@@ -2449,6 +2455,7 @@
 4566576544575463534.com.tr
 45685153456431.duckdns.org
 45754685678431.cloud
+4582754752578545.duckdns.org
 4615265236523.xyz
 46164sdnsdsmsdnsds.com
 462423534543654.cloud
@@ -3114,9 +3121,11 @@
 77yilkampanya.org
 78-7-7-1-1.com
 7806d4cf9366-endpoint.com
+781411452414559.duckdns.org
 78214752145185.duckdns.org
 78245245625325632565525.duckdns.org
 783521-coinbase.com
+7847468445484858814.duckdns.org
 7851254545411.sbs
 7851664.site
 78545215242.duckdns.org
@@ -10407,6 +10416,7 @@ asvdjkasnvkdasxzcsd.com
 asvfdzxvm.art
 asvurularolsuntoki.com
 asxasx.dravencia.sbs
+asxcasdcsdacxczvte.com.tr
 asxqx.com
 asxxx.dravencia.sbs
 asy-3.any-daky.icu
@@ -12500,6 +12510,7 @@ basvur.acikdeniz.denizbank.4-231-237-0.plesk.page
 basvur.ailevegenclik.bugatechnic.com
 basvur.ailevegenclik.sedesa.com.tr
 basvur.app
+basvur.cepteteb-online.com
 basvur.girisiniyap.online
 basvur.indirimlistanbulrehber.com
 basvur.kredi-merkezi.com
@@ -12722,6 +12733,7 @@ basvurularv2.denizozelonatektiky.209-38-246-220.plesk.page
 basvurularyap150aile.com
 basvurum-online.net
 basvurum-tk.online
+basvurum.cepteteb-online.com
 basvurum.icu
 basvurum.tk
 basvurumburda.click
@@ -12743,6 +12755,7 @@ basvurumtokiiimilkimevim61.xyz
 basvurumworldactivasyonsorgu.run.place
 basvurunanindadeniz.info
 basvurunbncntrguncel.online
+basvurunceptesimdi156412.sbs
 basvurunda-onay-tr.xyz
 basvurunfirsatibasvurunfirsatikatilimiexrojke.net
 basvurunguvendedenizfast.xyz
@@ -13765,6 +13778,7 @@ belzonnfenmir.com
 bembury.com
 bemcel.com
 bementlaw.ncclouds.com
+benaxceace.giize.com
 benbilekendimibitiremiyorum.click
 bencalsyrmhrsrndvlrdan.shop
 bencalsyrmhrsrndvlrdan.xyz
@@ -37464,6 +37478,7 @@ flash1nd1rmlersburdas1md1.com
 flash7haber.club
 flashaber.club
 flashaber.online
+flashbasvurugiris12352343.sbs
 flashbasvurugiris451203.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
@@ -47029,6 +47044,7 @@ hizlirndvun-8eb785444fb9.herokuapp.com
 hizlirndvun5-5f8728ae8641.herokuapp.com
 hizlirndvun50-a32bbc2f96f8.herokuapp.com
 hizlirndvun51-dca210ea066b.herokuapp.com
+hizlirnvdu.duckdns.org
 hizliservis-35bca7801b37.herokuapp.com
 hizlisevilenkampanyalarsizlerle.com.tr
 hizlisevilenkampanyalarsizlerle.xyz
@@ -55606,6 +55622,7 @@ kargolarinizibizdenc.info
 kargomgelsn.com
 kargomgelsn.com.tr
 kargomhizli.com
+kargomhizlikapimda.com
 kargomng.sa.com
 kargonline.net
 kargonumara.com.tr
@@ -57432,6 +57449,7 @@ koaliuehudrt.sbs
 koalveint.store
 koalyalisveris.com
 koapaketleme.com
+koaskocnawokcsads.ooguy.com
 kobelix.store
 kobi-destekbilgilendirme.com
 kobi-destekmerkezi.com
@@ -63810,6 +63828,7 @@ merricakbank.com
 merrilswoler.life
 mersiniyilikor.net
 mersinturktelekom.com
+merso070401.site
 mert-basaran.com
 mertdanisma321.duckdns.org
 mertenemege.online
@@ -63875,6 +63894,7 @@ meta.user-support-business.cfd
 metaamsklogn.webflow.io
 metaappealform.org
 metabbvreklam.shop
+metabingundyiz.cfd
 metabluebadgecenter.com
 metabolicbenevolence.top
 metabolicpoised.top
@@ -64222,6 +64242,7 @@ mhrndvuilebsladi.cfd
 mhrndvumhsglk.cfd
 mhrnmslrdnmzsaniz.mooo.com
 mhrnsndvlrmnazsd.giize.com
+mhrnvdusgklabsla.cfd
 mhroasppnl.shop
 mhrr.tsdfyldrm.site
 mhrrnvdmhstne.net
@@ -66326,6 +66347,7 @@ muhammercevik.arabamuayenesi.xyz
 muhasebeler.club
 muhasebemizitutacakyokmu3.cfd
 muheydibturizm.com
+muhnhakrnsa.theworkpc.com
 muhorese.lol
 muhteremgez.com
 muhtesem-kasim-firsatlari-sahane.com.tr
@@ -66538,6 +66560,7 @@ mutlubozum.org
 mutluburs.com
 mutluemeklilik.com
 mutluevim.click
+mutluevmutluaile.mobile
 mutlugunlerguzelhediyelerbnteknoloji.com
 mutluistanbul.net
 mutlukalplerle.com
@@ -70116,6 +70139,7 @@ odeklyvery-gyy.net
 odelnhgssmd.cfd
 odem3h1zmetleri-101d.duckdns.org
 odem3h1zmetleri101d.duckdns.org
+odeme-birim-10.sbs
 odeme-get-param-guvende.tk
 odeme-guvende-e-hizmetler.com.tr
 odeme-ilanim-48774.com
@@ -70888,6 +70912,7 @@ online-basvuru-sayfasi-davet.ml
 online-basvuru.xyz
 online-bilgisi.online
 online-bireysel-hizmetlerimiz.com
+online-cep-teb-giris.my-homeip.de
 online-ceptelefon-elektronik-paramguvende-pro-sahibinden.com
 online-cepteteb.myonlineportal.de
 online-ceptetebde.my-homeip.de
@@ -71991,6 +72016,7 @@ osertsamersx.net
 oseucsddi.cfd
 osheman45.sambal.web.id
 oshikaplan.giize.com
+osinigamiyor.cfd
 osintpanel.xyz
 osixmals.com
 oskeyconnect.com
@@ -75561,6 +75587,7 @@ pninhesdiyedibesinciyil.com
 pnliineaktuel.com
 po-bahrain-bh.top
 po.vatangate.com
+poadvewxca.giize.com
 poadvnave.giize.com
 poc4b1sdftrecvbnfew89.pro
 pochoirs-a-imprimer.info
@@ -87620,6 +87647,7 @@ sistemlerdenol.duckdns.org
 sistemli.biz.tr
 sistemlogin356ds.servecounterstrike.com
 sistemonay-event.net
+sistemqnbiades.duckdns.org
 sistemsorgu.com
 sisterembark.top
 sistmhzmlrtlerin.net
@@ -97891,6 +97919,7 @@ trendyoldogalurun.com
 trendyoldolap.net
 trendyoleda.com
 trendyolefsaneindirim.com
+trendyolexpress.cc
 trendyolexpress.online
 trendyolexpresss.com
 trendyolexpresss.otoelektronik.fun
