@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 111641
-# Last change: 2026-11-29 10:33:25 UTC (sync mode: full)
+# Records: 111653
+# Last change: 2026-11-29 19:21:24 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -378,6 +378,7 @@
 101-extra-sadece-bugune-ozel-online-alisveris-mobil-sepeti-tr.kisalt085.online
 101-extra-sadece-bugune-ozel-online-alisveris-sepeti-tr.bur90807.site
 101-extra-sadece-bugune-ozel-online-alisveris-shop-tr.expres-tr.online
+101-extra-sadece-bugune-ozel-online-cepte-tr.trendboxtr.online
 101-extra-sadece-bugune-ozel-online-indirim-alisveris-sepette.expert-shop.online
 101-extra-sadece-bugune-ozel-online-indirim-sepeti-tr.shopstr.online
 101-extra-sadece-bugune-ozel-online-mobil-shop-indirimleri-tr.alisveriscepte.online
@@ -1230,6 +1231,7 @@
 182iletisim.xyz
 182internet.com
 182lrdnbrdarvdbk.store
+182onlinealo.sbs
 182onlinee.com
 182websp.com
 182webstt.lat
@@ -42941,6 +42943,7 @@ guvenli-secures-s-paramweb.website
 guvenli-sepet.com.tr
 guvenli-sepette.com
 guvenli-tamamla.com
+guvenli-teslim.com
 guvenli-ticaret.com.tr
 guvenli-ticaretin.com.tr
 guvenli-tr.online
@@ -49869,6 +49872,7 @@ ilk-evim-basvurum.vercel.app
 ilk-evim-gov-tr.vercel.app
 ilk-evini-aldin.sbs
 ilk0.xyz
+ilkadim.digital
 ilkadimfirsatlariyaninda.online
 ilkangroup.pw
 ilkarabambasvur.com
@@ -62926,6 +62930,7 @@ mavijeanes.com
 mavijeans.top
 mavikadinyayincilik.com
 mavikampanyalarsizerle.shop
+mavikent.digital
 mavikod.org
 mavimall.top
 mavimsiqortam.com.tr
@@ -70924,6 +70929,8 @@ online-alimlariniz.com.tr
 online-alisveris-sahibinden.com
 online-alisveris-sepetim.com
 online-alisveris-sepetimiz.com
+online-alisveris-tr.alisverisburada.top
+online-alisveris-tr.cebindevar.top
 online-alisveris-tr.sa.com
 online-alisveris.sa.com
 online-alisverisim.net
@@ -87372,6 +87379,7 @@ simdilik-ucuzluk-dolusu-yeniden-geldi.com
 simdilikgelenlerburada.com
 simdimobile-ozelmobilkampanyasi-icintikla.tech
 simdiogrenkm.com
+simdiotokirala.com
 simdipazartesitestereindirimi.xyz
 simdisepette.com
 simdisiparsver.click
@@ -99932,6 +99940,7 @@ tvtrksevmsd.net
 tvtrksjer.shop
 tvtrksjwer.shop
 tvtrkslerdenrvd.duckdns.org
+tvtrkslerdenrvdalhmn.com
 tvtrksnrhzsdme.store
 tvtrkssca.click
 tvtrksswtca.click
@@ -103457,6 +103466,7 @@ visitsolitary.top
 viskand.com
 viskorpin.com
 visorente.com
+vistacarfilo.com.tr
 vistomi.com
 vistvib.com
 visualartsdesignhome.com
@@ -109885,6 +109895,7 @@ yereltarimkoop1.online
 yereltarimkoperatifurunleri.online
 yerenekeneme.net
 yerenemederkeler.online
+yerfilo.com
 yerindenbirryuklerim.sg-host.com
 yerindolmuyorasla.click
 yerkalenec.lol
@@ -110330,6 +110341,7 @@ yolculuk.obilet-tr.uk
 yolcum360.autos
 yolcum360.cfd
 yolcum360.click
+yolcum360.com
 yolcum360.digital
 yolcum360.fun
 yolcum360.homes
