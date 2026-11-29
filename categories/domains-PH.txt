@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 111631
-# Last change: 2026-11-29 02:11:31 UTC (sync mode: delta)
+# Records: 111641
+# Last change: 2026-11-29 10:33:25 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -2631,6 +2631,7 @@
 51521124235.com
 515555456465.cloud
 515add09.hwqwwrh.com.cn
+516867200712.cloud
 5169426237609.cloud
 518256-coinbase.com
 51w7fww.cn
@@ -6578,6 +6579,7 @@ akdkmfkfm.bnlnl.net
 akdmdyqwhbxinxsfarqq.com
 akduyuru.tr.gg
 akduyuruu.net
+akeepleiadfavus.top
 akefsmblsbbe.duckdns.org
 akfirsatim3subat.online
 akfr2024kmpfsaafs.shop
@@ -36369,6 +36371,7 @@ ffgsrj.top
 ffhomestlerses.com
 ffmekh.top
 ffnhbu.buzz
+ffokncoats2c.gleeze.com
 fftlfflglyn.shop
 fftllflglyn.shop
 fftsxxx.top
@@ -51139,6 +51142,7 @@ infosync.top
 infosysdata.store
 infosystem5234.world
 infotelegram.org
+infotrsk.casa
 infoupdatefebruary.com
 infoview.online
 infoviewerdata.com
@@ -57537,6 +57541,7 @@ koctupras.com
 kocturkiyesigorta.com.tr
 kocyaninda.com
 kodekso.de
+kodoacnaktnase.mywire.org
 koduplay.com
 koefes.cc.cd
 koeln-gastro.co
@@ -58151,6 +58156,7 @@ kripto.btcturk-ltc.com
 kripto.btcturktogg.com
 kripto.xn--bctrk-gva76e.com
 kriptobagis.com
+kriptoetkinlik.online
 kriptogelecek.top
 kriptogundem.top
 kriptoplus.online
@@ -91364,6 +91370,7 @@ subeinf.com
 subeingbasvurusiradan.com
 subekredionayapimda.co.vu
 subekuveytonline.hayatbirdahagelmez.com
+subem.cepteteb-online.com
 subemdegerlendirmedeniz.xyz
 subemdunya.com
 subemiz-garanti.myonlineportal.eu
@@ -93434,9 +93441,11 @@ tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
 tarmkoopmarket-onl.blogdns.com
 tarmkoopmarksonlinea.cechire.com
+tarmkoopmarksonlineqq.dyndns.tv
 tarmkoparmatifmarket.blogdns.com
 tarmkoperatif.blogdns.com
 tarmkopermarket.blogdns.com
+tarmkpmarkonlin.blogdns.com
 tarmlkbayi.net
 tarmlkbayim.net
 tarmrrpzr.net
@@ -97118,6 +97127,7 @@ tr.alwayspower.site
 tr.alwayspwr.xyz
 tr.batin.org
 tr.blaze-mobiles.com
+tr.cepteteb-online.com
 tr.ealopttg0v.com
 tr.ganadineroextra.club
 tr.ganadineroextra.site
