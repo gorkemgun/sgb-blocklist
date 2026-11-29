@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 111612
-# Last change: 2026-11-28 20:59:10 UTC (sync mode: delta)
+# Records: 111631
+# Last change: 2026-11-29 02:11:31 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -238,7 +238,9 @@
 101-de-sadece-online-ozel-extra-mobil-indirimleri-shop-tr.plus
 101-eozel.xyz
 101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
+101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
+101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-tr.bilcep.online
 101-extra-bugune-ozel-indirim-alisveris-sepeti-cepte-shop-tr.indirimde-biz-tr.online
@@ -307,6 +309,7 @@
 101-extra-online-alisveris-sadece-bugun-indirim.cepselci.site
 101-extra-online-bugune-ozel-mobil-indirim-sepeti-tr.trend-burada-tr.online
 101-extra-online-bugune-ozel-sepette-indirim-asliveris-cep-tr.sepetteal.online
+101-extra-online-mobil-alisveris-indirimi-tr.boy040563.site
 101-extra-online-mobil-sadece-bugune-ozel-firsatlar.online-trend.online
 101-extra-online-ozel-alisveris-indirim-tr.alisveris.top
 101-extra-online-ozel-firsatlar-mobil-sepet-tr.bilgi-ver.online
@@ -358,6 +361,7 @@
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.sepetra-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-sepet-tr.max-shop-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
+101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-firsat-indirimleri-tr.trendceps.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-tr.eticaret-mobil.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-trend.websepet-tr.online
@@ -421,6 +425,9 @@
 101-kasimozel.com.tr
 101-klimaozel.com.tr
 101-kstra.s3.eu-north-1.amazonaws.com
+101-mobil-alisveris-online-tr.kasim-ozel.online
+101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
+101-mobil-alisvers-online-ozel-tr.sponsorda.online
 101-mobil-bugune-ozel-alisveris-sepeti-indirim-mobilde-tr.sepetimde.online
 101-mobil-bugune-ozel-extra-indiriml.shopping-tr.online
 101-mobil-bugune-ozel-indirim-sadece-online-alisveris-tr.extramarket.online
@@ -2975,6 +2982,7 @@
 6to.safeswim.cfd
 6u60u3z.cn
 6v0cfc0.cn
+6xentavexoriontechnologies.cyou
 6xq.app
 6year85201.cloud
 6years031254.cloud
@@ -3735,6 +3743,7 @@ a-visfilo.xyz
 a-vmgunlukleri1brda0firsat-1.com
 a.101-eylulurunleri.net
 a.101-pazaronlne.com
+a.101can-firstgecekasim.org
 a.101kapida.com
 a.101marketuyguns.com
 a.101rmarketuygun.com
@@ -11724,6 +11733,7 @@ b-menkuldeger.com
 b-nance.com
 b-paribu.com
 b-technogift.online
+b.101-kasimgece29w.org
 b.coinbase-com.info
 b.i761bd.coinbase-com.info
 b.pro-center.my.id
@@ -18830,6 +18840,7 @@ cakespot.top
 caketranquility.top
 cakevent.top
 caksirpanel.online
+calarsaat.best
 calarsaat.casa
 calarsaat.click
 calciumgarlic.top
@@ -20303,6 +20314,7 @@ cexaca1409.site
 ceydacicek.com
 ceyhunturizm.com
 ceyizlife.com
+cez0624.site
 ceza-bilgilendirme.com
 cezaadli.org
 cezaavukatburo.com
@@ -25806,6 +25818,7 @@ cuvebureau.top
 cuxmamrkt67.com
 cuyanaturkey.com
 cuyhufettesedere.lat
+cuz0405.site
 cuzdan-aks.online
 cuzdan-noktasi.online
 cuzdandesteksorgulamasayfasi.line.pm
@@ -30989,6 +31002,7 @@ e-sosyal.org
 e-sosyaldestekpandemiuygulamasigvtr.com
 e-sozlesme.kurumsal-online-islem.com
 e-sube-teb-com-tr.my-homeip.de
+e-sube.cepteteb-online.com
 e-sube.coin-tr.net
 e-sube.hdfportfoy.com
 e-sube.hedefborsa.com
@@ -34078,6 +34092,7 @@ esube-teb.my-homeip.de
 esube-teraportfoy.com
 esube-vaktdgtal-subemiz.xyz
 esube.bmd-grup.com
+esube.cepteteb-online.com
 esube.fbreferans.com
 esube.hdfportfoy.com
 esube.hedeffon.com
@@ -36284,6 +36299,7 @@ fentrax.sbs
 fentris.org
 fentrov.best
 fenulqora.com
+fenvatru.cfd
 fenzor.com
 fepake.com
 fepkmv.top
@@ -37478,6 +37494,7 @@ flash1nd1rmlersburdas1md1.com
 flash7haber.club
 flashaber.club
 flashaber.online
+flashbasvurugiris11653343.sbs
 flashbasvurugiris12352343.sbs
 flashbasvurugiris451203.sbs
 flashbasvurular1254356.sbs
@@ -78995,6 +79012,7 @@ queueassimilate.top
 queuesuccess.site
 quexteam.com.tr
 qugjmg.top
+quia-voluptatibus-magnam.top
 quibraxalize.store
 quiceb.com
 quick-conn.shop
@@ -97858,6 +97876,7 @@ trendyol.my
 trendyol.one
 trendyol.online-store.top
 trendyol.services
+trendyol.sizin-sepette.com.tr
 trendyol.space
 trendyol.store-vip.buzz
 trendyol.store-vip.top
