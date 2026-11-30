@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 111653
-# Last change: 2026-11-29 19:21:24 UTC (sync mode: delta)
+# Records: 111684
+# Last change: 2026-11-30 01:58:18 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -195,6 +195,7 @@
 100yildenizgemesikutlamasi.xyz
 100yilkampanyalllllarfirsatlllariii.com
 101-28temmuz.org
+101-29kasimdaonir.org
 101-29temmuzcdr.art
 101-29temmuzcrk.net
 101-29temmuzgece.com
@@ -3012,6 +3013,7 @@
 7112585.com
 7112589.com
 7126115.xyz
+71266016236.cloud
 716295.xyz
 7177465465464.site
 71777546.cloud
@@ -3047,6 +3049,7 @@
 72957-coinbase.com
 72985-coinbase.com
 72t.shop
+73001652845.cloud
 7332531125547.buzz
 737166.sbs
 74-234-232-187.plesk.page
@@ -13593,6 +13596,7 @@ bedavasorgu.site
 bedavasorgu2026.online
 bedavasorgu2026.site
 bedavasorgula.com
+bedavasorgunzq2026.click
 bedavasorgupaneli.xyz
 bedavasorgupaneliniz.site
 bedavatelegramsorgu.click
@@ -15077,6 +15081,7 @@ biotechnologycurfew.top
 bioynegligence.top
 bipaliidae.com
 bir-bile-bilsen.com.tr
+bir074.site
 birakbenikazanayim.net
 birakilmayan-sozlerin-ardindan-gelenler.top
 biralanabirharikaekmekveriyorum.space
@@ -15153,6 +15158,7 @@ bireysel-ziraatfestivalkredi.net
 bireysel.acillsigorrta.site
 bireysel.mobildeniz.basvur.3-77-235-143.plesk.page
 bireysel.my-homeip.net
+bireysel.top
 bireyselbasvurdenizbank.74-235-34-0.plesk.page
 bireyselbasvuru.link
 bireyselbasvurukampanyasibance.tech
@@ -18152,6 +18158,7 @@ bunun-iicin-variz.shop
 bunusendegormelisin.sbs
 buphkahapsa.net
 buqegoi.info
+bur031.site
 burada-her-sey-zamaninda.com
 burada-kamp-stkeflise-aldin-aldsn.net
 burada-nisan.biz.tr
@@ -19934,6 +19941,7 @@ cebr-ly-fonsi.myonlineportal.ch
 cebteb-emekli-kampanya.my-homeip.de
 cebteteb-ayricalik.my-homeip.de
 cebteteb-emeklimize.my-homeip.de
+cebteteb-online-com.my-homeip.de
 cebteteb.my-homeip.de
 cebtetebde-ayricaliklar.my-homeip.de
 cebtetebli.myonlineportal.at
@@ -20137,6 +20145,7 @@ cepsube.misecure.com
 cepsube.netlify.app
 cepsubelerim.com
 cepsubem.com.tr
+cepsvar.online
 ceptb.my-homeip.de
 cepte-bilgisel.online
 cepte-eylul.com.tr
@@ -32777,6 +32786,7 @@ emeeramaontinwrldecp.com
 emek3d.xyz
 emekklibasvur.com
 emekklibasvuru.com
+emekli-cepteb.ddns.net
 emekli-cepteteb.my-homeip.de
 emekli-garanti.my-homeip.de
 emekli-ozel-kampanya.online
@@ -37502,6 +37512,7 @@ flashaber.online
 flashbasvurugiris11653343.sbs
 flashbasvurugiris12352343.sbs
 flashbasvurugiris451203.sbs
+flashbasvurugiris543453.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
 flashbasvurularincepte1546322.sbs
@@ -41863,6 +41874,7 @@ gratefulinfringement.top
 gratefulpeninsula.top
 gratificationclaw.top
 gratificationwarfare.top
+gratigir.s.gy
 gratis-i.from-ar.com
 gratis-j.dynuddns.com
 gratis-kariyer.com
@@ -41944,6 +41956,7 @@ gratitudegauge.top
 gratitudeinterrogation.top
 gratls.co
 gratls.store
+gratlsyilbasi.dpdns.org
 grattis.dyndns-at-work.com
 grattis.myvnc.com
 grauiuiuy.top
@@ -47334,6 +47347,7 @@ hmeensin-snouc.net
 hmeetstlrerasl.top
 hmendstekodemesbsvrruuyps.online
 hmendstekodemesbsvruyap.online
+hmenlanlat.net
 hmenlnkarsan.net
 hmhwoc.top
 hminislmeonkt.com
@@ -50240,6 +50254,7 @@ imsak-vakiflari.site
 imsak-yardmi.site
 imsakvakfi.site
 imskavakfi.site
+imthebestimthegod.app
 imthenightmareyounamed.sbs
 imtsiz-internet-net.blogspot.com
 imxnib.top
@@ -51417,6 +51432,7 @@ instagirisyap.tk
 instagraam.com.tr
 instagram-accaund.com
 instagram-business-copyright.ml
+instagram-clone-kappa-peach.vercel.app
 instagram-clone-sigma-seven.vercel.app
 instagram-com.info
 instagram-confirmation.tk
@@ -51472,6 +51488,7 @@ instagramprofilziyareti.paribudankazanclar.com
 instagramra.netlify.app
 instagramraffleawards.gq
 instagramsign-in.cf
+instagramsorgupaneli.click
 instagramsupport-centre.com
 instagramsupport.net
 instagramsupprtt.ml
@@ -63771,6 +63788,7 @@ merkezbelediyeislemi.net
 merkezbolgesi.com
 merkezcicek.com
 merkezcicekci.com
+merkezcicekcilik.com
 merkezcicekcilik.site
 merkezdekayit.abrdns.com
 merkezdenguncel.abrdns.com
@@ -65718,6 +65736,7 @@ moneyincome.online
 moneyincorporate.top
 moneyix.net
 moneymoneycheesx.click
+moneyneversleeper.com
 moneywink.top
 monicaperales.com
 monitoramentopacote.online
@@ -66139,6 +66158,7 @@ mshotel-reservation.com
 msiparisinizi-tamamla.com
 msk-concert.com
 mskhksmkrltkrmrmmm.com
+mskoanctras.theworkpc.com
 msoaq.buzz
 msofficesign.com
 msonlinecenter.com
@@ -68288,6 +68308,7 @@ nimbusgoods.store
 nimbustrail.space
 nimc.cf
 nimetbalikci1-193f7d85c066.herokuapp.com
+nimetcicekcilik.com
 nimetistanbul.net
 nimifer.com
 nimmirrsolva.com
@@ -70491,6 +70512,7 @@ ojsu.cn
 ojvctx.help
 ojxmznj.cn
 ok09985.site
+okacmntanesa.mywire.org
 okadarbasvrduksenkaldnbtek.info
 okadarkolaydegilbu.net
 okaidisoldes.online
@@ -74280,6 +74302,7 @@ payfx-tr.com
 paygate-way.com
 paygenyx.com
 payguvenlesahlblnden.com.ru
+payhoppa-odeme-vedza.it.com
 payislemmerkezleri.com
 payitahtxchecker.xyz
 payjest.com
@@ -81651,6 +81674,7 @@ rndvuhzlalsmd.com
 rndvuhzlmisnce.cfd
 rndvuilesglklamh.cfd
 rndvulrhzlica.cfd
+rndvumhsglkmhrnvdu.cfd
 rndvumrs.cfd
 rndvunuzuayirin.com
 rndvunv.net
@@ -89142,6 +89166,7 @@ sorgu.wtf
 sorgu.xyz
 sorgu1.site
 sorgu3131.click
+sorgu3156.click
 sorgu3169.site
 sorguadalet.org
 sorguadli.org
@@ -96951,6 +96976,7 @@ tr-bota.online
 tr-braun.org
 tr-btcturkkripto.com
 tr-budget.com.tr
+tr-cepte.my-homeip.de
 tr-dc.com
 tr-de-net.website
 tr-devasakampanya-hizmetinizde.cloud
@@ -99932,6 +99958,7 @@ tvtrkmafylari.duckdns.org
 tvtrkmrndvu.net
 tvtrkmtv.net
 tvtrkogren.org
+tvtrkrndvu.co
 tvtrkrnvdmlrm.com
 tvtrksals.xyz
 tvtrksalyal.xyz
@@ -100396,6 +100423,7 @@ uksiqorta.com.tr
 uksiqorta.xyz
 uktservice.sa.com
 ukzisrgh.cfd
+ulahayattt.click
 ulamaotrpastkslameoalsmgatadarasc.net
 ulamkipoint.site
 ulandunya.sbs
@@ -105185,6 +105213,7 @@ websecureoutlook.glitch.me
 webserver-yaduytwb-reallverbal.4everland.app
 webshield.sbs
 websibirbiri.shop
+websimdi-alisveriskapinda.sbs
 websis-avbilgi.info
 websiskgm-webtr.com
 websismerkez-kgm.com
@@ -108410,6 +108439,7 @@ xn--hotiayakkab-p9a38g.com
 xn--hsabaeidsgatbrd-c6c.app
 xn--hsaidtapapp-xgc.app
 xn--hsfgglbrdiagsdtr-fpb18s.app
+xn--hsvlbjkedvshjoklejisasvlnkdlo-tqfl.xyz
 xn--htbt-3oa0a.com
 xn--hukukcezas-6ub.org
 xn--hvalimanikralam-hlc.com.tr
@@ -111050,6 +111080,7 @@ zelus-checker.cfd
 zelus.icu
 zeluspanel.art
 zeluspanel.online
+zeluspanelveriyoruz.click
 zelvanto.xyz
 zelvio.cfd
 zelvorrry.com
