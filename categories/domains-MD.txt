@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66798
-# Last change: 2026-11-27 22:02:18 UTC (sync mode: delta)
+# Records: 66806
+# Last change: 2026-12-02 17:29:51 UTC (sync mode: full)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -9510,6 +9510,7 @@ alibabasecuresd.duckdns.org
 alibabash.ddns.net
 alibristolphotography.com
 alidawspdx.duckdns.org
+alidown3.com
 aliduos.zapto.org
 aliegro-pl-konto-logowanie.duckdns.org
 aliens5.pw
@@ -16896,6 +16897,7 @@ claude-desk-code.com
 claude.update-version.com
 claudescript.top
 claudetoumas.ddns.net
+claudflares.com
 claudfront.net
 claudia7363.ddns.net
 clavedinamica.duckdns.org
@@ -24707,6 +24709,7 @@ finsolutions.top
 fiordmoss.ddns.net
 fiowoxdiukroado.ddns.net
 fipaime.com
+firano.site
 firariyiz.pro
 fire-h.xyz
 firebase.e-wl.com
@@ -36052,6 +36055,7 @@ linkerservice2upgrades.review
 linkerservice2upgrading.download
 linkerservice2upgrading.review
 linkerservice2upgrading.win
+linkforge.cc
 linkgrubbokep.duckdns.org
 linkgrubjoin.duckdns.org
 linkhr.ddns.net
@@ -48342,6 +48346,7 @@ rawdagger.top
 rawman.ddns.net
 rawmrk.com
 rawya308.ddns.net
+raxeni.site
 raxlop17.ddns.net
 rayan312.zapto.org
 raydonx-25446.portmap.host
@@ -50390,6 +50395,7 @@ saitis.eu
 saizw03w.duckdns.org
 sajdaazhari2801.hopto.org
 sajouu.ddns.net
+sajrtjcd.xyz
 saka-sozluk.xyz
 sakairesources.ug.edu.gh
 sakira.3utilities.com
@@ -50627,6 +50633,7 @@ sblcxv.hopto.org
 sblkx.hopto.org
 sblloo.hopto.org
 sblpam.zapto.org
+sbm-police.com
 sbmrmfk238q4wly0kj76y01.ddns.net
 sbmsa.wiki
 sbmve4obatevyv7ts2mn5da.ddns.net
@@ -66277,6 +66284,7 @@ ziwaw0.duckdns.org
 zizoozake.zapto.org
 zj0rlxl.duckdns.org
 zj31ptwl6.duckdns.org
+zj410wtg7.apkdown1.lol
 zjav.us
 zjdlulwgfq.duckdns.org
 zjhtgypvvjlv.net
