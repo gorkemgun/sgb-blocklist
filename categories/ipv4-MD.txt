@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - IPv4 address - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=ip&desc=MD
-# Records: 480
-# Last change: 2026-12-02 17:29:51 UTC (sync mode: full)
+# Records: 483
+# Last change: 2026-12-03 19:34:47 UTC (sync mode: full)
 2.21.7.180
 2.56.59.123
 2.57.122.15
@@ -15,6 +15,7 @@
 5.189.132.254
 7.104.158.133
 8.209.98.246
+8.210.20.147
 11.239.113.99
 13.66.247.137
 23.95.132.48
@@ -107,6 +108,8 @@
 46.183.221.104
 47.52.158.74
 47.96.15.13
+47.238.130.37
+47.239.64.37
 47.254.192.19
 49.12.104.241
 49.51.11.243
