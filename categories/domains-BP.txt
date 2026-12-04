@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 260951
-# Last change: 2026-12-04 10:17:20 UTC (sync mode: delta)
+# Records: 260964
+# Last change: 2026-12-04 19:15:04 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -9128,6 +9128,7 @@
 6571821.site
 65744257157467.duckdns.org
 6574839765849354325432.online
+65757567567.sbs
 658272.cloud
 658942389432.online
 65895466654654.cloud
@@ -28067,6 +28068,7 @@ aralikyilsonukampanyalari10yilaozel.com
 aralikyonlendiricisidir.xyz
 aralikyudum699.me
 aralkayfrsatlar.shop
+aralkayiikmpnyabsvr1245.online
 aralkcarefrsaindrmler.cfd
 aralkefanesi.shop
 aralkfssler.shop
@@ -34414,6 +34416,7 @@ basvurubuzamandanerede.xyz
 basvurucaklarinizdanmisiniz.duckdns.org
 basvuruceptecokkolay.xyz
 basvuruceptefirsatlarkapinda.com
+basvurucepteflash34532.sbs
 basvurucetelemtebonline.co.vu
 basvuruciftci.net
 basvurucimeronline.com
@@ -104579,6 +104582,7 @@ girisyap-uyap.com
 girisyap.cf
 girisyap.mrslove.com
 girisyap.online
+girisyap.teb.com.se
 girisyap95182312.com
 girisyap953829023.com
 girisyapabilirsiniz.xyz
@@ -110498,6 +110502,7 @@ haftaninyeniyildizlariauktuel.xyz
 haftaninyidizlariburada.online
 haftaninyidizlariburada.xyz
 haftaninyildiizlarii.com
+haftaninyildilariburda.duckdns.org
 haftaninyildizcanpayalari.xyz
 haftaninyildizia101-onlineozel.site
 haftaninyildiziaktuel.shop
@@ -151615,6 +151620,7 @@ kmpnyaasnnnfrsattlrrrbsvrr.art
 kmpnyaasnnnfrsattlrrrbsvrr.live
 kmpnyaasonfirsaattbsvrr.art
 kmpnyaasonfirsaattbsvrr.online
+kmpnyabasvr4219.online
 kmpnyabasvurckls.live
 kmpnyabasvurckls.pro
 kmpnyabasvurckls.site
@@ -154963,6 +154969,7 @@ kurumsal-vakifbankv1giris-com-tr.tk
 kurumsal-vakifbankvlgiris-com-tr.tk
 kurumsal-yapikredi.com
 kurumsal-yapikrediv1giris-com-tr.tk
+kurumsal-ziraaatbank.com
 kurumsal-ziraatbank-com-tr.umbler.net
 kurumsal-ziraatbank.com
 kurumsal-ziraatbankasi.com
@@ -162106,6 +162113,7 @@ mhrserandevu.com
 mhrserandevu.net
 mhrsgiris.it.nf
 mhrsgiris.sbs
+mhrsgovtr.sbs
 mhrshekimarandevusu.vercel.app
 mhrshekimgirisi.duckdns.org
 mhrshekimlarandevusu.vercel.app
@@ -217791,6 +217799,7 @@ teb-esube.ml
 teb-esubee.com
 teb-esubesi.com
 teb-firsatbasvuru-giris.com
+teb-firsatlar.com
 teb-firsatlari.gq
 teb-firsatsongun-tr.com
 teb-geriodeme-islemleri.com
@@ -219871,6 +219880,7 @@ thesndfrnetzisgroup.com
 thesocialismap.com
 thesorgu.com
 thesorgu.xyz
+thesporum.com
 thessenpara.com
 thestep.shop
 thestnlycrsmb1brdcma0s1pzrkrc.com
@@ -226054,6 +226064,7 @@ trmagazafirsat.com.tr
 trmagazafirsat.info.tr
 trmagazafirsat.net.tr
 trmagazafirsat.org.tr
+trmahkemeadliye.org
 trmaliceza.net
 trmaliceza.org
 trmalisorgu.net
@@ -241674,6 +241685,7 @@ www-acikdenizgiris-bonus2019.org
 www-acikdenizmobilcep.com
 www-acikdenizmobilcep.net
 www-acikdenizv2denizbank-com.tk
+www-addstb-wptan-ayrica.myonlineportal.ch
 www-addtb-yourcepte-ayrica.myonlineportal.ch
 www-ads-google.xyz
 www-agustos-bilgilendirmeleri.com
@@ -260890,6 +260902,7 @@ zyr00hgs.xyz
 zyr0hgs.online
 zyr0hgs.site
 zyr0hgs.xyz
+zytheron.cyou
 zyvanta.pro
 zyvodo.site
 zyxalinanlarburda.online

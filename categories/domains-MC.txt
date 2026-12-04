@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42698
-# Last change: 2026-12-03 19:34:47 UTC (sync mode: full)
+# Records: 42700
+# Last change: 2026-12-04 19:15:04 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -13447,6 +13447,7 @@ fahd2010.ddns.net
 fahd2011.ddns.net
 fahreneightskywalk45.com
 failhostingpolp.ru
+failproxy.space
 failure782.xyz
 fairyspells.info
 fairytalesw.run
@@ -25372,6 +25373,7 @@ naiebiaifzgfaezgdzru.info
 naigves.com
 naijapulse.org
 nail-employed-icon-pre.trycloudflare.com
+nailproxy.space
 naive347.xyz
 naizaksss.ddns.net
 najeebastam.duckdns.org
