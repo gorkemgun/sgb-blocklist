@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 112439
-# Last change: 2026-12-05 01:54:55 UTC (sync mode: full)
+# Records: 112459
+# Last change: 2026-12-05 10:50:52 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -3013,6 +3013,7 @@
 6klyvox.cyou
 6mailbxgdt.pages.dev
 6mart101.shop
+6myrquanthovexialinfrastructures.cyou
 6myxenthariqovexialcorporation.cyou
 6or.us
 6p2yb0.cn
@@ -3207,6 +3208,7 @@
 7abbd28b.hwqwwrh.com.cn
 7abimcell.net
 7alangy.com
+7axiomeltharvonicquantumengineering.cyou
 7axiontheravexultronicengineering.cyou
 7b242daa.sieujnx.cloud
 7bdx04.cn
@@ -3292,6 +3294,7 @@
 8276912.brizy.site
 8279999991.duckdns.org
 82d4310c.ns-u629df.shop
+8312211422245222224552245590.biz
 83216-coinbase.com
 8328c2e8.dj-hd5kfu.shop
 83434563.xyz
@@ -8686,6 +8689,7 @@ apl1934.app
 aplica1.cf
 apliikata.ga
 aplrdnbrdanrvdla.click
+apltrrsanc.giize.com
 apm-player.com
 apm-space.com
 apmarkets.sa.com
@@ -16710,6 +16714,8 @@ bonleotoyolhgsgecskgm.duckdns.org
 bonny-marvels-authentic.top
 bonottoweb.com.br
 bonpshgs-resmihgsyukle.is-best.net
+bonsflashgiris.sbs
+bonsflshcepte4568.sbs
 bonurcell.tk
 bonus-btcreferans.com
 bonus-leon.higgsid.store
@@ -24784,6 +24790,7 @@ coplexuty.site
 copondcolide.top
 copperambiguity.top
 copperclearing.top
+copperlane.gifts
 copreendafim.top
 copressiosrutinize.top
 coproisecelerity.top
@@ -32897,6 +32904,7 @@ elyntisapp.site
 elyntishubs.store
 elyntria.com
 elynvora.com
+elysiastellar.online
 elythra.store
 elythraapp.site
 elythraapp.store
@@ -34243,6 +34251,7 @@ esnuxi.site
 esofiuyrddfedd.xyz
 esofmansetleri.store
 esogu.net.tr
+esomofirid.company
 esorgu.com.tr
 esorgu.xyz
 esorguceza.com
@@ -34460,6 +34469,7 @@ ethofficer.com
 ethprize.org
 ethpromo.news
 ethxevent-participate.com
+eti-bonus.com
 eti-box.com
 eti-boxs.com
 eti-gift.com
@@ -38779,6 +38789,7 @@ frsltarrkmpnyadsa124.93bdvrkmnpyadpsam.online
 frsmvndjslsk.shop
 frst-ksm-snstklarkpnda.online
 frst77kmp.xyz
+frstalrsondkmkmpnya42141.online
 frstbradasmdi.duckdns.org
 frstbrdaaa.shop
 frsthemngelsn.shop
@@ -46545,6 +46556,7 @@ hgspttodeme.blogspot.com
 hgsrashou.com
 hgss-ptd.net
 hgssalcisinsn.net
+hgssfbakiyyukle.art
 hgssgecisstemiyukle.com
 hgssletfsshns.net
 hgsslmlrtrzrwwqneteryklme.net
@@ -59117,6 +59129,7 @@ labelhungry.top
 labelleniency.top
 labelparentgorillatube.click
 labelwhereabouts.top
+labelzyx.com
 laboratoryarrogant.top
 laboratoryconsulate.top
 laboratorytreasury.top
@@ -62823,6 +62836,7 @@ marchsuperintendent.top
 marcosgourmet.com.br
 marenskm.com
 marentio.com
+marentis.gifts
 maresal.site
 maretingolidarity.top
 margiello.com
@@ -64190,6 +64204,7 @@ merhab.store
 merhababendeniz.tk
 merhametdolusu.com
 merhametsizlerdiyari.xyz
+meridavo.gifts
 meridianhukuk.info
 meridions.top
 meridizo.com
@@ -65417,6 +65432,7 @@ mistercoincidence.top
 misterdenote.top
 mistindictment.top
 mistsolicit.top
+mistybrook.gifts
 mistycosmopolitan.top
 mistydesignation.top
 mistynotwithstanding.top
@@ -70832,6 +70848,7 @@ oecoress.click
 oefiratturkmhrsde.ffio.site
 oefsanebasladi.sbs
 oeglyurzi.boyacentury.cn
+oektnscasgbs.giize.com
 oelreksd.shop
 oeoeo2020201z.duckdns.org
 oerdemkerdsads.xyz
@@ -76225,6 +76242,7 @@ poetrycorporal.top
 poezenhof.be
 pofuhostvip.cfd
 pog.flylineaeru.com
+pogubefyki.company
 pohar1.com
 pohugufe-deresede.lol
 pohupizev.online
@@ -101054,6 +101072,7 @@ ufc-tickets.ru
 ufc308.com
 ufjcuuo.cn
 ufksvvs22.cfd
+ufukvia.com
 ugg-turkiye.com
 uglinesscoconut.top
 uglinessnavigate.top
@@ -109710,6 +109729,7 @@ xym3.top
 xymewao.com
 xyroj.com
 xyrqaventhryxion.cyou
+xyrqenthavolixium.rest
 xyson-indirimleri-yakala-al.online
 xyszds.homes
 xyvantto.com
