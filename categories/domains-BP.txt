@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 260964
-# Last change: 2026-12-04 19:15:04 UTC (sync mode: delta)
+# Records: 260966
+# Last change: 2026-12-05 01:54:55 UTC (sync mode: full)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -75664,6 +75664,7 @@ e-devlet-sosyaldestek.org
 e-devlet-sunucum-org.com
 e-devlet-tbmmiadeler-govtr.tk
 e-devlet-toki-gov-tr.fenlo.cyou
+e-devlet-toki-tc.com
 e-devlet-toki.com
 e-devlet-toki.duckdns.org
 e-devlet-tr-gov.com
@@ -99878,6 +99879,7 @@ garantiden-b-b-v-a.my-homeip.net
 garantiden-basvur.click
 garantiden-bonusum.com
 garantiden-bonusunuz.gq
+garantiden-emeklilere-mujde.cloud
 garantiden-firsatlar.tk
 garantiden-kredi-basvur.cloud
 garantiden-kredi-basvuru-online-islemler.giize.com

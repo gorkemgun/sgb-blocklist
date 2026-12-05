@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 112422
-# Last change: 2026-12-04 19:15:04 UTC (sync mode: delta)
+# Records: 112439
+# Last change: 2026-12-05 01:54:55 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -11504,6 +11504,7 @@ avsaracingelsin.com
 avsaracinkurumsal.com
 avsarackirala.com
 avsarackirala.online
+avsarackiralafilo.net
 avsarackiralamafilo.com
 avsarotokiralama.online
 avsarotomobil.online
@@ -17379,6 +17380,7 @@ brendstauf.pro
 brenity.store
 brenthil.qpon
 brentlanmaskovkdnmsad.cfd
+brenvico.gifts
 brer1xnoz0kflsl1yashcx.com
 breserve-custommessagehelp.com
 breservemng-hurug5223.com
@@ -19028,6 +19030,7 @@ calculatoronline.site
 calculatorpetitioner.top
 calculatorsceptical.top
 calderavion.info
+calderis.gifts
 calduebds-regsrvl-conlnf.com
 calendarhose.top
 calendaricon.top
@@ -21574,6 +21577,7 @@ cloudyplausible.top
 cloufdtf.com
 clourtahitimote.com
 clousdveirfynews.com
+cloverway.gifts
 clowngrope.top
 clownmc.fun
 clownmc.xyz
@@ -37770,6 +37774,7 @@ flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
+flashbasvurularceptehemenbasvur3453412.sbs
 flashbasvurularincepte1546322.sbs
 flashbasvurun495633.sbs
 flashbelg.today
@@ -39386,9 +39391,11 @@ garantibonus.yenibasvuruyaz2024.com
 garantibtnet.com
 garanticekilis.online
 garanticepteonaybasvurulari-onaycep.vercel.app
+garantiden-emekli-firsatlari.cloud
 garantiden-emekli-promosyon.cloud
 garantiden-emekli-promosyonlari.cloud
 garantiden-emekli-promosyonu.cloud
+garantiden-emeklilere-firsatlar-online.cloud
 garantiden-kredi-firsati.sbs
 garantidenkrediler021m2002.myonlineportal.de
 garantidenkrediler021m2056.my-homeip.com
@@ -55864,6 +55871,7 @@ karaca-store.shop
 karaca-sultan.sbs
 karaca-sultann.club
 karaca-temmuz.shop
+karaca-turkiye.com
 karacababy.homes
 karacababy.shop
 karacabutik.com.tr
@@ -58137,6 +58145,7 @@ kooperttarimd.dnsdojo.com
 kooponline.vercel.app
 koparmatifmarket.blogdns.com
 kopasertgois.info
+kopearf-mrkdet.blogdns.net
 kopekcik.art
 kopenheimer1.app
 koper-tmafkrlndmrleri.barrel-of-knowledge.info
@@ -58150,6 +58159,7 @@ kopermatfrklalarriinddd.dyndns.biz
 kopermatfrklalarriinddde.dyndns-home.com
 kopermatfrklamlariiriin.blogdns.com
 kopermatfrklamlariiriind.blogdns.com
+kopertfdelndmrler.does-it.net
 kopetaftr-atifmarket.blogdns.com
 kopetaftr-atifmarketdqqg.blogdns.com
 kopkop.click
@@ -68760,6 +68770,7 @@ nihaisenlim.giize.com
 nihaisoni.giize.com
 nihaisoniom.giize.com
 nihhathatipoglu.com
+nihil-exercitationem-quas.top
 nihilvoluptate.com
 nihtlyconteract.top
 nikafk244.com
@@ -69415,6 +69426,7 @@ novemberfringe.top
 novembertickle.top
 noventia.info
 novento.gifts
+novessa.gifts
 novetra.store
 novexaril.org
 novexavas.pro
@@ -83298,6 +83310,7 @@ saglkgnlrdlyrzbrdans.forum
 saglkgnlrdylrzbrdanmhrsss.cfd
 saglkicndnvualn.cfd
 saglklirhberle.cfd
+saglklirndvuzmni.cfd
 saglklmhrndy.cfd
 saglkmhr.cfd
 saglkrhberlri.cfd
@@ -91689,6 +91702,7 @@ storex-tr.online
 storeycaption.top
 storeymedication.top
 storeytactic.top
+storifyra.org
 storixion.com
 stormantonym.top
 stormanx01.com.tr
@@ -98705,6 +98719,7 @@ trendyolyeniadres.com
 trendyolyeniadresim.net
 trendyolyilbasihediyesi.com
 trendyool.cc
+trendyooll.cc
 trendyooll.com
 trendyooll.shop
 trendyoxl.com
@@ -98790,6 +98805,7 @@ trgrsler-bsvrunktasi.com
 trgrsleri-bsvrlar.com
 trgrsmrkzbsvrprtal.com
 trgrstr.redirectme.net
+trguncel.vip
 trguncelbnnresa.online
 trguvenli-siparis.online
 trguvenlialisveris.sa.com
@@ -108073,6 +108089,7 @@ www-e-devlet.ml
 www-edevlet-bireyselbasvurum.org
 www-edevlet-portali-tr.tk
 www-ediltb-luo-cepte.myonlineportal.ch
+www-encrytb-weptan-ayricalik.myonlineportal.ch
 www-enpara-com.ga
 www-esube-cepteb.my-homeip.de
 www-esube-cepteteb.my-homeip.de
