@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 112499
-# Last change: 2026-12-05 19:20:28 UTC (sync mode: delta)
+# Records: 112503
+# Last change: 2026-12-06 01:44:57 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -5924,6 +5924,7 @@ affluenceplead.top
 affordabilitycrouch.top
 affsosyalhizmetlerbakanligi.com
 afica.azurewebsites.net
+afilesube.giize.com
 afilli.acikdeniz.denizbank.20-90-176-48.plesk.page
 afilli.acikdeniz.denizbank.20-90-l76-48.plesk.page
 afillihediyeleracikdenizv2denizbank.co.vu
@@ -43114,6 +43115,7 @@ guremturizm.com
 guresredwaser.com
 gurestremasert.com
 guretesede-resedese.lol
+gurgnecler.com
 gursut.biz
 gursut.com
 gurudevgarments.com
@@ -44036,6 +44038,7 @@ haberler235234321.shop
 haberler235342.com
 haberler2354123.shop
 haberler235423.sbs
+haberler23675428.sbs
 haberler2373432.shop
 haberler242312.sbs
 haberler242312313.sbs
@@ -111593,6 +111596,7 @@ yxdxva.top
 yxhzsj.help
 yxlbxasindxrim.com
 yxsblvyik.fr.gd
+yxsvq.com
 yxw6.top
 yxz-kxmpnylr.online
 yxzz-fxrsatlarx.online
