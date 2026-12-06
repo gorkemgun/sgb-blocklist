@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 112503
-# Last change: 2026-12-06 01:44:57 UTC (sync mode: delta)
+# Records: 112523
+# Last change: 2026-12-06 10:29:41 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -1757,6 +1757,7 @@
 216716167.xyz
 2169fd22.7832iweof8ds.org.cn
 217-195-202-19.plesk.page
+21812821727327272.duckdns.org
 219561651651.net
 21alsdcjkweqwez123.cfd
 21bimcell.net
@@ -2656,6 +2657,7 @@
 512512351213hizlcsmler-aracm360ptavm.space
 512548712854125841.cloud
 512551213hizlcsmler-aracm360ptavm.online
+512591717659.cloud
 512695872123.cloud
 51284673512347.com
 51291271766.cloud
@@ -2788,6 +2790,7 @@
 57954347.cloud
 57bv6554421312.duckdns.org
 58176-coinbase.com
+5821512.xyz
 582751v-coinbase.com
 58297-coinbase.com
 5842812492401245212.com
@@ -4736,6 +4739,7 @@ acardernegi.com
 acarfilo.com
 acarfilo.com.tr
 acarfilo.net.tr
+acarfilogom.com.tr
 acarkurulusu.org.tr
 acascadkx123jkasdas.sbs
 acasddcdvt-sdvt.com
@@ -11545,6 +11549,7 @@ avsfiloturkey.net
 avsglobalkiralama.xyz
 avsgroupfilo.com
 avsgrouprentcar.com
+avsgrouprentcar.online
 avsguncel.com
 avsguncelkirala.com
 avshepyaninda.com
@@ -15605,6 +15610,7 @@ bizdenolsun.abrdns.com
 bizdenolur.abrdns.com
 bizdensinizkanks.blogspot.com
 bizdensize.abrdns.com
+bizdensizlere1.abrdns.com
 bizdetrend.com
 bizdoux.com
 bize-bu-zamani-birakirsa-cok-guzel-gecer.com
@@ -31243,6 +31249,7 @@ e-sosyal.org
 e-sosyaldestekpandemiuygulamasigvtr.com
 e-sozlesme.kurumsal-online-islem.com
 e-sube-cepteteb-com-tr.my-homeip.de
+e-sube-cepteteb-giris.my-homeip.de
 e-sube-teb-com-tr.my-homeip.de
 e-sube.cepteteb-online.com
 e-sube.coin-tr.net
@@ -47149,6 +47156,7 @@ hizli-gecis-bayi.lol
 hizli-gecisetkitkyatirm.web.app
 hizli-gecsektityklemek.web.app
 hizli-geri-yukleme-ekrani.store
+hizli-girisgrnti523.sbs
 hizli-havale.com
 hizli-hemengelsinaktivasyonkvyt.click
 hizli-hemengelsinaktivasyonkvyt.space
@@ -58627,6 +58635,7 @@ krmytkexower.com.tr
 krnczdnekmbbtsi.com
 krocus-hall.ru
 kroeusrkkk.net
+krogergift.com
 krokus-tickets.ru
 kron0s.io
 kron1kcheckers.cf
@@ -64571,6 +64580,7 @@ metricalo.live
 metricarrogant.top
 metricstudent.top
 metrikbrandels.pro
+metritisproje.com
 metrixfolers.pro
 metro-internet.com
 metro.pgqsg.icu
@@ -65993,6 +66003,7 @@ mobilsite-tr-shbndn.com
 mobilsokkamp.site
 mobilsondbasvurugiris.ml
 mobilsube-acikdenizdehediyelerkampanya.com
+mobilsube.net
 mobilsube.teb.com.se
 mobilsubelerimden.com
 mobilsubelerimizden.com
@@ -88506,6 +88517,7 @@ sizinicin5000tlhediyem.com
 sizinicin5000tlhediyemiz.com
 sizinicinburadayiz1.sbs
 sizinicindnz.info
+sizinicinhizli.abrdns.com
 sizinle-biz-burada-mutluyuz-son.com
 sizinlevakifguzel2021subesi.com
 sizinlevakifguzel2021subesinde.com
@@ -88686,6 +88698,7 @@ skwebgecishizliodemeisleme.com
 sky-bridge.space
 sky-head.cfd
 skyallotment.top
+skyarackiralama.com
 skycheck.com.tr
 skycithereforeit.com
 skyfformlabs.com
@@ -94765,6 +94778,7 @@ tebefes.site
 tebefeso.bounceme.net
 tebefsykh.abrdns.com
 tebelandos.cfd
+tebemeklim.com
 tebfinansfx.com
 tebhediye-basvuru-iphone2022.net
 tebicinbasvuru.my-homeip.de
@@ -97562,6 +97576,7 @@ toxihemia.com
 toxkzxkimslllhadx.click
 toyairborne.top
 toyato.top
+toycaronline.com
 toycongregation.top
 toyerimsi.net
 toyfragrance.top
@@ -99455,6 +99470,7 @@ trulyfraudulent.top
 trumore.online
 trumore.org
 trumoreodeme.com
+trumoresatis.com
 trumoresiparis.com
 trumpertonster.icu
 trumpetdevastation.top
@@ -104112,6 +104128,7 @@ violinglove.top
 violinlegitimate.top
 violinlocomotive.top
 vionaarackiralama.com
+vionakurumsalfilo.com
 vip-02.fit
 vip-04.fit
 vip-10.fit
@@ -108098,6 +108115,7 @@ www-cepteteb-com-tr-promosyon.my-homeip.de
 www-cepteteb-emekli-kampanyalari.my-homeip.de
 www-cepteteb.my-homeip.de
 www-ceptetebliye-ayricalikli.my-homeip.de
+www-ceptetep-com-kampanya.my-homeip.de
 www-ceptetep-com-kampanyalar.my-homeip.de
 www-ceptetepde-emekli.my-homeip.de
 www-cimer-iadeleriorg.com
@@ -109337,6 +109355,7 @@ xn--lzmrxczx-vkb.net
 xn--markafrasst101-bgc.com.tr
 xn--marketnpar-2ubbd35dfa.beauty
 xn--marketnpar-2ubbda89dfa.beauty
+xn--marketparler-64bdd14efa.online
 xn--marketspar-3ubda75d.online
 xn--marketspar-3ubda75d.site
 xn--mehmetcikvkfi-rf2g.com
@@ -109979,6 +109998,7 @@ yapisubem2021.click
 yapitac.com.tr
 yapkredisupport.zendesk.com
 yaplkredlsubem.duckdns.org
+yapppi.duckdns.org
 yaprakdkr1ynmz.com
 yaprakyoncavakfi.site
 yapskazxp-afsafkasp-safkdasksaf.sbs
