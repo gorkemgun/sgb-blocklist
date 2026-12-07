@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - all categories
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain
-# Records: 484213
-# Last change: 2026-12-06 19:20:35 UTC (sync mode: delta)
+# Records: 484247
+# Last change: 2026-12-07 01:54:56 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -28332,6 +28332,7 @@ aaeerrzzccxasqwekx123x1.shop
 aaeiauebfaneifuaeif.ru
 aaeiauebfaneifuaeifu.info
 aafh.org
+aafilesbingun.giize.com
 aafilidenizim.com
 aafilli-denizim.com
 aafir.enconfhz.com
@@ -54167,6 +54168,7 @@ as151fkj215asfksaf.xyz
 as1c23jxsadjklcas.sbs
 as1c23jxsadjklcas.xyz
 as1rve1vd12d2xwe.freedynamicdns.net
+as23423s3.com
 as27g38vnc.rist0x1.com
 as2cx8c46a2ca.digital
 as2d1as5d1sa31as.digital
@@ -54634,6 +54636,7 @@ asdhashdh99000ashdhasdasd.click
 asdhashdhas2asdahsd827sad.click
 asdhashdhashd88238sadh.click
 asdhashdhashdahsdk6.site
+asdhashdhashdasd0.click
 asdhashdhashdhasdhsb877.site
 asdhashdhashdhashdhashdhashdhask2.click
 asdhaskjhdkjash.online
@@ -57984,6 +57987,7 @@ avisarackilaramatr.com.tr
 avisarackirala-online.ml
 avisarackirala.com.tr
 avisarackirala.ml
+avisarackirala.net
 avisarackirala3.com
 avisarackiralaama.com
 avisarackiralala.com
@@ -58133,6 +58137,7 @@ aviskurumsal.net
 aviskurumsal.org
 aviskurumsalfiiokiralama.com
 aviskurumsalfilo.com
+aviskurumsalfilo.net
 aviskurumsalfilokiralama.com
 aviskurumsalotokoc.com
 avisle-kirala.com
@@ -58213,6 +58218,7 @@ avisotokiralla.gq
 avisotokiralla.online
 avisotokiralla.tk
 avisotokoc.com
+avisotokoc.net
 avisotokocfilo.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -71574,6 +71580,7 @@ bfcturk-eth.com
 bfcturk-pro-ethereum.com
 bfcturkkampanya.com
 bfcyv.duckdns.org
+bfdavdsvwed.giize.com
 bfdlkcvewqf.click
 bfe3944m.com
 bfekeemcemceelll.com
@@ -126986,6 +126993,7 @@ denzmoblihtiyac-kredisi.co
 denzonlinetr.com
 denztatilde.online
 denztkcepgiris.gq
+denztrmbl.vercel.app
 denztrv2girislerim-onylatry4554.website
 denzvbonlinesbe.net
 denzxhzmet.net
@@ -144835,6 +144843,7 @@ e5g8np.duckdns.org
 e5iinfky.duckdns.org
 e5k.498.myftpupload.com
 e5l2f1j7z8w8pm1.icu
+e5l6e36h3494e67e.theworkpc.com
 e5migwv.duckdns.org
 e5pew9.duckdns.org
 e5s4h22el4hw89h5.opik.net
@@ -165597,6 +165606,7 @@ facebook-google.top
 facebook-help-lnstagram.cf
 facebook-help-reset.ph
 facebook-helper.xyz
+facebook-landing-page-clone.vercel.app
 facebook-like-login.ph
 facebook-login-barcelona101.com.ph
 facebook-login-berlin-de.org.ph
@@ -165608,6 +165618,8 @@ facebook-login-error.com.ph
 facebook-login-facebook-access-secure.ph
 facebook-login-facebook-web-fast-secure.ph
 facebook-login-facebook-web-secure-checkfast.ph
+facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-win.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
 facebook-login-facebook-win-websignup.ph
@@ -165700,6 +165712,7 @@ facebook-verification-system-alert.com.ph
 facebook-verification-system-confirm-verify.ph
 facebook-verification-system-safe.ph
 facebook-verification-system-verify.com.ph
+facebook-yardim-service.ph
 facebook.com-account-login-manage.yourfiresale.com
 facebook.evsahibibasvuru.com
 facebook.hk-login.com
@@ -165755,6 +165768,10 @@ facebooklogineditordeal.ph
 facebookloginepsilon.com.ph
 facebooklogineye.com.ph
 facebookloginf.com.ph
+facebookloginfairbandfactory.org.ph
+facebookloginfairbandfactorytests.com.ph
+facebookloginfairbandfactorytests.ph
+facebookloginfairbandtesting.ph
 facebookloginfaith.com.ph
 facebookloginfaithdance.com.ph
 facebookloginfaiths.com.ph
@@ -165771,6 +165788,9 @@ facebookloginfansonlinereview.com.ph
 facebookloginfansonlinetricks.com.ph
 facebookloginfansonlinewinnow.com.ph
 facebookloginfilms.com.ph
+facebookloginfinance-brokers.ph
+facebookloginfinance-loans.ph
+facebookloginfinance-rich.ph
 facebookloginfinanceforum.com.ph
 facebookloginfinancehelp.com.ph
 facebookloginfitnesspage.com.ph
@@ -196728,6 +196748,7 @@ guvenlik16.duckdns.org
 guvenlikampanyafirsatlariibance.tech
 guvenlikargo.com.tr
 guvenlikargo.online
+guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlikatil.com
 guvenlikatilimburadanonlinegetiknowwhattisyourcano.net
 guvenlikayit.com
@@ -198993,6 +199014,7 @@ haberler1642432.shop
 haberler16572.sbs
 haberler16575228.sbs
 haberler1662151.sbs
+haberler16677858.sbs
 haberler167523.sbs
 haberler17427.sbs
 haberler17562.shop
@@ -209709,6 +209731,7 @@ hemenrandevu.b-cdn.net
 hemenrandevunuala.b-cdn.net
 hemenrandvu.com
 hemenrandxvu.net
+hemenrentacarfilo.net
 hemenrezervasyonsagla.online
 hemenrezervasyonyap.online
 hemens-naosnuc.net
@@ -219453,6 +219476,7 @@ hmlbb.duckdns.org
 hmlgsx-hwsxptav.com
 hmlink.cloud
 hmlknat.net
+hmllnaknta.net
 hmlsu61fh.duckdns.org
 hmm-asskpnya-stari-hfta.xyz
 hmm2235.zapto.org
@@ -281609,6 +281633,7 @@ magazambenim.short.gy
 magazamda-ilanim.com
 magazampasajturkcell.store
 magazamsanal.store
+magazamtrmobiletisim.duckdns.org
 magazamturkcell.com
 magazan-cepte.com.tr
 magazan-cepte.info.tr
@@ -286941,6 +286966,7 @@ mcodashop-event.duckdns.org
 mcojis.duckdns.org
 mcollcollagen.com
 mconf.cyou
+mconveyturkiye.com
 mcoogdnyqi.duckdns.org
 mcowvawrvz.duckdns.org
 mcp-instagram.desenvolvedor.uk
@@ -303684,6 +303710,7 @@ navatlas.japonya.pw
 navatlas.pro
 navatlascheck.xyz
 navavvlgi.net
+navbvbwercx.giize.com
 navcarfilo.com
 navcdis.com
 navectrece.com
@@ -310151,6 +310178,7 @@ ntservicepack.com
 ntsfl0rt.info
 ntsfl0rt.net
 ntsfl0rt.store
+ntshmne.net
 ntspl.duckdns.org
 ntstusvdme.net
 nttloqjm.duckdns.org
@@ -333559,6 +333587,7 @@ pazargcm61.com
 pazargeceleri.net
 pazargecem65.com
 pazargecesimarket23.com
+pazargeceyildizlari.duckdns.org
 pazargecis.net
 pazargunlerimiz.xyz
 pazargunlerltksrktkltklrkm.online
@@ -334788,6 +334817,7 @@ perseverecrouch.top
 persevereeject.top
 perseverefurious.top
 perseveretertiary.top
+persfile.giize.com
 pershtec.click
 persiancat33.info
 persicco.info
@@ -352461,6 +352491,7 @@ rafovn4321zz.duckdns.org
 rafroflokgogcoc.top
 rafsaxasxasttsax.xyz
 rafsistemleriburada.blogspot.com
+raftakalmasinyildiz.duckdns.org
 raftbox.com
 raftoksafasgfasax.cfd
 rafzfdasdfads1.shop
@@ -426945,6 +426976,7 @@ tuvu-muayene.com
 tuvu-muayene.com.tr
 tuvu-muayene.online
 tuvu-muyne.xyz
+tuvukrkksdaksdgf.xyz
 tuvurkkfkdkk.com
 tuvurukarac.net
 tuvutkrklelldf.com
@@ -446546,6 +446578,7 @@ web-sistemleri.com
 web-sok.com.tr
 web-sok.net.tr
 web-sonbahar-giris1.space
+web-sonbaharhaftaninenleri.duckdns.org
 web-sosyal-destek-basvuru-platform.com
 web-sosyal-hayat-islemlerim.net
 web-sosyaldestekedevlet.com
@@ -457746,6 +457779,7 @@ www-webactry-cptetbde.myonlineportal.ch
 www-webex.top
 www-webgiris-turkiyegovtr.com
 www-websube-mayiduyuru.tk
+www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpt-tbayricalik.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-whatsapp.top

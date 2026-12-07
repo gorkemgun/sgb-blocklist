@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 112599
-# Last change: 2026-12-06 19:20:35 UTC (sync mode: delta)
+# Records: 112620
+# Last change: 2026-12-07 01:54:56 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -4598,6 +4598,7 @@ aaddons--mozilla--org.webflow.io
 aadicorporation.in
 aadigital.online
 aaeerrzzccxasqwekx123x1.shop
+aafilesbingun.giize.com
 aaktuelindirimlerw.com
 aald-n.net
 aallaall.ddns.net
@@ -10076,6 +10077,7 @@ as-alon-av.myonlineportal.ch
 as-anc-ayt.myonlineportal.ch
 as10.bkns.com.vn
 as11.bkns.com.vn
+as23423s3.com
 as3.bkns.com.vn
 as39.site
 as5.bkdata.vn
@@ -11433,6 +11435,7 @@ avisotoflosu.online
 avisotohemenkiralama.online
 avisotokiralama.epizy.com
 avisotokiralama.site
+avisotokoc.net
 avisotokocfilo.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -14269,6 +14272,7 @@ bezovskem.one
 bfa0771e.sieujnx.cloud
 bfbmarket.com
 bfbmarkets.net
+bfdavdsvwed.giize.com
 bfhsdfsbdfbsf.shop
 bfixao.com
 bflo.coinbase-com.info
@@ -27696,6 +27700,7 @@ denz-islem.online
 denzbank.umhl.com
 denzbnk.umhl.com
 denzguncel1374islem.net
+denztrmbl.vercel.app
 denzvbonlinesbe.net
 deolanos.com
 deourgravate.top
@@ -31393,6 +31398,7 @@ e2lshs9wv2kk8l46h.theworkpc.com
 e2mz7.shop
 e3l34e5877l579lh.mytunnel.org
 e5308d77.ieybfs7j447b.org.cn
+e5l6e36h3494e67e.theworkpc.com
 e5s4h22el4hw89h5.opik.net
 e5v2e66hle4e4shs.eth64.de
 e60layanlatuvturktakilma.net
@@ -35982,6 +35988,7 @@ facebok.cx
 facebok.one
 facebokmedia-appeal-copyright-10000089748673.com
 facebook--signupzzzzzzzzzzzzzhu.ph
+facebook-landing-page-clone.vercel.app
 facebook-login-login.blogspot.com
 facebook-login-osaka10014.com.ph
 facebook-loginnn-uk.net.ph
@@ -43393,6 +43400,7 @@ guvenlik.co.vu
 guvenlik.e-i-ad-e-gowermaqn.net
 guvenlik.tr-kriptobtcturk.com
 guvenlikargo.com.tr
+guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlikatilimburadanonlinegetiknowwhattisyourcano.net
 guvenlikbelediyegiris.co.vu
 guvenlikbinnce.pro
@@ -44056,6 +44064,7 @@ haberler163234.shop
 haberler1642432.shop
 haberler16575228.sbs
 haberler1662151.sbs
+haberler16677858.sbs
 haberler167523.sbs
 haberler17427.sbs
 haberler17723.sbs
@@ -45891,6 +45900,7 @@ hemenpayment.com
 hemenportal.lol
 hemenportaldanislem.lol
 hemenrandvu.com
+hemenrentacarfilo.net
 hemens-naosnuc.net
 hemensatinalgunlukfirsatlar.xyz
 hemensepet.com.tr
@@ -47760,6 +47770,7 @@ hminislmeonkt.com
 hmksym.homes
 hmlink.cloud
 hmlknat.net
+hmllnaknta.net
 hmmhyls.site
 hmmnnasertyy.com
 hmmuon.cc
@@ -61949,6 +61960,7 @@ magazam-dyson.com.tr
 magazambenim.short.gy
 magazamda-ilanim.com
 magazamsanal.store
+magazamtrmobiletisim.duckdns.org
 magazaniza.com
 magazanizagelenfirsat.click
 magazap-ttfirsat.cfd
@@ -63705,6 +63717,7 @@ mckinsey-careers.com
 mclickaccounts.com
 mcm-mitsubishicorp.com
 mconf.cyou
+mconveyturkiye.com
 mcp-instagram.desenvolvedor.uk
 mcrsfts-passwdupdate.com
 mcycevre.com
@@ -67864,6 +67877,7 @@ navatlas.fun
 navatlas.japonya.pw
 navatlas.pro
 navatlascheck.xyz
+navbvbwercx.giize.com
 navcarfilo.com
 navekodiru.gifts
 navelo.click
@@ -69655,6 +69669,7 @@ ntlnltnltnl.net
 ntmntmltnlmamlna.net
 ntnumaratasima.online
 ntnzlu.top
+ntshmne.net
 ntv-play.com
 ntvturk.b-cdn.net
 ntyi2qs.cn
@@ -75075,6 +75090,7 @@ pazaramatg.duckdns.org
 pazararna.com
 pazarci-101-de-zamani.com
 pazarfrsat1o1de.com
+pazargeceyildizlari.duckdns.org
 pazargunlerimiz.xyz
 pazargununefsanefirsaltariburada.cfd
 pazargununefsanefirsaltariburada.sbs
@@ -75466,6 +75482,7 @@ perseverancenk.top
 perseverecrouch.top
 persevereeject.top
 perseveretertiary.top
+persfile.giize.com
 persicco.info
 persine.net
 persistcensorship.top
@@ -79972,6 +79989,7 @@ raflardaindirimlerdencokonlinedevar.my
 raflardaindirimlerdencokonlinedevar.sbs
 raflardakidolulugunsebebburasi.cfd
 rafoskr.ccwu.cc
+raftakalmasinyildiz.duckdns.org
 ragbetteknoloji.com
 ragecasualty.top
 ragethrifty.top
@@ -100702,6 +100720,7 @@ tuvturrk-muayene.com.tr
 tuvtvukgovtr.net
 tuvu-muayene.com.tr
 tuvu-muyne.xyz
+tuvukrkksdaksdgf.xyz
 tuvutukrandevual.com
 tuvuvutuvtkr.net
 tuvv-turkhizlislemler.com
@@ -105404,6 +105423,7 @@ web-siparisler.com
 web-siparislerim.sbs
 web-siparisodemeleri.duckdns.org
 web-sistemleri.com
+web-sonbaharhaftaninenleri.duckdns.org
 web-sso--trezorwallet.webflow.io
 web-sso-kreptokmlogenisue.webflow.io
 web-sso-ladger-logen.webflow.io
@@ -108452,6 +108472,7 @@ www-verytbd-cept-izinler.myonlineportal.ch
 www-voltbde-cepte-ayrica.myonlineportal.ch
 www-web-cept-tb.myonlineportal.ch
 www-webactry-cptetbde.myonlineportal.ch
+www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-windowtb-weptan-ayrica.myonlineportal.ch
 www-yapi-kredi-cekiliskatilim.gq
