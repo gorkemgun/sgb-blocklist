@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 260995
-# Last change: 2026-12-07 01:54:56 UTC (sync mode: delta)
+# Records: 261008
+# Last change: 2026-12-07 11:41:47 UTC (sync mode: full)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -27122,6 +27122,7 @@ arablarnzmuaynesorglma.xyz
 arabskmsorglma.xyz
 arabulucudosya.org
 arabulucuistanbul.org
+arabulucukamu.org
 arabuluculukadli.org
 arabuluculukceza.com
 arabuluculukkamu.com
@@ -82953,6 +82954,7 @@ edosyabirimi.org
 edosyaegm.org
 edosyagoruntule.org
 edosyam.org
+edosyamaliye.net
 edosyamaliye.org
 edosyasorgu.com
 edosyasorgula.org
@@ -89067,6 +89069,7 @@ esorgulama-yap.com
 esorgulama.com
 esorgulamadosya.org
 esorgulamaportal.org
+esorgumaliye.net
 esorgupandem.unaux.com
 esorgusistemi.org
 esorgutalep.com
@@ -91924,7 +91927,10 @@ facebook-login-error.com.ph
 facebook-login-facebook-access-secure.ph
 facebook-login-facebook-web-fast-secure.ph
 facebook-login-facebook-web-secure-checkfast.ph
+facebook-login-facebook-web-secure-fast.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-win-secure-now.ph
+facebook-login-facebook-web-win-urgent.ph
 facebook-login-facebook-web-win.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
@@ -145532,6 +145538,7 @@ kamu-hizmetleri-cimer.com
 kamu.com.de
 kamu724kredikartiaidenial.art
 kamuadalet.net
+kamuarabulucu.org
 kamuarsiv.org
 kamuasi.com
 kamubilgilendirme.com
@@ -152036,6 +152043,7 @@ kmsrglynzzz.com.tr
 kmsrgoalamayapalimhemenlea.duckdns.org
 kmsrgoalamayapanlardannim.com
 kmsrgoalamayaphemenhizli.web.app
+kmsrgoalamxdm.duckdns.org
 kmsrgoalamyapalimdm.duckdns.org
 kmsrgoalamyapalimkmhmnamt.com
 kmsrgoalamyapalimorg.duckdns.org
@@ -188540,6 +188548,7 @@ ptt.kxwl.qpon
 ptt.mobilguvenle.sbs
 ptt.mobilservis-1.com
 ptt.mobilservis-26.sbs
+ptt.mobilservis-34.sbs
 ptt.mobilservis-43.sbs
 ptt.mobilservisi-3.com
 ptt.mobilservisi-4.com
@@ -197325,6 +197334,7 @@ saglamhaberler.com
 saglamkredinbumevsimkuvut.net
 saglamkredinbumevsimkuvuuyyt.net
 saglamrandavu.net
+saglamsorgupaneli.xyz
 saglamtakipci.com
 saglik-bakan-ligi-covid-destek-paket.tk
 saglik-bakan-ligi-pan-de-mi-odemeleri-gov-tr.tk
@@ -198954,6 +198964,7 @@ sahibinden.alisveris-ile.com
 sahibinden.alisveris-odeme-tr.sa.com
 sahibinden.alisveris-online.sa.com
 sahibinden.alisveris-sat.com
+sahibinden.alisveris-sepet-detay.sbs
 sahibinden.alisveris-sepetim.online
 sahibinden.alisveris-sistemlerin.com
 sahibinden.alisverishizmetleri.com.tr
@@ -211102,6 +211113,7 @@ sorgupaneli1.xyz
 sorgupaneli2026.click
 sorgupaneli2026.club
 sorgupaneli2026.net
+sorgupaneliburada.xyz
 sorgupaneliguvenli.store
 sorgupanelim.com
 sorgupanelimm.click
@@ -258158,6 +258170,7 @@ zeloria.info
 zelqi.qpon
 zelshopro.com
 zelsio.net
+zelussorgupaneli.xyz
 zelvianix.site
 zelvixi.sbs
 zelzereytren.com

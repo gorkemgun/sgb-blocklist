@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66807
-# Last change: 2026-12-03 19:34:47 UTC (sync mode: full)
+# Records: 66810
+# Last change: 2026-12-07 11:41:47 UTC (sync mode: full)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -6777,6 +6777,7 @@
 8nnzpk5oh.duckdns.org
 8no8l0.duckdns.org
 8npr3ug.duckdns.org
+8nr.driftfuturedev.surf
 8nsd2a.duckdns.org
 8ntvkjrvu.duckdns.org
 8nvqd0.duckdns.org
@@ -15406,6 +15407,8 @@ caos23.ddns.net
 cap06winsmayo06.duckdns.org
 capacitacion.inami.gob.mx
 caparticulier.ddns.net
+capcha-cloudflareflash.com
+capcha-cloudflash.com
 capcut-editor-video.com
 capcut-freedownload.com
 capcutdownload.com
@@ -18990,6 +18993,7 @@ d1oip51v.duckdns.org
 d1oqavvax2zvf2h.com
 d1r73fq7q.duckdns.org
 d1ua6y.duckdns.org
+d1uol.driftfuturedev.surf
 d1vh0xkmncek4z.cloudfront.net
 d1vmattjoqcdm3a6td80af6zw4tb4yaw3.it.h4.vc
 d1wif0.duckdns.org
@@ -27609,6 +27613,7 @@ gsg3g2ra.duckdns.org
 gshadshgvsytw.hopto.org
 gshkqv.duckdns.org
 gsjsmk.click
+gskill.cfd
 gskpresident.tk
 gsm-destek.com
 gsne406j.duckdns.org
@@ -66467,7 +66472,6 @@ zoros.ddns.net
 zorra123.duckdns.org
 zosallteys.duckdns.org
 zotp7f.duckdns.org
-zotropherno.com
 zou0k5gsd.duckdns.org
 zougla.gr.com
 zougla.news
@@ -66624,7 +66628,6 @@ zumzum.ddns.net
 zunelp.vip
 zunkv6c3.duckdns.org
 zunlen.com
-zunpthedoanin.com
 zuobxrlgfd.duckdns.org
 zuqmi.duckdns.org
 zuqnh.duckdns.org

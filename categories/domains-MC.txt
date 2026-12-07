@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42700
-# Last change: 2026-12-04 19:15:04 UTC (sync mode: delta)
+# Records: 42702
+# Last change: 2026-12-07 11:41:47 UTC (sync mode: full)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -20619,6 +20619,7 @@ kieron.androiddebugbridge.su
 kiewicz.com
 kif37.xyz
 kifales.ru
+kiingxross.com
 kikils13579.ru.xsph.ru
 kila.ddns.net
 kilahwumz.com
@@ -29284,6 +29285,7 @@ private.royalnas.com
 private0091113.duckdns.org
 privatecryptonewsreader.pro
 privatekey-25016.portmap.host
+privatel11ayer.com
 privatemake.bounceme.net
 privatenetwork.online
 privathostel.ru
