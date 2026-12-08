@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42702
-# Last change: 2026-12-07 11:41:47 UTC (sync mode: full)
+# Records: 42708
+# Last change: 2026-12-08 13:21:56 UTC (sync mode: full)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -7343,6 +7343,7 @@ cansgxhskjsbb.xyz
 cantikpidebursa161.com
 cantomus.com
 cantrellking62.ddns.net
+cantrimbaskets.com
 canva-arts.com
 canva-dreamlab.com
 canvadream-lab.com
@@ -24235,6 +24236,7 @@ minireyson.ddns.net
 minister22.xyz
 ministrew.info
 ministry579.xyz
+ministryofsound2026.digital
 minixetepate.biz
 minjia56.com
 minndarespo.icu
@@ -32685,6 +32687,7 @@ serderipinar-23.net
 serefsizler.com
 serenade.erfedfvgf.com
 serevalutinoffice.com
+serevantaitalio.pro
 sergei-esenin.com
 sergo3kills.ddns.net
 serhamwesok.surf
@@ -34904,6 +34907,7 @@ support.hosting-hero.com
 support.ms-live.us
 support.myfirstdealplaybook.com
 support.private-meeting.online
+support.serevantaitalio.pro
 support.trustmeeting.online
 support.ubi-safemeeting.live
 support.us05web-zoom.biz
@@ -39612,6 +39616,7 @@ week155.xyz
 week2endlizes.website
 weekendcool.com
 weeklyuploads.click
+weekslaird.com
 weemion.at
 weepee.com
 weeshoppi.com
@@ -39880,6 +39885,7 @@ windows-10-update-assistant.com
 windows-app.store
 windows-config-update.myddns.me
 windows-downloads-app.com
+windows-installer.pro
 windows-msg-as.live
 windows-patch.ml
 windows-patch.tk

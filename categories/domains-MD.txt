@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66810
-# Last change: 2026-12-07 11:41:47 UTC (sync mode: full)
+# Records: 66814
+# Last change: 2026-12-08 13:21:56 UTC (sync mode: full)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -24607,6 +24607,7 @@ filacolonel.site
 filacolonel.xyz
 filas0.zapto.org
 file-docu.duckdns.org
+file-installer.cc
 file-send.cc
 file-send.live
 file.log4jv.info
@@ -37645,6 +37646,7 @@ mandymuse.ddns.net
 maneqain.ddns.net
 manfiestandroid.com
 manfor.duckdns.org
+mangaarbitrage.pics
 mangasiso.top
 mangeddnsserver.ddns.net
 mangesfu-accountsbingfosecure.duckdns.org
@@ -66472,6 +66474,7 @@ zoros.ddns.net
 zorra123.duckdns.org
 zosallteys.duckdns.org
 zotp7f.duckdns.org
+zotropherno.com
 zou0k5gsd.duckdns.org
 zougla.gr.com
 zougla.news
@@ -66628,6 +66631,7 @@ zumzum.ddns.net
 zunelp.vip
 zunkv6c3.duckdns.org
 zunlen.com
+zunpthedoanin.com
 zuobxrlgfd.duckdns.org
 zuqmi.duckdns.org
 zuqnh.duckdns.org
