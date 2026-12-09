@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261048
-# Last change: 2026-12-08 13:21:56 UTC (sync mode: full)
+# Records: 261080
+# Last change: 2026-12-09 00:48:42 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -8933,6 +8933,7 @@
 616665464.cloud
 616666546541.cloud
 61725946190.net
+61726172615.servebeer.com
 6172626262.myftp.org
 61919861.com
 619378724639012408110.duckdns.org
@@ -22909,6 +22910,7 @@ aktuel-ndirim.online
 aktuel-nisan.info.tr
 aktuel-nisan.org.tr
 aktuel-online.com
+aktuel-sana-ozel-bim.duckdns.org
 aktuel-sayfalari.com
 aktuel-sepet.com.tr
 aktuel-sepet.org.tr
@@ -24097,6 +24099,7 @@ aldin-aldin-turkiye.online
 aldin-aldin-yuzbirde.online
 aldin-aldin.netgiris.space
 aldin-aldin.online
+aldin-aldin1o1.duckdns.org
 aldin-aldins.com.tr
 aldin-cay-firsatlari.net
 aldin-cay-paketi.com
@@ -68639,6 +68642,7 @@ denv2izckdijital.tk
 denv2izckmobilgiris.tk
 denvc2tkgiris.cf
 denverlan.click
+denvor.cyou
 denvzck2giris.ml
 denxzbank.net
 denxzbaxkcom.tk
@@ -92023,6 +92027,13 @@ facebook-password-change-media.ph
 facebook-password-recovery-change-password.ph
 facebook-password-reset-new-password-confirm.ph
 facebook-signup-verify99999999999798.ph
+facebook-tutorial-facebook-guide.ph
+facebook-tutorial-facebook-help.ph
+facebook-tutorial-facebook-insights.ph
+facebook-tutorial-facebook-new.ph
+facebook-tutorial-facebook-partner.ph
+facebook-tutorial-facebook-update.ph
+facebook-tutorial-facebook-user.ph
 facebook-update-team-verify.ph
 facebook-update-verify-now.ph
 facebook-update.info
@@ -92037,6 +92048,7 @@ facebookappealcase1848848888.web.app
 facebookdestekhatti.net
 facebookhelpsupport.com
 facebookhizmetlerim.com
+facebooklgin.com.ph
 facebooklogin--assistant.com.ph
 facebooklogin-apparel-org.ph
 facebooklogin-bank-xyz.ph
@@ -92063,6 +92075,11 @@ facebookloginapparel.com.ph
 facebookloginapponline.com.ph
 facebookloginapponline.ph
 facebookloginbase.org.ph
+facebookloginbookvibetrendc.ph
+facebookloginbookvibetrendf.ph
+facebookloginbookvibetrendm.ph
+facebookloginbookvibetrendt.ph
+facebookloginbookvibetrendu.ph
 facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
@@ -102124,6 +102141,7 @@ gelonarituk.gifts
 gelonaviku.com
 gelparakazan.com
 gelpirre.site
+gelrasd0fd.icu
 gelsdaclar.click
 gelsendeacikdenizv2lemobilimzaya.co.vu
 gelsendealdinkapmaya.online
@@ -109920,6 +109938,7 @@ haberler1236324.sbs
 haberler1242123561.sbs
 haberler1245343.shop
 haberler12628.sbs
+haberler1323446342152.sbs
 haberler132423.sbs
 haberler1327234.sbs
 haberler1345621.sbs
@@ -117545,6 +117564,7 @@ hemenotokirala.net
 hemenotokiralama.net
 hemenotokiralama.online
 hemenotokurumsal.online
+hemenotomobilkirala.net
 hemenotomobilkiralama.com
 hemenpaket.xyz
 hemenpaketyukle.com
@@ -134147,6 +134167,7 @@ is-bankasi.cp3db334.cp12.vandweb.com
 is-bankasi.hwalil.repl.co
 is-bankasi.online-islemle-r.com.tr
 is-bankasi.org
+is-bankasi.pro
 is-bankasi.site
 is-bankhediyebuyil.com
 is-bankhediyembenim.com
@@ -134670,6 +134691,7 @@ isbankampanyasi.com
 isbankanlkonyy.vercel.app
 isbankarabaveriyor.com
 isbankas-i.com
+isbankas.club
 isbankas.com
 isbankas.com.co
 isbankasi-2019-kampanyalari.cf
@@ -156661,6 +156683,7 @@ letgo.siparis-guvenliodeme.com
 letgo.tr-satisofisi-ilanlar.com.tr
 letgoalim.net
 letgocuzdanim-guvende.online
+letgocuzdanimguvende.xyz
 letgoguvenliodeme.com
 letgoguvenliodeme.com.tr
 letgoguvenliodeme.xyz
@@ -172712,6 +172735,12 @@ odemehizmeti.com.tr
 odemehizmeti.net
 odemehizmetim.dev
 odemehizmetimerkezi.tk
+odemehizmetleri.cfd
+odemehizmetleri.cyou
+odemehizmetleri.lat
+odemehizmetleri.live
+odemehizmetleri.online
+odemehizmetleri.rest
 odemehizmetleriade.com
 odemehizmetlerihizli.blogspot.com
 odemehizmetleriniz.com
@@ -185604,6 +185633,7 @@ policyyn.com
 polideworld.store
 poligideretesede.cfd
 polihigideretesede.lat
+polihigifereterese-deretesede.lol
 poliiappoa.vercel.app
 polink.cloud
 polipkuru.bid
@@ -201036,6 +201066,7 @@ saliensrld.com
 salifir.com
 salifirsati64.com
 salifirsatisokta.online
+salifirsatlarirafta.duckdns.org
 saligarantipazartesi.buzz
 saligecex55.com
 saligecexmx32.com
@@ -243953,6 +243984,7 @@ www-onlineiadeuygulama-cimer-govtr.com
 www-onlineiadeuygulama-cimer.com
 www-onlineislemler-turkiyefinans.com
 www-onsatis.com
+www-oran-yakintr-webcpt.myonlineportal.ch
 www-orancpt-tb-webten.myonlineportal.ch
 www-oscpttb-highlight-cepte.myonlineportal.ch
 www-osym-gov-tr.nl

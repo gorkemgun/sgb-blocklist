@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42708
-# Last change: 2026-12-08 13:21:56 UTC (sync mode: full)
+# Records: 42715
+# Last change: 2026-12-09 00:48:42 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -8062,6 +8062,7 @@ checkcdn.ru
 checker.feneroldestek.com
 checklicence.net
 checkmarx.cx
+checkmybtrobot.cc
 checkpointviewzen.com
 checkpolicy.site
 checkservicecustomerapi.azurewebsites.net
@@ -13619,6 +13620,7 @@ fc.hjffd.icu
 fc.rsqqq.top
 fc.xcbbx.icu
 fcartakads.site
+fcdnbovres.cc
 fceptthis.biz
 fcfrfxrfrsfs5f.duckdns.org
 fchoula.ddns.net
@@ -14785,6 +14787,7 @@ fuckzachebt.meowmeowmeowmeowmeow.meow.indiahackgod.su
 fuclorland.digital
 fucqw.com
 fudcitydelivers.com
+fudcomcheck.art
 fudgeshop.com.au
 fueda.info
 fuegovermili.ddns.net
@@ -15597,6 +15600,7 @@ gksiluc.com
 gktsk.cyou
 gkttpf.cn
 gkz9877oj.gq
+gl-inet.top
 gl-sup.online
 glacialgocolobay.xyz
 glammonkey.weebly.com
@@ -36324,6 +36328,7 @@ tlngxovpyyuj.org
 tlniurl.com
 tlqertqletql.fit
 tlscat.net
+tlschssl22read.cc
 tlse001hdfuwwgdgpnn.theworkpc.com
 tltlsktelko.ddnsfree.com
 tlwmxqsntmxo.com
@@ -36929,7 +36934,9 @@ ttansy.ddns.net
 ttareyice.jkub.com
 ttasbsj002.ddns.net
 ttbdigitalsolutions.com
+ttctsslre20.cc
 ttewe.quest
+tthcsslread21.cc
 ttincoming.traveltraffic.cc
 ttjann.ddns.net
 ttkl.cc
