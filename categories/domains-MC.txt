@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42715
-# Last change: 2026-12-09 00:48:42 UTC (sync mode: delta)
+# Records: 42721
+# Last change: 2026-12-09 12:52:34 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -7100,6 +7100,7 @@ bzncf.com
 bzone.no-ip.biz
 bzvpjilx.com
 c-tec-support.co.uk
+c.doghodl.com
 c.eredirected.xyz
 c.glb-ru.info
 c.iweibu.com
@@ -24622,6 +24623,7 @@ moonsand.store
 moonsift.store
 moonstrockah.pw
 mooo12.ddns.net
+moooooooooooops.cv
 moore-cgi-pen-drove.trycloudflare.com
 moorim.xyz
 mooroopecamroy.sytes.net
@@ -27627,6 +27629,8 @@ overcome-pmc-conferencing-books.trycloudflare.com
 overcovtcg.top
 overdriventool.ru
 overlapsnowbound.com
+overlord.milky1337.ru
+overlord2.milky1337.ru
 overseas-recognized-athens-oakland.trycloudflare.com
 overthemoonphoto.com
 overwhelm612.xyz
@@ -29540,6 +29544,8 @@ psyhomob.sbs
 psyjkbn.com
 pt-cpaaccountant.com
 pt-sistemaseguro.com
+pt.macbookboost.pr
+pt.macosboost.pro
 ptalaninpatlatirimmmkdh.shop
 ptb-wd3463btrq-uc.a.run.app
 ptciocl.com

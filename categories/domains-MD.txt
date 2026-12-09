@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66814
-# Last change: 2026-12-08 13:21:56 UTC (sync mode: full)
+# Records: 66817
+# Last change: 2026-12-09 12:52:34 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -1316,6 +1316,7 @@
 193333com.com
 1952w4ddc.ru
 195731ii4o.zapto.org
+196135808be492.app.lhr.life
 1974.hopto.org
 1977aee.duckdns.org
 1977ieu5.duckdns.org
@@ -5958,6 +5959,7 @@
 7fa2m.com
 7fc68c82eb47.com
 7fcsb5o.duckdns.org
+7feffc3d6d4b50.app.lhr.life
 7fefo8ax3bk8y2m.ddns.net
 7ff.online
 7fi3cs.duckdns.org
@@ -26713,6 +26715,7 @@ git1ab.com
 gitae.duckdns.org
 gitanes.zapto.org
 gitanes82.zapto.org
+gitcopies.com
 github-58677.portmap.io
 githubapp.online
 githubapp.tech
