@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66818
-# Last change: 2026-12-10 04:15:53 UTC (sync mode: full)
+# Records: 66832
+# Last change: 2026-12-10 19:53:30 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -669,6 +669,7 @@
 0oc9fj.duckdns.org
 0oc9fok6b.duckdns.org
 0og9y6syv.duckdns.org
+0oiwbjaw.win
 0ojf3f2p.duckdns.org
 0olmvwmla.duckdns.org
 0oq.top
@@ -1262,6 +1263,7 @@
 177l477b.duckdns.org
 178dcy1c5.duckdns.org
 178y2c6.duckdns.org
+179.43.175.22.nip.io
 179039c632d4.com
 17a6gb.duckdns.org
 17avqust.duckdns.org
@@ -8600,6 +8602,7 @@ admin-mydocuments.ddns.net
 admin-paymazond.hopto.org
 admin-root.ddns.net
 admin.furstoutountzi.com
+admin.rabbitmqpro.com
 admin1.ddns.net
 admin1121.ddns.net
 admin1323.ddns.net
@@ -26444,8 +26447,10 @@ getlitigeservices.ddns.net
 getmacouscloud.com
 getmedown.ddns.net
 getmeontop.sytes.net
+getmobaxterm.com
 getmoney247.ddns.net
 getmovavi.ru
+getmremoteng.com
 getmyfile.click
 getmyfile.link
 getmytoken-claim.ddns.net
@@ -26457,6 +26462,7 @@ getrecuva.ru
 getrunkhomuto.info
 getsignalapps.com
 getsignalapps.live
+getsmartty.com
 getsqldeveloper.com
 getstatsp.ru
 getthefilenow.com
@@ -32495,6 +32501,7 @@ jacksonpro.zapto.org
 jacksonvillemma.com
 jackyjian1965.hopto.org
 jackyson.dyndns.info
+jacobhealthandwellness.com
 jacquelinepatrickson.net
 jacquettadonaldson.net
 jad.fisbonline.com
@@ -36450,6 +36457,7 @@ login-sicherheit-paypal-mail-service.duckdns.org
 login-verify-i.cloud
 login-xero.ddns.net
 login-yamato.duckdns.org
+login.0oiwbjaw.win
 login.amazone-cominfod41d8cd98f00b20.com
 login.bignaver.com
 login.cw1.ir
@@ -39251,6 +39259,8 @@ mob0esd.ru
 mob1lihelp.ru
 moba-fspin.duckdns.org
 mobapptrack.com
+mobaxterm.dev
+mobaxterm.moba-tek.com
 mobbugfzaz.duckdns.org
 mobengine.xyz
 mobesti.com
@@ -48104,6 +48114,7 @@ raadraadali.ddns.net
 raatphailihy.com
 rabah1627.zapto.org
 rabatcarreaux.com
+rabbitmqpro.com
 rabiwra7mto.ddns.net
 rabobank-security.com
 rabtrolley.nptemp.net
@@ -48880,6 +48891,7 @@ remoteadmintool65.zapto.org
 remoteadmintoolez.zapto.org
 remoteadmintoolrat.zapto.org
 remotecat.ddns.net
+remotedeskmanager.com
 remotes1338.hopto.org
 remotesbuffalo.top
 remoteyamum.zapto.org
@@ -56782,6 +56794,7 @@ to4u3xkh.duckdns.org
 to4uuwbc.duckdns.org
 to5gvxadi.duckdns.org
 to6n4m3a3dor.com
+toadsql.com
 toakira.pro
 toalinto.top
 toastnetwork.freedynamicdns.net
@@ -61571,6 +61584,7 @@ webbalchase009.ddns.net
 webberguitars.com
 webblog-diyafontrirtibat.com
 webcamcheck.online
+webcast-lou-operating-fellowship.trycloudflare.com
 webcodenest.co
 webdata-mijnalerts.duckdns.org
 webdata.ddns.net

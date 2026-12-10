@@ -2,20 +2,20 @@
 
 | File | Type | Category | Records |
 |---|---|---|---|
-| [domains-BP.txt](domains-BP.txt) | Domain | Financial Phishing (BP) | 261094 |
+| [domains-BP.txt](domains-BP.txt) | Domain | Financial Phishing (BP) | 261112 |
 | [domains-CA.txt](domains-CA.txt) | Domain | Cyber Attack (Port Scan, Brute Force etc.) (CA) | 184 |
-| [domains-MC.txt](domains-MC.txt) | Domain | Malware Command Center (MC) | 42722 |
-| [domains-MD.txt](domains-MD.txt) | Domain | Malware Distribution Domain (MD) | 66818 |
+| [domains-MC.txt](domains-MC.txt) | Domain | Malware Command Center (MC) | 42727 |
+| [domains-MD.txt](domains-MD.txt) | Domain | Malware Distribution Domain (MD) | 66832 |
 | [domains-MI.txt](domains-MI.txt) | Domain | Malware Distribution IP (MI) | 199 |
 | [domains-MU.txt](domains-MU.txt) | Domain | Malware Distribution URL (MU) | 759 |
-| [domains-PH.txt](domains-PH.txt) | Domain | Phishing (PH) | 113139 |
+| [domains-PH.txt](domains-PH.txt) | Domain | Phishing (PH) | 113304 |
 | [ipv4-BP.txt](ipv4-BP.txt) | IPv4 address | Financial Phishing (BP) | 106 |
-| [ipv4-CA.txt](ipv4-CA.txt) | IPv4 address | Cyber Attack (Port Scan, Brute Force etc.) (CA) | 1104 |
-| [ipv4-MC.txt](ipv4-MC.txt) | IPv4 address | Malware Command Center (MC) | 10652 |
+| [ipv4-CA.txt](ipv4-CA.txt) | IPv4 address | Cyber Attack (Port Scan, Brute Force etc.) (CA) | 1125 |
+| [ipv4-MC.txt](ipv4-MC.txt) | IPv4 address | Malware Command Center (MC) | 10692 |
 | [ipv4-MD.txt](ipv4-MD.txt) | IPv4 address | Malware Distribution Domain (MD) | 483 |
-| [ipv4-MI.txt](ipv4-MI.txt) | IPv4 address | Malware Distribution IP (MI) | 4140 |
+| [ipv4-MI.txt](ipv4-MI.txt) | IPv4 address | Malware Distribution IP (MI) | 4147 |
 | [ipv4-MU.txt](ipv4-MU.txt) | IPv4 address | Malware Distribution URL (MU) | 64 |
-| [ipv4-PH.txt](ipv4-PH.txt) | IPv4 address | Phishing (PH) | 590 |
+| [ipv4-PH.txt](ipv4-PH.txt) | IPv4 address | Phishing (PH) | 612 |
 | [ipv6-MC.txt](ipv6-MC.txt) | IPv6 address | Malware Command Center (MC) | 6 |
 | [urls-BP.txt](urls-BP.txt) | Full URL | Financial Phishing (BP) | 1021 |
 | [urls-MC.txt](urls-MC.txt) | Full URL | Malware Command Center (MC) | 2054 |

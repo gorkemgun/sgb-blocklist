@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42722
-# Last change: 2026-12-10 04:15:53 UTC (sync mode: full)
+# Records: 42727
+# Last change: 2026-12-10 19:53:30 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -3003,6 +3003,7 @@ aizynfuvo.com
 aj2h.riyll.ru
 ajacxygfte.duckdns.org
 ajapnyakmc.com
+ajax-microsoft.com
 ajaytay.ddns.net
 ajb8.com
 ajer3.softr.app
@@ -3798,6 +3799,7 @@ antvu.xyz
 antynano.ddns.net
 anu-save-bis.net
 anu-send-bis.com
+anubisbox.cfd
 anubisgod.duckdns.org
 anubisiso.duckdns.org
 anubupdate.xyz
@@ -6548,6 +6550,7 @@ bow25.xyz
 box-770.com
 boxes-harvest-cameroon-uniform.trycloudflare.com
 boxli.weebly.com
+boxmanaappp.xyz
 boxsrge.com
 boy-beast.at.ply.gg
 boy241.xyz
@@ -13497,6 +13500,7 @@ fantasiacinematica.online
 fantasydoors1.com
 fantodelt.sbs
 fantpx.xyz
+faoiai68.xyz
 faprqtsd.com
 faprxyjlg.com
 faq-help-center.com
@@ -24857,6 +24861,7 @@ mscupdb.com
 msdllopt.com
 msdn-social.ml
 msdn-social.tk
+msdn.ajax-microsoft.com
 msdntoolkit.com
 msdosnline.com
 mse.theworkpc.com
