@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66817
-# Last change: 2026-12-09 12:52:34 UTC (sync mode: delta)
+# Records: 66818
+# Last change: 2026-12-10 04:15:53 UTC (sync mode: full)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -17090,6 +17090,7 @@ cloudflare-statics.com
 cloudflare.news
 cloudflare.site
 cloudflare.solutions
+cloudflare2protection.com
 cloudfront.site
 cloudguide.in
 cloudjs.live

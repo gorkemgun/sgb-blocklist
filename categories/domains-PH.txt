@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 113108
-# Last change: 2026-12-09 12:52:34 UTC (sync mode: delta)
+# Records: 113139
+# Last change: 2026-12-10 04:15:53 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -4284,6 +4284,7 @@ a101haftaninbirgunindirimi.com
 a101haftaninkampanyasi.se
 a101hakimda.online
 a101haktuelweb.com
+a101harca.store
 a101harcaharcabitmez.great-site.net
 a101harcaharcabitmezm.gtx-cdn.space
 a101harcaharcabitmezurunlerlistesi.com
@@ -4776,6 +4777,7 @@ acardernegi.com
 acarfilo.com
 acarfilo.com.tr
 acarfilo.net.tr
+acarfilo.site
 acarfilogom.com.tr
 acarkurulusu.org.tr
 acascadkx123jkasdas.sbs
@@ -5746,6 +5748,7 @@ adminpanelikestinmi2.icu
 admirableconvoy.top
 admirablemanifestation.top
 admirablenotorious.top
+admirals-personal.com
 admirationambiguous.top
 admirationrepression.top
 admirationsuffice.top
@@ -8025,6 +8028,7 @@ ambercouncil.xyz
 amberfielt.gifts
 ambermist.site
 ambertalents.xyz
+amberterrace.gifts
 ambertraisl.top
 ambiguiteastore.com
 ambiguitypanorama.top
@@ -8571,6 +8575,7 @@ antaiyimin.org
 antallergy.top
 antalyaandtrstate.info
 antalyaantiques.online
+antalyaaquariumtr.com
 antalyagebeemzirme.com
 antalyakartl.net
 antalyakrtbayi.net
@@ -12626,6 +12631,7 @@ baseredundant.top
 baseryardim.com
 basetower.top
 baseuseful.top
+basewise.cc
 bash.dravencia.sbs
 bashirihn.com
 basicallyabsurdity.top
@@ -12960,6 +12966,7 @@ basvurular.ailevegenclik.alkumru.com.tr
 basvurular.ailevegenclik.bugatechnic.com
 basvurular.ailevegenclik.sedesa.com.tr
 basvurular.org
+basvurular123675213.sbs
 basvurular150.com
 basvurularacld.sbs
 basvurularaile150hizmet.com
@@ -14593,6 +14600,7 @@ bilgilikullanici.com
 bilgimaliye.org
 bilgimalumat.com
 bilgimanya.info
+bilgimerkezicepte7852.sbs
 bilgin.gifts
 bilginet.site
 bilginigirin.com
@@ -17496,6 +17504,7 @@ bremkol.com
 brempak.surf
 brempax.capital
 brempo.org
+bremquill.info
 bremstaufel.pro
 brenavokidu.gifts
 brendstauf.pro
@@ -29835,6 +29844,7 @@ dogmaassertive.top
 dogmauggle.top
 dogru-adresten-sorgula.sbs
 dogruadamrte.net
+dogrucicek.com
 dogrudanalinmutlu.shop
 dogrudanbakis.com
 dogrudanmutfaginizda.xyz
@@ -32516,6 +32526,7 @@ egypthelp.online
 egyptivo.com
 ehadysvbassa.com
 ehazine.org
+ehazineasliye.com
 ehazineceza.com
 ehazinedava.com
 ehazinedosya.com
@@ -34390,6 +34401,7 @@ eshotkartim.net
 eshtxbkayeyukle.store
 esicil.net
 esicilgov.com
+esicilmaliye.com
 esicilmaliye.net
 esicilmaliye.org
 esidentialblus.top
@@ -41350,6 +41362,7 @@ girisportal.l5.ca
 girisprbmtrresmi.com
 girisprduyurutr.com
 girisrandevuisleminiz.strangled.net
+girisreferans.pro
 girisresmibnncetr.com
 giriss-akbnkkx.com
 girissbitexen.com
@@ -47953,6 +47966,7 @@ hmbmaliye.org
 hmbmasak.org
 hmbodemeformu.com
 hmbportal.com
+hmbrandevuformu.com
 hmbsorgu.net
 hmbsorgu.org
 hmbuyap.com
@@ -47960,6 +47974,7 @@ hmbvezne.online
 hmbveznedar.com
 hmbveznedar.online
 hmbveznedar.org
+hmbvezneformu.com
 hmdnmfdd.com
 hmeensin-snouc.net
 hmeetstlrerasl.top
@@ -49322,6 +49337,8 @@ i-karcahome.shop
 i-mhrdnal.cfd
 i-nfodegerler.com
 i-paribu.com
+i-s-bankas.blog
+i-s-bankas.live
 i-saglkrnd.cfd
 i-sigorta.pw
 i-sube-kuveytturk.chickenkiller.com
@@ -50086,6 +50103,7 @@ igwamr.click
 igyardimmerkezi.com
 ihanetasla.sa.com
 ihasar.com
+ihazinegovtrts196.b-cdn.net
 ihbarlar.ru.com
 ihbarvar.ru.com
 ihemenbasvur.lol
@@ -52909,6 +52927,7 @@ irujykybi.site
 irysillustrations.com
 is-audi-95ozel.com
 is-bank-guncelislemmerkezi.com
+is-bankasi.live
 is-internet.my-homeip.com
 is-kurpersonelalimi.com
 is-kurpersonelalimlari.com
@@ -53056,6 +53075,7 @@ islem-bilgiler-cepte.life
 islem-islemeli.online
 islem-rndvu.org
 islem-sorgulama-merkez-ekrani.cyou
+islem-ticaret-sepet-35.sbs
 islem-tokikonutbasvurum.vercel.app
 islem-ziratr.cfd
 islem.ailegenclik.net
@@ -55433,6 +55453,7 @@ kaderimdebudamivardi.com
 kaderimizx4.org
 kaderinrotasi.sbs
 kadersiz.shop
+kadifecicek.com
 kadiinadestekol.com
 kadiinaollansiddetlleredurr.com
 kadiinaollansiddettedurde.org
@@ -59630,6 +59651,7 @@ lapyhomagot.world
 laracitytravel.today
 laraegitimkurumu.net
 larcausk.site
+larchhollowco.com
 larchvalepoint.info
 lardanasdwesafasdasd.autos
 larek.vu
@@ -62325,6 +62347,7 @@ mail-ex-onmicrosoft.com
 mail-exch-offd365-us21-mrosfst.com
 mail-exch-us21-app02-omn0sft365-off-svr.com
 mail-for-guest.com
+mail-kafkas-tr.weebly.com
 mail-lastpass.com
 mail-mgm-gov-tr.weebly.com
 mail-mofept-gov-pk-proposaluodatetokoria546hvghkdfgjhbhjdv.pages.dev
@@ -62586,6 +62609,7 @@ mailluggage.top
 mailmale.top
 mailmaths.top
 mailmedium.top
+mailmgm.weebly.com
 mailminimal.top
 mailmost.top
 mailmow.top
@@ -71630,6 +71654,7 @@ omniaconsultingparma.it
 omnicom-hiring.com
 omnicom-jobs.com
 omnifla.online
+omoye.vercel.app
 ompilationaffir.top
 omputerfragran.top
 omrileodegvnc.net
@@ -90175,6 +90200,7 @@ sonkampanyalarisorgulayinkayitolun.net
 sonkampanyavehaberlerisorgula.net
 sonkazzandiraanfirsatlarrr.xyz
 sonkezbrayaynlyrzsznrd.club
+sonkmpnyasbdrs4252.info
 sonkmpnyasf101.com
 sonkonutislemleri.com
 sonkzndrlermdensadtas.icu
@@ -94355,6 +94381,7 @@ takisleriyigider.online
 taklaciguvercinsevenlerdernegi.myshopify.com
 taklefoam.top
 taklidimduzene.click
+taklscads.click
 takltakltmasvdasb.com
 takltastlamvdas.com
 takpasbarobirlikorgtrgiris.co.vu
@@ -94564,6 +94591,7 @@ tapurandevucum.net
 tapurandevudanisma.web.app
 tapurandevugncel.web.app
 tapureko.store
+tapusal.web.app
 tapusorgu.tkgmturkiye.org
 tapuuhizlirndvulaninhmennnn.lat
 tapuzafo.com
@@ -94670,6 +94698,7 @@ tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
+tarmkoppmarkonlsitecuk.blogdns.com
 tarmkoppmarkonlsitevik.writesthisblog.com
 tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
@@ -97896,6 +97925,7 @@ toplukonutlsmler.org
 toplukonutonay.xyz
 toplukonutprojesi.com
 toplukonutsignalgiris.vercel.app
+toplukonuttbilgialll.site
 toplukonuttoki.com
 topluluk-t.garden
 topluluknet.org
@@ -109665,6 +109695,7 @@ xn--edvltgrhiznt-bnc.app
 xn--edvltgrklm-k9b.app
 xn--egirisorgula-8mch.app
 xn--egiriyaptdevlet-d6ck.app
+xn--ehli-snnet-nedir-diyanet-0sc.zuena.it
 xn--eklwml-uf0c.top
 xn--emlakxcamm-5ub.net
 xn--emlaxkcemmder-ugb.net

@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261082
-# Last change: 2026-12-09 12:52:34 UTC (sync mode: delta)
+# Records: 261094
+# Last change: 2026-12-10 04:15:53 UTC (sync mode: full)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -2295,6 +2295,7 @@
 12211455441554555889890.xyz
 12211455441554555889892.xyz
 122121222222221.duckdns.org
+12213212254122455122455224592.sbs
 1222233122455666512255993.xyz
 1222233122455666512255996.xyz
 122224457999989999089093.xyz
@@ -27543,6 +27544,7 @@ aracmuayenemerkezim.com
 aracmuayenemial.com
 aracmuayenemiz.com
 aracmuayenemnezaman.com
+aracmuayenemtuvturk.lol
 aracmuayenemym.net
 aracmuayenen.xyz
 aracmuayenenhemen.xyz
@@ -45138,6 +45140,7 @@ bireyselformekrani.duckdns.org
 bireyselforum-katil-ozel-online.ml
 bireyselgaranti-mobil.ga
 bireyselgarantifirsatlari.cf
+bireyselgarantifirsatlari.ph
 bireyselgarantifirsatlari.tk
 bireyselgarantihediyeleri.ga
 bireyselgarantihediyeleri.ml
@@ -97204,6 +97207,7 @@ frsatlarintamzamani.net
 frsatlarkaplznrzdas.com
 frsatlarkarli.duckdns.org
 frsatlarkcrmaskazan.duckdns.org
+frsatlarkmpnyabasv42942.online
 frsatlarladoluyaam.site
 frsatlarlasznleyzsatnaln.com
 frsatlarozeldeburdaa1o1de.blogspot.com
@@ -97230,6 +97234,7 @@ frsgeldibralarda.com
 frsitsdemasbrdayzs.tech
 frsllrmskmczskkkckczc.click
 frslr0shop.shop
+frsltarkmpya3129.online
 frsltkbzlhld.online
 frsltrkmpnyabsvr.info
 frsltrkmpnyabsvr.live
@@ -98122,6 +98127,7 @@ garantbbvasubemart.com
 garantbbvasubesikam12.com
 garantbbvasubesiniz.com
 garantbbvatk.com
+garantbbvatr.com
 garantbbvatr.online
 garantbbvbank.com
 garantbbvkredi500bintl.net
@@ -151534,6 +151540,7 @@ kmnpyaaabsvrrrprmsynn.pro
 kmnpyaabasvurruuusonfrstlarr1348212.online
 kmnpyaagarantbasvurusu.info
 kmnpyaagarantbasvurusu.pro
+kmnpyabsvrpsmyn43.online
 kmnpyfirsatemeklisendemony.shop
 kmnsdalkjnelk.net
 kmntpcanyacan23.cfd
@@ -162320,6 +162327,7 @@ microsoft-server51232.net
 microsoft365support.org
 microsoftdatacentreupdate.info
 microsoftupdata.tk
+microsoftupdate.online
 microsoftupdate.top
 mididenyo.net
 midin.ru
@@ -163594,6 +163602,7 @@ mobilacikdenizaltindoviz.com
 mobilacikdenizaltinhesap.com
 mobilacikdenizbank.com
 mobilacikdenizbankkredi.net
+mobilacikdenizbasvuru.vercel.app
 mobilacikdenizcepsubesi2019.com
 mobilacikdenizcepsubesi2019.info
 mobilacikdenizcepsubesi2019.net
@@ -165314,6 +165323,7 @@ mobiltr-islemler.com.tr
 mobiltr-islemlerin.com.tr
 mobiltr-islemlerle.com.tr
 mobiltr-siparis.com.tr
+mobiltracikdenizbasvuru.vercel.app
 mobiltrafikveznesi.ml
 mobiltrbasvuruportali-besinciyilaozel-tr.tk
 mobiltrbn2022-tekno-2022gunlerimusterilerimizle.com
@@ -243916,6 +243926,7 @@ www-maximum-iscep-giris.gq
 www-maximum-iscep-kampanya.ga
 www-maximum-iscep-katilim.ga
 www-maxsimumwebgiris.com
+www-mediacpt-veptn-tblt.myonlineportal.ch
 www-merkez-bankasi-aidat-gov.tk
 www-merkez-bankasi.com
 www-merkezbankasi-aidat-iadeler-gov.tk
@@ -254527,6 +254538,7 @@ yeniparbucoinhdiyesihmnkytol.com
 yeniparbugirs.com
 yeniparibu.xyz
 yenipartidestek.duckdns.org
+yenipartiyanimda.com
 yenipazarakdaiadlerinizbasladi.com
 yeniperspektif.site
 yenipjod25.icu
