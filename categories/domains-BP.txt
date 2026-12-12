@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261162
-# Last change: 2026-12-12 04:17:11 UTC (sync mode: delta)
+# Records: 261199
+# Last change: 2026-12-12 20:49:26 UTC (sync mode: full)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -1875,6 +1875,7 @@
 10ekim-sabahfirsatlari-101.com
 10ekimindi10.org
 10eylulakfirsatlar.online
+10facebook-password-update-alert-changepassword.ph
 10gb-denizbank.com
 10gb-enpara.com
 10gb-evdekal-duyurutrweb.com
@@ -2518,6 +2519,7 @@
 129-147-1-2-1.shop
 1290626590.xyz
 1290626594.xyz
+1291919199191912.webredirect.org
 12919219919293129121.webredirect.org
 129402.cloud
 12943h2382g37329g378.fun
@@ -34564,6 +34566,7 @@ basvuruform-btcturk.net
 basvuruform-devlet.tk
 basvuruform-eaidatdoldur.com
 basvuruform-tabletdestegi.com
+basvuruform.info
 basvuruformdoldurfer.duckdns.org
 basvuruformkapisi.blog
 basvuruformkapisi.wpcomstaging.com
@@ -85151,6 +85154,7 @@ ekstra-kampanya.xyz
 ekstra-karaca.net.tr
 ekstra-katalog.shop
 ekstra-limit.online
+ekstra-lndirim-firsatlari-kapinda.com
 ekstra-nisanfirsat.online
 ekstra-ozel-firsatlar.xyz
 ekstra.agency
@@ -92096,6 +92100,11 @@ facebookloginanimal.com.ph
 facebookloginapparel.com.ph
 facebookloginapponline.com.ph
 facebookloginapponline.ph
+facebookloginassistantphssssssss.com.ph
+facebookloginassistantphsssssssss.com.ph
+facebookloginassistantphssssssssss.com.ph
+facebookloginassistantphsssssssssssssss.com.ph
+facebookloginassistantphssssssssssssssss.com.ph
 facebookloginbase.org.ph
 facebookloginbookbook.ph
 facebookloginbookbrandvibe.ph
@@ -92534,6 +92543,7 @@ fasos.nicepage.io
 faspolouy.online
 fasrt.nichesite.org
 fast-boxes.com
+fast-market.cfd
 fast-page.shop
 fast.my-style.in
 fastagahae.online
@@ -110470,6 +110480,7 @@ haftanin-firsatlari.cfd
 haftanin-firsatlari.com
 haftanin-firsatlari.com.tr
 haftanin-firsatlarii-com.site
+haftanin-flrsati-kapinda.com
 haftanin-gunleri.com.tr
 haftanin-indirimleri-firsat-com.online
 haftanin-indirimleri-tr.online
@@ -117111,6 +117122,8 @@ hemenanindasendeal.site
 hemenanlikkayit.xyz
 hemenappr2.is-best.net
 hemenarabakirala.com.tr
+hemenarabakirala.net.tr
+hemenarabakiralama.com.tr
 hemenarabakm.com
 hemenarabanburada.net
 hemenarabanikirala.online
@@ -117118,6 +117131,7 @@ hemenaracinikirala.com.tr
 hemenaracinikirala.xyz
 hemenarackirala-yolcu360.com
 hemenarackirala.net
+hemenarackirala.net.tr
 hemenarackirala360dan.online
 hemenarackiralama.com
 hemenarackiralama.com.tr
@@ -117539,6 +117553,7 @@ hemenkgmsorgula.click
 hemenkiraladim360.net
 hemenkiralafilo.com
 hemenkiralagarenta.com
+hemenkiralama.com.tr
 hemenkiralarim.online
 hemenkiralarim.xyz
 hemenkiralariz.com
@@ -122550,10 +122565,12 @@ hizlialveris.com.tr
 hizlianindaalisveris.com.tr
 hizlianindaalisveris.online
 hizlianindaalisveris.xyz
+hizliarabakirala.com.tr
 hizliarabakirala.net
 hizliarabakirala.site
 hizliarabakirala.tk
 hizliarabakiralama.com
+hizliarabakiralama.com.tr
 hizliarabakiralama.net
 hizliarabakiralama.site
 hizliarabalarkirala.com.tr
@@ -122565,10 +122582,12 @@ hizliaracgecisilieriniz.sbs
 hizliaracinikiralama.com
 hizliaracinikiralamak.com
 hizliarackirala.cloud
+hizliarackirala.com.tr
 hizliarackirala.net
 hizliarackirala.nl
 hizliarackiralama.bar
 hizliarackiralama.com
+hizliarackiralama.com.tr
 hizliarackiralama.rest
 hizliarackiralama.shop
 hizliarackiralama.xyz
@@ -123430,6 +123449,7 @@ hizlikredimerkezi.com.tr
 hizliksasdfontorcun.net
 hizlikullan.app
 hizlikullanicigirisi.click
+hizlikurumsalfilo.com
 hizlilar.gay
 hizlilar.name.tr
 hizlilargibiler.shop
@@ -123570,6 +123590,7 @@ hizliotokiralama.net
 hizliotomatikgecislerhgsgecisle.blogspot.com
 hizliotomatikgecislersizlerle.blogspot.com
 hizliotomobilimizyerlivemilli.net
+hizliotomobilkiralama.com
 hizliotomtkgecs.blogspot.com
 hizliotoodgecistleri.bond
 hizliotorezervasyon.online
@@ -129958,6 +129979,7 @@ ilan-sepetalim.com.tr
 ilan-sepetleri-burda.com
 ilan-sepetlerimiz-alisveris.com
 ilan-servis.com.tr
+ilan-siparishizmetleri.sbs
 ilan-siparisver.online
 ilan-tedarik.com
 ilan-ticaretler.com
@@ -154727,6 +154749,7 @@ ksadcasklckdaskcads.sbs
 ksadhasgda.click
 ksajnahqa.com
 ksakjdkf.com.tr
+ksalnkcrfsagnlerim.cfd
 ksalotmrlk4.duckdns.org
 ksaylarikrca.top
 ksaylrikrca.cfd
@@ -155079,6 +155102,7 @@ kurumodemeleri.ml
 kurumportal.org
 kurumsal-akbank.com
 kurumsal-alim.com.tr
+kurumsal-denizbank-kredi.duckdns.org
 kurumsal-denizdovizbank.com
 kurumsal-e-devlette-iade2021-guvenli-destek-ekibi.xyz
 kurumsal-e-devlette-iade2021-guvenli-destek.xyz
@@ -157596,7 +157620,13 @@ login-bonus-tr.space
 login-cep-teb.finansmerkezi.online
 login-check-accountsunlockid.com
 login-edevlet-kart-iademgovtr.org
+login-facebook-check-data.ph
+login-facebook-check-extra-login.ph
 login-facebook-com.ml
+login-facebook-extra-data.ph
+login-facebook-login-data-secure.ph
+login-facebook-login-extra-secure.ph
+login-facebook-login-secure.ph
 login-hizmet-turkiye-gov.iptvexpertise.com
 login-htmi.com
 login-ingbank-odblokowac.info
@@ -177348,6 +177378,7 @@ onlinetuvturkrandevual.com
 onlinetvturkrandevum.click
 onlineurunlerdeindirim.com.tr
 onlineurunlerim.com.tr
+onlineurunlerim.duckdns.org
 onlineurunlerimizi.com
 onlineurunsepeti.com.tr
 onlineurunun.net
@@ -197451,6 +197482,7 @@ safwqrfsdhasdf.one
 safya-e-geri-ucret-alma.xyz
 sag520s5.site
 sagaj.com
+saganinyildizlari.ph
 sagardas.chickenkiller.com
 sagarrt.com
 sagaslghakh.cfd
@@ -197696,6 +197728,7 @@ sahanelerimalirgelirfirstlarim.com
 sahanelirimibirakinaliyimkacairmadan.com
 sahanepersbmcell.com
 sahaneyeniliklergeldi.com
+sahaninyi-ldizlari.ph
 sahanlerinsahanesikacmazsinalirisin.com
 sahanneindirimleri.com
 sahbibinden.com
@@ -198032,6 +198065,8 @@ sahibinden-get.mobilsepetalim-35.sbs
 sahibinden-get.mobilsepetalim-40.sbs
 sahibinden-get.mobilservis-1.sbs
 sahibinden-get.mobilservis-15.com
+sahibinden-get.mobilservis-36.sbs
+sahibinden-get.mobilservis-37.sbs
 sahibinden-get.mobilservis-84.sbs
 sahibinden-get.mobilservisi-15.sbs
 sahibinden-get.mobilservisim.com
@@ -200865,6 +200900,7 @@ sahibjnden-guvenli-ode.com
 sahibkinden.com
 sahiblnden-paramgvnde.com
 sahiblnden-parenguvende.online
+sahiblndendestekparamguvende.com
 sahiblndenguvende.com
 sahibnden-guvenliodeme.online
 sahibnden-param-guvende.co
@@ -201008,6 +201044,7 @@ sahnedeyizbaba.net
 sahravakif.website
 sahribinden-odeme.com
 sahribindenget-online.com
+sahsaninyildizlari.ph
 sahsibilgilendirme.com
 sahtedom9999.duckdns.org
 sahteyuz.gq
