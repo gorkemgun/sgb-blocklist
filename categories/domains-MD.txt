@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66832
-# Last change: 2026-12-10 19:53:30 UTC (sync mode: delta)
+# Records: 66845
+# Last change: 2026-12-12 04:17:11 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -12968,6 +12968,7 @@ bestdigital-music.ru
 bestdove.in.ua
 bestemys.com
 bestframingnailerreview.com
+besthappyfamily.com
 bestmade.xyz
 bestmg.info
 bestmix.ga
@@ -17021,6 +17022,7 @@ clock-witness.com
 clockdoplannow.hopto.org
 clockupdate.com
 clodflarechk.com
+cloflare-codes.beer
 clork.ru
 close-h.xyz
 closeconection.duckdns.org
@@ -20524,6 +20526,7 @@ disszb4mb.duckdns.org
 dist2118.duckdns.org
 distedc.com
 distinctivecarpet.com
+distnode.biz
 distract12.ddns.net
 distributorgalvalumeimport.com
 ditcusvrcbbeygiyh.org
@@ -21392,6 +21395,7 @@ duckdnshosting.duckdns.org
 ducknukem.duckdns.org
 duclog23.duckdns.org
 ducservices.no-ip.org
+dude-understand-oem-its.trycloudflare.com
 dude2014.ddns.net
 dudu158.hopto.org
 duebnsfhamskfh.net
@@ -24102,6 +24106,7 @@ fastfilenext.com
 fastflux.ug
 fastgosn.ddns.net
 fasthelprak3191212.bid
+fastpkg64.cc
 fastrepair-schijndel.nl
 fastretail.be
 fastsafety.ddns.net
@@ -27121,6 +27126,7 @@ goodoldtoupdates.win
 goodoldtoupdating.download
 goodoldtoupdating.trade
 goodperiods.pw
+goodpersonofourcentury.com
 goodsapport32112123.tk
 goodsapport3211212345678.tk
 goodsdnss.info
@@ -36132,6 +36138,7 @@ list-fix-mark.com
 list-point-army.com
 listcool.info
 liste.life
+listen-adware-dive-shipping.trycloudflare.com
 listercvnh.zapto.org
 listospordi.duckdns.org
 liszjnvz.info
@@ -48953,6 +48960,7 @@ reproart.ddns.net
 reproduce346768.xyz
 repsecure81.ddns.net
 repteckonitd.com
+reptllsch01.cc
 repwasswithhow.com
 repwmnaqra.org
 repyjfymtwrp.info
@@ -58384,6 +58392,7 @@ ukraineup.hopto.org
 ukranianhorseriding.net
 ukrbezpeka.online
 ukrguard.org
+ukrineis.great-site.net
 ukroekrinatuhof.ddns.net
 ukseca8425.ddns.net
 uksrkjhelj.duckdns.org
@@ -58454,6 +58463,7 @@ umqsqqmcgg.duckdns.org
 umrsukgmnjxhcrcyik.me
 umrybniebvasaaa.com
 ums03e5x.duckdns.org
+umttlsche01.cc
 umuchu.hopto.org
 umuoji.hopto.org
 umur-aja.duckdns.org
@@ -59926,6 +59936,7 @@ verify.federal-docviewer.com
 verify.mobile-activity-session.site
 verify.service.com-5464825879854.site
 verify.session-customer-activity.site
+verify.windows-upgrade.app
 verify0-secured7.ddns.net
 verify001accnts.ddns.net
 verify002.hopto.org
@@ -61375,6 +61386,7 @@ wayfarerbest.com
 wayhost.ddns.net
 wayl511.ddns.net
 waynelimck.com
+waysmakeyourlifebetter.com
 waytovwmk40.ddns.net
 wayufilm.com
 wazatddelaf.com
@@ -62218,6 +62230,7 @@ windows-update.hopto.org
 windows-updates.com
 windows-updates.network
 windows-updates.services
+windows-upgrade.app
 windows10-11.ddns.net
 windows10.zapto.org
 windows13.ddns.net
