@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 113586
-# Last change: 2026-12-12 20:49:26 UTC (sync mode: full)
+# Records: 113602
+# Last change: 2026-12-13 09:08:00 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -682,6 +682,7 @@
 1111111110.sbs
 1111111110000000.sbs
 111111111111111.online
+11111111111111221111111.webredirect.org
 111111111111uu11.xyz
 111111125.sbs
 11111128200049.bounceme.net
@@ -4105,6 +4106,7 @@ a101.aldinaldinyilbasinaozel.com.tr
 a101.aldinaldinyilbasiozel.com.tr
 a101.alisveris-sepetinde-10.sbs
 a101.aralikayinaozelfirsatlar.online
+a101.aralikayinineniyilerisiyiz.com
 a101.aralikfirsatlari.com
 a101.axlxzsvr-waary.xyz
 a101.ayin-kampanyalari.com
@@ -9302,6 +9304,7 @@ aracimisigortala.net
 aracimizmuayenede.com
 aracimizmuayeneli.net
 aracimizsorgulayin.net
+aracimkapimdagelsin.com
 aracimkapimdaolur.xyz
 aracimlmuayne.com
 aracimmikiralik.com.tr
@@ -11665,6 +11668,7 @@ avsarackirala.com
 avsarackirala.online
 avsarackiralafilo.net
 avsarackiralamafilo.com
+avsaracmerkezi.com
 avsarotokiralama.online
 avsarotomobil.online
 avsbaerd.giize.com
@@ -14658,6 +14662,7 @@ bilgilendiriyorum.abrdns.com
 bilgilendirme-cim.com
 bilgilendirme-shop.online
 bilgilendirme-tr.online
+bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmelerimiz.abrdns.com
@@ -30296,6 +30301,7 @@ dosemute.top
 dosepatient.top
 doserebuilda.top
 dosewifea.top
+dosfilo.com
 dosmylighthouse.com
 dostaneyardim.xyz
 dostkapisi.org
@@ -50643,6 +50649,7 @@ ile-onlinealisveris.com.tr
 ile-satisim.com
 ile-sepet-islemler.com.tr
 ile-sepet-islemleri.net.tr
+ile-sepet-islemleri.org.tr
 ile-sepetiniz.com.tr
 ile-sepetlerim.com.tr
 ile-simdi-siparis.com
@@ -58500,6 +58507,7 @@ kocrental.org
 kocrentfilo.net
 kocsigortam.com
 kocsistema.info
+koctas-lndirim-kampanyasi.opik.net
 koctas.live
 koctasbursa.com.tr
 koctass.com
@@ -63518,6 +63526,7 @@ marinetemperament.top
 marinewholesome.top
 marineyoung.top
 mariogiris.dev
+mariotrswitch.com
 mariposa.icu
 maritimedetention.top
 maritimeratify.top
@@ -73550,6 +73559,7 @@ otokocarabakirala.com.tr
 otokocarabakiralama.com.tr
 otokocarackirala.com.tr
 otokocarackirala.net.tr
+otokocavis.com
 otokocaviskiralama.net
 otokocfilo.net
 otokocfilo.org
@@ -74555,6 +74565,7 @@ papara.website
 papara724t.com
 paparaa.org
 paparaappssite.com
+paparaborsa.com
 paparacoin.com.tr
 paparaemenkuldegerler.com
 paparahelp.co.vu
@@ -80578,6 +80589,7 @@ racktime.top
 radanex.com.tr
 radanex.xyz
 radanexpanel.xyz
+radarkredi.com
 radarkredi.online
 radarpanic.top
 radarpublico.live
@@ -99682,6 +99694,7 @@ trendyolhediyeceki.xyz
 trendyolhedyebakiye.co.vu
 trendyoli.click
 trendyolicloud.com
+trendyolinc.com
 trendyolindirim.xyz
 trendyolj.com
 trendyolk.com
@@ -102166,6 +102179,7 @@ ularlar.site
 ulasamazsin.net
 ulasamazsin.site
 ulasamazsin.space
+ulasfilo.online
 ulasimkarthediye.pro
 ulastakarastlamasdabulamadiorta.net
 uldgdestek.org
@@ -107901,6 +107915,7 @@ wjtidb.top
 wjuhut.top
 wjulbucks.info
 wkanclkqnrfhesbfei.world
+wkfwzhf.com
 wkjvvyrb3d.storage.googleapis.com
 wkwr220.cn
 wladimirfoundatation.co
@@ -110108,6 +110123,7 @@ xn--dyson-turkye-fgb.com
 xn--dysontrkiye-yhb.com
 xn--e-devlet-online-deme-jbc.com
 xn--e-devlet-rapor-merkez-4gd.shop
+xn--e-devlet-rapor-merkez-4gd.site
 xn--e-devletm-2pb.net
 xn--e-dvltimbasvurudestekdmesi-wvc.online
 xn--e-iadeaidatsorgu-ldd.app

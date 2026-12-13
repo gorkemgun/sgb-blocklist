@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261199
-# Last change: 2026-12-12 20:49:26 UTC (sync mode: full)
+# Records: 261215
+# Last change: 2026-12-13 09:08:00 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -78623,6 +78623,7 @@ e-saglikpandemigovisgiris.com
 e-saglikyardimpandemi.com
 e-sahibinden.ile-sepet-islemleri.info.tr
 e-sahibinden.online-odemelerim.sa.com
+e-sahibindenn.ile-sepet-islemleri.org.tr
 e-sanalhizmetler-yapikredi.com
 e-sanalhizmetler-yapikredi.org
 e-sanalp-ttmarket.com
@@ -92093,6 +92094,7 @@ facebooklogin-medical.ph
 facebooklogin-news.ph
 facebooklogin-pets.ph
 facebooklogin-za-zone.ph
+facebooklogin33bank.com.ph
 facebookloginaccess-tr.com.ph
 facebookloginalpha.com.ph
 facebookloginambulance.com.ph
@@ -92100,6 +92102,7 @@ facebookloginanimal.com.ph
 facebookloginapparel.com.ph
 facebookloginapponline.com.ph
 facebookloginapponline.ph
+facebookloginassistantphsssssss.com.ph
 facebookloginassistantphssssssss.com.ph
 facebookloginassistantphsssssssss.com.ph
 facebookloginassistantphssssssssss.com.ph
@@ -92125,11 +92128,13 @@ facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
 facebooklogindatabases-media.ph
+facebooklogineditorbiz.ph
 facebooklogineditordeal.ph
 facebookloginentrada.com.ph
 facebookloginentrance.com.ph
 facebookloginentrancepage.com.ph
 facebookloginepsilon.com.ph
+facebookloginextrapage.com.ph
 facebooklogineye.com.ph
 facebookloginf.com.ph
 facebookloginfairbandfactory.org.ph
@@ -92158,6 +92163,7 @@ facebookloginfinance-rich.ph
 facebookloginfinanceforum.com.ph
 facebookloginfinancehelp.com.ph
 facebookloginfitnesspage.com.ph
+facebookloginflight.com.ph
 facebookloginfloristonline.com.ph
 facebookloginfranchise.com.ph
 facebookloginfriends-anime.com.ph
@@ -92165,6 +92171,7 @@ facebookloginfriends-art.com.ph
 facebookloginhelp-denmark.com.ph
 facebookloginideas-help.ph
 facebookloginideas-resourceguidebook.ph
+facebookloginideas-secure.com.ph
 facebookloginlabd.com.ph
 facebookloginlabe.com.ph
 facebookloginlabe.net.ph
@@ -92185,6 +92192,7 @@ facebookloginleads.com.ph
 facebookloginmysteryk.com.ph
 facebookloginnuzen.ph
 facebookloginonlinelegal.com.ph
+facebookloginonlineuser.com.ph
 facebookloginonlinezvr.com.ph
 facebookloginpage-interior.com.ph
 facebookloginparty.com.ph
@@ -92206,6 +92214,7 @@ facebookloginstellar.net.ph
 facebookloginstream.org.ph
 facebookloginstreamline.com.ph
 facebookloginstrends.net.ph
+facebookloginteam.com.ph
 facebookloginuser-confirm.ph
 facebookloginuser-updateinfo.ph
 facebookloginuser.com.ph
@@ -109173,6 +109182,7 @@ guvenodeme.tk
 guvenodemesi.tk
 guvenodemeyaps.com
 guvenoto.xyz
+guvenotoyedekparca.online
 guvenparamsahibinden.com
 guvenparamsahibindencom.com
 guvenpazari.net
@@ -123597,6 +123607,8 @@ hizliotorezervasyon.online
 hizliotoserviscilikmerkezleri.net
 hizliotoservisciliktebizlerle.blogspot.com
 hizliotoservisdegecis.blogspot.com
+hizliotoyedekparca.online
+hizliotoyedekparca.site
 hizliotoyolhgsyuklecorp.ga
 hizlioyun.cc.dvrlists.com
 hizlipaketler.cf
@@ -157625,6 +157637,7 @@ login-facebook-check-extra-login.ph
 login-facebook-com.ml
 login-facebook-extra-data.ph
 login-facebook-login-data-secure.ph
+login-facebook-login-extra-data.ph
 login-facebook-login-extra-secure.ph
 login-facebook-login-secure.ph
 login-hizmet-turkiye-gov.iptvexpertise.com
@@ -169277,6 +169290,7 @@ netdestekler.tk
 netdizayn.xyz
 netdunya.online
 neteller-garantibbva.ph
+netfacebookloginassistantphsssssssss.com.ph
 netfaturaode.com
 netfaturaodeme.club
 netfaturaservis.com
@@ -185128,6 +185142,7 @@ phazinemaliyeiade8.com
 phbimcelll.com
 phdenizbank.com
 pheaka.ru.com
+phfacebookloginentrada.com.ph
 phi-sadohgsz-xyz.cdn.ampproject.org
 philadelphite.com
 philiater.com
@@ -200076,6 +200091,7 @@ sahibindenget.com.tr
 sahibindenget.ga
 sahibindenget.guvenleodetr.com
 sahibindenget.ilan-siparishzmetleri.sbs
+sahibindenget.ilanislemleri.com
 sahibindenget.ilanlar-m.com.pl
 sahibindenget.ilanlar.com.pl
 sahibindenget.ilanlarimiz.com.pl
