@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42729
-# Last change: 2026-12-12 04:17:11 UTC (sync mode: delta)
+# Records: 42738
+# Last change: 2026-12-14 15:46:14 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -3924,6 +3924,7 @@ api.microsoft-ns1.com
 api.microsoftlab.xyz
 api.north-star.vip
 api.notely.fun
+api.nvalt-manager.com
 api.oeredrt.com
 api.openedr.eu.org
 api.oursupersk.com
@@ -11557,6 +11558,7 @@ drives.googlecloud.live
 driveshare.pub
 drivestorage.online
 drivestransfer.com
+drivewindows.com
 driving32.xyz
 drk12.duckdns.org
 drkgatevservicceoffice.net
@@ -23137,7 +23139,9 @@ mailer-support.online
 mailer.pmayindia.com
 mailerdaemon.info
 mailerdaemon.online
+mailgoogle.app
 mailgoogle.info
+mailgoogle.net
 mailinfo-bh.com
 mailkeyboard.com
 maill.ddns.net
@@ -23993,6 +23997,7 @@ michaelawingrovecounselling.com
 michaellama.com
 michaelnathan325.xyz
 michaelshost.ddns.net
+michaelstudiolab.com
 michari.com
 michxgfirmslg.com
 micnosolt.com
@@ -36730,6 +36735,7 @@ travel-sagem-distant-potential.trycloudflare.com
 travel.image-gene-saver.it.com
 traveladvnow.com
 travelbooknow.org
+travelbuildmarketing.com
 travelconfidently.com
 traveldials.com
 traveldog.org
@@ -38701,6 +38707,7 @@ vietvn.org
 view-document-online.onrender.com
 view.inteleksys.com
 viewdoc.online
+viewinvoicepdf.com
 vifbn.com
 vigaspino.com
 vigave.com
@@ -41137,6 +41144,8 @@ xm65lwf0pr2e.workers.dev
 xmcniiadpwqw.site
 xmdijbahp.com
 xmerklz53332.com
+xmetaads-viewinvoicepdfcom.vercel.app
+xmetavn.b-cdn.net
 xmiqjzgkh.com
 xmlutgdlfxpvdns.cn
 xmr-eu1.nanopool.org

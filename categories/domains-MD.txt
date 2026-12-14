@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66845
-# Last change: 2026-12-12 04:17:11 UTC (sync mode: delta)
+# Records: 66847
+# Last change: 2026-12-14 15:46:14 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -36376,6 +36376,7 @@ loc16-caixabank.ddns.net
 loc2-caixabank.ddns.net
 loc20-caixabank.ddns.net
 loc9-caixabanke.ddns.net
+localaiphotoshop.com
 localegem.net
 localhostserver8080.ddns.net
 localipgeo.com
@@ -41221,6 +41222,7 @@ ne8rav7w.duckdns.org
 nea90ms.duckdns.org
 neanlatynsen.com
 neap8qsu.duckdns.org
+near-copper-alligator.myfilebase.com
 nebap33781.ddns.net
 nebiltech.shop
 nebulapanel.com
