@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 113602
-# Last change: 2026-12-13 09:08:00 UTC (sync mode: delta)
+# Records: 113635
+# Last change: 2026-12-14 01:02:52 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -47,6 +47,7 @@
 012601.com
 013jgoy.cn
 01829374.duckdns.org
+018512666512.cloud
 019506.cn
 019d442a-endpoint.com
 019d442e-endpoint.com
@@ -713,6 +714,7 @@
 113912-coinbase.com
 1145456225.cloud
 11472-coinbase.com
+115535235.sbs
 117-34-966-111.com
 1190855456453.cloud
 11923-coinbase.com
@@ -1942,6 +1944,7 @@
 25temmuzguzelsiparis.cloud
 26012024.com
 2612611.xyz
+26126981262298.cloud
 2616160175.cloud
 2616766158.cloud
 26222654526852.cloud
@@ -2707,6 +2710,7 @@
 51521124235.com
 515555456465.cloud
 515add09.hwqwwrh.com.cn
+516616002176.cloud
 516867200712.cloud
 5169426237609.cloud
 518256-coinbase.com
@@ -6833,6 +6837,7 @@ akronesafyonthermalspa.com
 akronesotelafyons.com
 akronestermalhotel.com
 akronesthermalafyon.com
+akronesthermalspa.com
 akronesthermalspaotel.com
 akronneshotel.com
 akrtthgefrstskfsfskksgkwgwqs.online
@@ -11537,6 +11542,7 @@ aviskiralamalar724.site
 aviskiralikaraba.com
 aviskiralikaracfilosu.online
 aviskiraoto.online
+aviskocrentacar.com
 aviskocturkiye.com
 aviskurumsalotokoc.com
 avislearackirala.ml
@@ -11564,6 +11570,7 @@ avisotokiralama.site
 avisotokoc.net
 avisotokocfilo.com
 avisotokoconline.com
+avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
 avisotomobilkiralama.com
@@ -14819,6 +14826,7 @@ bilsenleodeltmorandevlu.net
 bilsenvakfi.net
 bilsenvakfi.org
 bilsesavasiyorumdahanelerle.sbs
+bilyoner.vip
 bilyoneri.com
 bim-aktuel.bounceme.net
 bim-cellsonlineodeme.com
@@ -15560,6 +15568,7 @@ bireysl.website
 bireysllislmr.pro
 bireyslvakifkredilr.xyz
 birfinance.com
+birgulcicekci.com
 birgulususebepolur.sbs
 birgulususebepolur1.sbs
 birgundegkargo1011.online
@@ -20574,6 +20583,7 @@ cepte-eylul.net.tr
 cepte-eylul.org.tr
 cepte-eylul.web.tr
 cepte-inter.my-homeip.de
+cepte-internet-sube.my-homeip.de
 cepte-islemleriminz-garanti.duckdns.org
 cepte-klima.xyz
 cepte-lndirim-flrsatlari.duckdns.org
@@ -28979,6 +28989,7 @@ dijitalbasvuru-simdikampanya.duckdns.org
 dijitalbasvurugiris-denizacik.com
 dijitalbbvaagiiriisincepte36422.top
 dijitalbbvaagirsim46523.top
+dijitalbbvvaa3251.top
 dijitalbbvvaagirisincepte2531.top
 dijitalbilgi-giris.sbs
 dijitalbilgi-giriskampanya.sbs
@@ -31221,6 +31232,8 @@ e-devlet-iademerkezi2022.net
 e-devlet-iadesistemi.luinator.dev
 e-devlet-kap-s.vercel.app
 e-devlet-kapisi.online
+e-devlet-merkez-raporu.xyz
+e-devlet-merkez-risk-raporu.xyz
 e-devlet-online-aidat-iade-govttr139.ga
 e-devlet-online-aidat-iade-sistemi-govtrvt707.tk
 e-devlet-online-aidat-iade-sistemi-govtrvt732.tk
@@ -31679,6 +31692,7 @@ e71cc0af.dj-hd5kfu.shop
 e74678f4-f.b-cdn.net
 e8eyikf.cn
 e9ec31e5.ieybfs7j447b.org.cn
+e9fe9el63l55l39s.opik.net
 eaacwa.top
 eaaidat-cimer.tk
 eaatdjxiswbq.xdk8ax.cn
@@ -33357,6 +33371,7 @@ emekli.my-homeip.de
 emekli.teb.com.se
 emeklilere-cepteteb-com.my-homeip.de
 emeklilere-promosyon.cloud
+emeklilerefirsatlar.com
 emeklilerepromosyonw28242.myonlineportal.ch
 emeklilerrenakityeni.xyz
 emeklilik-promosyon.com
@@ -38182,6 +38197,8 @@ flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
+flashbasvurularceptehemenbasvur125342346435.com
+flashbasvurularceptehemenbasvur2354334.com
 flashbasvurularceptehemenbasvur3453412.sbs
 flashbasvurularincepte1546322.sbs
 flashbasvurun495633.sbs
@@ -39648,6 +39665,7 @@ gamingsunucum.com
 gamini-loggin.webflow.io
 gaminjet.com
 gamiunk.com
+gamivora.click
 gammateta.com
 gammetooyser.com
 gamsterb.ink
@@ -42061,6 +42079,7 @@ goldapple.156953coinbase.com
 goldass.fundeble.com
 goldavscar.com
 goldbutik.xyz
+goldcaravsfilo.com
 goldcarsrental.com
 golddealss.com
 golddisperse.top
@@ -50463,6 +50482,7 @@ ilan-detay.com
 ilan-detay.online
 ilan-detay102.com
 ilan-detay106.com
+ilan-detay109.com
 ilan-get-alisveris.com
 ilan-get.com.tr
 ilan-getonay.online
@@ -80854,6 +80874,7 @@ randevu-bilgi.it.com
 randevu-merkez-hekim.lol
 randevu-olusturma.net
 randevu-tapu.net
+randevu-tkgm.lat
 randevu.12855w652.cfd
 randevu.alma.sa.com
 randevu.nvi-online-vatandas.net
@@ -80920,6 +80941,7 @@ randevusorgulamamhrsonline.duckdns.org
 randevusss.blogspot.com
 randevusuzgunlerden.duckdns.org
 randevutarifleri.com
+randevutkgm.bio.link
 randevutkgm.cfd
 randevutuvturkorg.duckdns.org
 randevuumda.vip
@@ -95063,6 +95085,8 @@ tarmkoop-onlinemarket.blogdns.com
 tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
 tarmkoopmarhgh.blogdns.com
+tarmkoopmarhghdaakt.blogdns.com
+tarmkoopmarhghdaaktto.blogdns.com
 tarmkoopmarkdgh.from-ia.com
 tarmkoopmarket-onl.blogdns.com
 tarmkoopmarketonline.blogdns.com
@@ -95107,11 +95131,13 @@ tarmkopsdggq.dnsdojo.com
 tarmkopsdggqonline.dyndns-pics.com
 tarmkopsdggqonlinemah.doesntexist.com
 tarmkopsdsanaldaonlyn.is-certified.com
+tarmkopsdsanaldaonlynda.dyndns-office.com
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
 tarmkpmarkonlinsgg.dyndns-pics.com
 tarmkpmarkonlinsggq.dnsdojo.com
 tarmkpmarkonlinsggq.dyndns-remote.com
+tarmkposdg.is-found.org
 tarmksdonlnsddgf.dontexist.com
 tarmlkbayi.net
 tarmlkbayim.net
@@ -96394,6 +96420,7 @@ temaplaydestekbasvuru.com
 temaro.sbs
 temavirox.com
 temcity.rf.gd
+temelgidasizkalmadiye.cfd
 temelonline.com
 temennileriniz.dev
 temeozzciftci.net
@@ -100221,6 +100248,7 @@ trmznati.com
 trndyl.medianova.com
 trndyl.xyz
 trndylcmtr.com
+trndyol.pages.dev
 trnesinebet.com
 trnet.website
 trnews.click
@@ -100438,6 +100466,7 @@ truktuvrndvu.blogspot.com
 truktuvrndvu.com
 trulyfraudulent.top
 trumore-t0gg.com
+trumore-t10.com
 trumore.online
 trumore.org
 trumoreodeme.com
@@ -103854,6 +103883,7 @@ valuenticeau.com
 valueparcel.shop
 valueroutes.com
 valuerstudio.com
+valuet-bcpt-vptan2.myonlineportal.ch
 valveaffiliate.top
 valveairborne.top
 valvenira.vu
@@ -109136,6 +109166,7 @@ www-ceptetebliye-ayricalikli.my-homeip.de
 www-ceptetep-com-kampanya.my-homeip.de
 www-ceptetep-com-kampanyalar.my-homeip.de
 www-ceptetepde-emekli.my-homeip.de
+www-chargeweb-cptb-vptan1.myonlineportal.ch
 www-cimer-iadeleriorg.com
 www-cimerdigitalsonuc.com
 www-cimeriadeleri-gov-tr.qnbfinansiadeler2021basvurusu.xyz
@@ -111809,6 +111840,7 @@ yerfilo.com
 yerindenbirryuklerim.sg-host.com
 yerindolmuyorasla.click
 yerkalenec.lol
+yerli-oto.com
 yerlietkinliklerisorgulayintrveglobal.net
 yerlihisseler.com
 yerliotomobilbayii.com
@@ -112238,6 +112270,7 @@ yolcu360acentam.store
 yolcu360acentesi.lol
 yolcu360acentesi.quest
 yolcu360arackiralama.com.tr
+yolcu360bayi.com
 yolcu360comtr.com
 yolcu360filosu.com
 yolcu360havaalimani-com.tk
