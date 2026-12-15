@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66847
-# Last change: 2026-12-14 15:46:14 UTC (sync mode: delta)
+# Records: 66852
+# Last change: 2026-12-15 12:45:47 UTC (sync mode: full)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -8541,6 +8541,7 @@ addons.news
 addpack-digitalhosting.duckdns.org
 addressreward.com
 addsaintgaudens.com
+addwfdf.jkiuy.shop
 adeba.hopto.org
 adebighead23892389.hopto.org
 adeboyeking.zapto.org
@@ -13650,6 +13651,7 @@ blcdegmnrf.duckdns.org
 blckpgbsnss.duckdns.org
 blcpgsbsnss.duckdns.org
 bld.ddns.net
+bleakmidnight.com
 bledarstone.ddns.net
 bleed101.com
 blender-download.com
@@ -30236,12 +30238,14 @@ i.czf2sgt5g2xg1gs.pw
 i.dfthv815mhg9132.pw
 i.j82ds236fs2b1cx.pw
 i.jghfg14231xc2fs.pw
+i.jiancai008.com
 i.kpzip.com
 i.poil2ad2c0z3a61.pw
 i.top4top.io
 i.xpic.pw
 i.xswqaz18.pw
 i.xzszdsg213sde23.pw
+i.zhzy999.net
 i01001.dgn.vn
 i06c6co3.duckdns.org
 i0746wvx.duckdns.org
@@ -63415,6 +63419,7 @@ wzwbzdn.duckdns.org
 wzxhdpj.com
 wzzovqfqbex.com
 x-mojrem.zapto.org
+x.trustx.cc
 x01bkr2.biz
 x039d4.duckdns.org
 x04okw.duckdns.org
