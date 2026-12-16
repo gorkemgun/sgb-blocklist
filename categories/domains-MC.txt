@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42739
-# Last change: 2026-12-15 12:45:47 UTC (sync mode: full)
+# Records: 42740
+# Last change: 2026-12-16 06:37:19 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -30669,6 +30669,7 @@ record.powdershapesensei.com
 record1346.xyz
 recordar-simmco.s3.sa-east-1.amazonaws.com
 recordcaught.net
+recorde.nameresolve.online
 recording125.xyz
 recover15.xyz
 recovernj.com
