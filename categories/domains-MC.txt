@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42740
-# Last change: 2026-12-16 06:37:19 UTC (sync mode: delta)
+# Records: 42757
+# Last change: 2026-12-16 18:01:40 UTC (sync mode: full)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -1449,6 +1449,7 @@
 74e15b82c8f09ca888d.uils1ub6m4z.net.ru
 74f26d34ffff049368a6cff8812f86ee.gq
 752av.cc
+75511.site
 755856013.goloser.ru
 755xy.xyz
 756-ads-info.xyz
@@ -5497,6 +5498,7 @@ bcdef.lmaterad.ru
 bcdlf.anchieul.ru
 bcfguk.com
 bcgmlvi.com
+bcihsxb8ep.ideiasinel.shop
 bcksqdo.com
 bcleor.com
 bcnqyvk.com
@@ -7543,6 +7545,7 @@ cato.fingusti.club
 catrinpower84.xyz
 catrofecud.xyz
 catsdegree.com
+catsmeowalot.com
 catsndogsrules.com
 catterjur.run
 cattle1634.xyz
@@ -7927,6 +7930,7 @@ ch214154-asd.digital
 ch214154-asd.net
 ch21asdas.com
 ch2asdasd-1453.live
+cha.login-rthan.com
 cha.xkun.cc
 chabbilal.servemp3.com
 chacmaewnz.space
@@ -9862,6 +9866,7 @@ d32tpl7xt7175h.cloudfront.net
 d36rrippt2k8a8.cloudfront.net
 d396j.herr9x4.com
 d39f23jfph0ylk.cloudfront.net
+d39xdw70idetkz.cloudfront.net
 d3co4r.duckdns.org
 d3g1sp3kd33.xyz
 d3nbrabus.club
@@ -18880,6 +18885,7 @@ invoices-attachedpdf.vercel.app
 invstatement2025.vercel.app
 inweb-tollroadtrust.com
 inx.ddns.net
+inygg5i7wd.green-pioneer.com
 inzerille.com
 inztaqram.ga
 io.blogsite.org
@@ -26237,6 +26243,7 @@ noanotech.sbs
 nobelpremium.site
 nobiapi.shop
 nobiweb.shop
+nobj4oztkz.roles-board.eu.cc
 nobledeals.co.ke
 nobleman123.ddns.net
 noblico.net
@@ -31707,6 +31714,7 @@ s.grobrothers.org
 s.ht7joxar.org
 s.jr2mutef.org
 s.jscxcl.com
+s.login-rthan.com
 s.orove.cn
 s.p.formaxprime.co.uk
 s.pingsafe.org
@@ -32363,6 +32371,7 @@ sebmillington854.site
 seburage.com
 seburax.com
 sec-check-it.top
+sec-journalists-customize-engines.trycloudflare.com
 sec-safe-dc.info
 sec-t2.fainerkern.ru
 sec.opsecurity1.art
@@ -35277,6 +35286,7 @@ t9ffxu6zhf915fadjv1.app
 t9y84.idraut.ru
 t9z.lol
 ta.ic5jqh.info
+ta823e5r15w085x.cfd
 taaymhost.ddns.net
 tablacysexplorer.com
 table6532.xyz
@@ -36862,6 +36872,7 @@ trojinteste.ddns.net
 trokpguhn.com
 trompadiom.tutotame.bigbox.info
 tromtustec.quest
+tronecan.io
 tronracing.com
 troon.dns.army
 tropapersonnalite.ddns.net
@@ -38336,6 +38347,7 @@ vaughn527.xyz
 vault-360-nexus.com
 vault-sentinel.com
 vault.appsuites.ai
+vault88x.secure-efficient2.su
 vaultally.com
 vaval.gruposenhordobonfim.net
 vavaldi23p.site
@@ -38746,6 +38758,7 @@ violenttt112.ddns.net
 violet-87cardo.workers.dev
 violettru.click
 violin-amendment-stranger-job.trycloudflare.com
+vip.ethanlogin.com
 vip.forpremium.cloud
 vip.kof97.lol
 vip.muabannhanh.com
@@ -39139,6 +39152,7 @@ vssmqppaup.conningstone.net
 vssmqppaup.hbmc.net
 vsst247.com
 vszlgr.com
+vta823e5r15w085x.cfd
 vtagp.com
 vtalorkgy.com
 vtbgfl.com
@@ -41077,6 +41091,7 @@ xinchaocjceda.org
 xinchaodaceda.org
 xinchaodbceda.org
 xindajiema.info
+xinq1.com
 xioamiking.top
 xiongdaylf.com
 xionger.cc
@@ -41368,6 +41383,7 @@ xx.cxbdf.icu
 xx1xx2.ddns.net
 xx3342.com
 xx788c12f.site
+xx7dzdze4j.jailaarink.pics
 xxapocalipsexx.space
 xxayjgagagxxg.monster
 xxayjgagagxxg.xyz
@@ -42621,6 +42637,7 @@ zryxc.com
 zs.xw92.com
 zscaler-api.org
 zsdkeb.com
+zsem5hkbld.thearyani.com
 zsernfl.com
 zsf.red
 zsgnlc8k.ru
