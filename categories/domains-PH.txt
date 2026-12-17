@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114040
-# Last change: 2026-12-16 18:01:40 UTC (sync mode: full)
+# Records: 114062
+# Last change: 2026-12-17 00:14:32 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -6979,6 +6979,8 @@ aktllxmrkktt-flrstllriyla.com.tr
 aktllxmrkktt-frxstllriyla.com.tr
 aktlmarkttenal.cfd
 aktlramadan101.shop
+aktradeall.com
+aktradeup.com
 akttl-zmni.it.com
 akttuelkasim-indirimlerr.com
 aktueeladresindecampny.sbs
@@ -7141,6 +7143,7 @@ akveton.store
 akyatidrimverc.vercel.app
 akyatirim-tr.cfd
 akyatirim.info
+akyatirim.online
 akyquiz.site
 al-a101.online
 al-app.com.tr
@@ -11566,6 +11569,7 @@ avisfilotr.net
 avisglobal.com.tr
 avisgonder.com
 avisgroup.com.tr
+avishavalimani.com
 avishemenarac.online
 avisiinizburada.gen.tr
 avisiinizburada.name.tr
@@ -11783,6 +11787,7 @@ avskocfilo.net
 avskockiralama.com
 avskurumsalarac.com
 avskurumsalotomotiv.com
+avsmerkezfilo.com
 avsonline.com.tr
 avsonlinee.com.tr
 avsonlinefilom.me
@@ -26817,6 +26822,7 @@ dasasdfdswerwrttxcz87.click
 dasdasdas.net
 dasdasdasd.great-site.net
 dasdasdasf34rewtgsdfvasdrw546ey.jampanistrafyakralismanyorsaftaparasf.net
+dasdasddasdas.site
 dasdsdadadasddadsad.sbs
 dasdwdddwawdd.com
 dasfgasdafasda.shop
@@ -29013,6 +29019,7 @@ diji-teb.my-homeip.de
 dijicuucey.com
 dijiitaalbbvva4124.top
 dijiitalbbvvaa23514.top
+dijiitallbbvvaa2351235.top
 dijiitallgarantibasvuru.com
 dijionline-kampanya.sbs
 dijionline-siparis.sbs
@@ -29904,6 +29911,7 @@ dnzels.com
 dnzfck.mefound.com
 dnzfuhnceafia.net
 dnzgirissayfa.shop
+dnzgiyimstyle.store
 dnzgrxrxdnasdsadqweuasdjalsawpeqaa.net
 dnzguncllilmler.net
 dnzhdghchbbbjbfhbbbb.website
@@ -31112,6 +31120,7 @@ dxuhsn.buzz
 dxzepf.click
 dybgiris.com
 dybgirisim.com
+dybinves.com
 dybkatilim.com
 dybportfoy.com
 dybreferans.com
@@ -32910,6 +32919,7 @@ eithertease.top
 eithertraffic.top
 eiudjhnsale.top
 eivakfi.org
+ejaavcerc.giize.com
 ejccjejcjeget.com
 ejectionpropaganda.top
 ejet-ticaretin2.online
@@ -35756,6 +35766,7 @@ ewlgnow.xdk8ax.cn
 ewlkfnwkle.net
 ewmarkt.com
 ewmb-of-turkey.loan
+ewqeuwqewqewq.site
 ewqnrwe.com
 ewrberveqwrbwerh.click
 ewrfdsfsd.com
@@ -37371,6 +37382,7 @@ filemrktm.click
 filenwgun.giize.com
 fileonline365market.shop
 fileonlinemagaza.b-cdn.net
+fileonlineteslimat.com
 filepazarison.giize.com
 filepremium24market.shop
 files.mycoinba.se
@@ -38322,11 +38334,13 @@ flashbasvurular89456.sbs
 flashbasvurularceptehemenbasvur12523446435.com
 flashbasvurularceptehemenbasvur125342346435.com
 flashbasvurularceptehemenbasvur134634335.com
+flashbasvurularceptehemenbasvur15462344335.com
 flashbasvurularceptehemenbasvur16537612335.com
 flashbasvurularceptehemenbasvur2354334.com
 flashbasvurularceptehemenbasvur3453412.sbs
 flashbasvurularceptehemenbasvur6542334.com
 flashbasvurularceptehemenbasvur885852335.com
+flashbasvurularhemenbasvur234345335.sbs
 flashbasvurularincepte1546322.sbs
 flashbasvurun495633.sbs
 flashbelg.today
@@ -43488,6 +43502,7 @@ guncelcarrefur.cfd
 guncelcekilis.com
 guncelcekilis.net
 guncelcekilis.xyz
+gunceldenizmenu.vercel.app
 gunceldenzkrdimiz.xyz
 gunceldosyalarim.com
 guncelduyurubnncrtr.online
@@ -46791,6 +46806,7 @@ hertrmrxd.net
 herus.app
 herustramr34.org
 herusxdl.com
+hervdcvawer.giize.com
 hervurdugumuzgol.click
 heryerbitki.art
 heryerbitki.org.tr
@@ -59142,6 +59158,7 @@ kralsorgu.com
 kraltanimamquzi.com
 kraltanponret3.duckdns.org
 kramazprcarandevu.web.app
+krapianto.cfd
 krasnodar-arena-kassa.ru
 kraterart.com.victororbis.com
 kratosa.net
@@ -69475,6 +69492,7 @@ newspaperoptical.cn
 newspaperrevolt.top
 newspeakly.com
 newsplaing.digital
+newspraberthne.duckdns.org
 newsquark.top
 newsrepel.top
 newsrom.com
@@ -95409,6 +95427,7 @@ tarmkoopmarketccv.blogdns.com
 tarmkoopmarketcecev.blogdns.com
 tarmkoopmarketonline.blogdns.com
 tarmkoopmarkhcc.duckdns.org
+tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com
@@ -109815,6 +109834,7 @@ www-twt-twitter-com.tk
 www-uzaktanislem.blogspot.com
 www-vakifbankcekilishediye.com
 www-vakifbankcekilishediyeler2022.com
+www-vartb-loomcpte-vptn1.myonlineportal.ch
 www-verytbd-cept-izinler.myonlineportal.ch
 www-voltbde-cepte-ayrica.myonlineportal.ch
 www-web-cept-tb.myonlineportal.ch
@@ -111949,6 +111969,7 @@ yenidengor.abrdns.com
 yenidengoruntule.abrdns.com
 yenidenhabercilik.blogspot.com
 yenidenistanbulx.com
+yenidenizmobilmenu.vercel.app
 yenidenizsube.tk
 yenidenn-resmi-duyuru.sbs
 yenidenteklif.abrdns.com
@@ -113530,6 +113551,7 @@ zg4sg8c.cn
 zgdcst.cn
 zgmdy.club
 zgnhqm.online
+zgrristt.lxi.be
 zh-aijiasu.com
 zh-csvpn.com
 zh-gateio.cn
