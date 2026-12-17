@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42779
-# Last change: 2026-12-17 13:19:06 UTC (sync mode: delta)
+# Records: 42784
+# Last change: 2026-12-17 19:04:27 UTC (sync mode: full)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -17873,6 +17873,7 @@ i.mloves19.com
 i.mslove19.com
 i.peer4you.net
 i.tzsafe.com
+i.vietnam852.com
 i.whalelive19.com
 i10.ddns.net
 i197.micsoftworkscv.com
@@ -26451,6 +26452,7 @@ npkms.top
 npknraafbisrs7.com
 npltfj.com
 npm-cache.com
+npm.jpartifacts.com
 npm.mave.finance
 npmcloudjs.com
 npmjscloud.com
@@ -27834,6 +27836,7 @@ package-proxy.cf6oobworker.workers.dev
 package-proxy.cf7oobworker.workers.dev
 package-proxy.cf8oobworker.workers.dev
 packagednyb.cyou
+packages.storageartifact.com
 packages.storeartifact.com
 packersmoversmohali.com
 packetbite.live
@@ -30791,6 +30794,7 @@ registerinsurance.azurewebsites.net
 registermymfa.com
 registerservicesinfo.com
 registertime.net
+registry.storageartifact.com
 registry2noname.website
 registrycougsucks.com
 regkjw.xyz
@@ -36516,6 +36520,7 @@ top.realydomain.info
 top.rodeo
 top10-casino25.buzz
 top1114.online
+topadi.com
 topaz-remask.live
 topcccfijxilwdc.ru
 topcooks.us

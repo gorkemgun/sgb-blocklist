@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261319
-# Last change: 2026-12-17 13:19:06 UTC (sync mode: delta)
+# Records: 261330
+# Last change: 2026-12-17 19:04:27 UTC (sync mode: full)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -107209,6 +107209,7 @@ guncelceza.22web.org
 guncelcezaislemlerrr.sg-host.com
 guncelde.22web.org
 gunceldenizislemislemleri.net
+gunceldenizmobileislem.vercel.app
 gunceldosyan.com
 gunceldunya.com
 gunceldunya.info
@@ -108060,6 +108061,7 @@ gurkanlar.win
 gurme341.com
 gursut.web.tr
 gurtuiplda.click
+gusadhashdhahsd0.click
 guserverification.club
 gustavo69xxx.neocities.org
 gustorlivepoint.online
@@ -224324,6 +224326,8 @@ tracklif-operator-sif.myonlineportal.ch
 tracklogged.net
 trackmymind.com
 tracosjacpkl.net
+tradaletbilgi.org
+tradaletsorgu.org
 traddxxx.com
 trade-investment.info
 trade-modern.site
@@ -224355,6 +224359,7 @@ tradingedge24.online
 tradingzoneup.biz
 tradingzoneup.click
 tradingzoneup.homes
+tradlibilgi.org
 tradliceza.org
 tradlimahkeme.org
 tradliyeceza.org
@@ -225269,6 +225274,7 @@ trbiance.online
 trbianceonline.com
 trbiinanc.com
 trbiinance.com.tr
+trbilgikamu.org
 trbilgikaynagi.cfd
 trbilgirehberi.cfd
 trbilimler.club
@@ -226199,7 +226205,9 @@ trible-shot.myonlineportal.ch
 tribncadestektr.com
 tribune-ode.com
 tricinevlilikredisi.com
+tridaribilgi.org
 tridariceza.org
+tridarikamu.org
 trihizmetigiris-resmibasvurmagirrisii.com
 trihizmetigiris-resmibasvurrmagirissii.com
 trihizmetleri-resmibasvurmagirisi.com
@@ -240435,6 +240443,7 @@ website66645621a.nicepage.io
 website6664643534123.nicepage.io
 website666758999.nicepage.io
 website66746745233.nicepage.io
+website6691572.nicepage.io
 website78855888.nicepage.io
 websitegit.lol
 websitekampanyasi.tk
@@ -255537,6 +255546,7 @@ yetttttt6.top
 yetttttt8.top
 yevettex.com
 yeyrekhospital.com
+yfirsatsaakmnpy.click
 ygbnni.help
 ygfdn-nhbd-ujyr.space
 yghah6z.top
@@ -261124,6 +261134,7 @@ ztraktor.myaddr.io
 ztraktorbasvuru.myaddr.io
 ztrasattas.nicepage.io
 ztrattata.nicepage.io
+ztrrestes.giize.com
 zuahub.buzz
 zubeydehanimvakfi.com
 zublin-sg.com

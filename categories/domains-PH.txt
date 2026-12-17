@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114151
-# Last change: 2026-12-17 13:19:06 UTC (sync mode: delta)
+# Records: 114181
+# Last change: 2026-12-17 19:04:27 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -745,6 +745,7 @@
 12154455541565565690.duckdns.org
 121690.duckdns.org
 1218913778.duckdns.org
+122026.quest
 1220294899922.bounceme.net
 122111145541155455455899990.duckdns.org
 122111145541155455455899992.duckdns.org
@@ -6017,6 +6018,7 @@ affirmativeslot.top
 affluenceconsecutive.top
 affluenceplead.top
 affordabilitycrouch.top
+affq-wqwqwqdas.lol
 affsosyalhizmetlerbakanligi.com
 afica.azurewebsites.net
 afilegunsonu.giize.com
@@ -8914,6 +8916,7 @@ apparentbeset.top
 apparentlyclench.top
 apparentlydiesel.top
 appartaments-booking.com
+appayurus.com
 appbeijwie.top
 appcom.com.tr
 appcombilisim.net
@@ -11810,6 +11813,7 @@ avsotomotivkirala.com
 avsotomotivturkiye.com
 avsotorentacar.com
 avsotorentacar.online
+avsotorentacars.com
 avsotorentacars.online
 avsotorental.net
 avsprimerotan.com
@@ -37389,6 +37393,7 @@ filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 filegust.sbs
 filehingulsubes.sbs
+filekapindayiz.gleeze.com
 filekonsonus.giize.com
 filemarketi.com.tr
 filemarketsiparis.sbs
@@ -38116,6 +38121,7 @@ firsatportaldenizkontrol.xyz
 firsatramazan.cfd
 firsatrentkiralamaaraba.com.tr
 firsatrrlasoraes.sbs
+firsatsa0sahdhahsda.click
 firsatsaatibance.tech
 firsatsendgelkuv.chickenkiller.com
 firsatsepetleria101.online
@@ -38360,6 +38366,7 @@ flashbasvurularceptehemenbasvur134634335.com
 flashbasvurularceptehemenbasvur15462344335.com
 flashbasvurularceptehemenbasvur16537612335.com
 flashbasvurularceptehemenbasvur2354334.com
+flashbasvurularceptehemenbasvur25332144335.com
 flashbasvurularceptehemenbasvur3453412.sbs
 flashbasvurularceptehemenbasvur6542334.com
 flashbasvurularceptehemenbasvur885852335.com
@@ -40634,6 +40641,7 @@ geceninyildizlari1-01.duckdns.org
 geceonlineozelimiz.dns.navy
 gecerandavu.app
 gecerlifirsatkampanyasibrda.tech
+gecerlisartlar.abrdns.com
 gecesigortce.net
 geceyildizlarirafta.duckdns.org
 gecicikampanyabasvurusu.tech
@@ -50244,6 +50252,7 @@ id353531.top
 id3662621.cyou
 id3754.com
 id38452.cfd
+id38780.com
 id42521.top
 id4252111.sbs
 id42525671.world
@@ -50749,6 +50758,7 @@ ilan-securebuy.com
 ilan-sepetal.com.tr
 ilan-sepetim.com.tr
 ilan-sepetlerimiz-burada.com
+ilan-servisi.online
 ilan-siparis-servisi.online
 ilan-siparis-tr.online
 ilan-siparis.com
@@ -58436,6 +58446,7 @@ kmpnyaabsvvfrstttsnnn.info
 kmpnyaabsvvfrstttsnnn.live
 kmpnyaaprmsynnbsvrrr.pro
 kmpnyaasonfirsaattbsvrr.info
+kmpnyabasv4523.online
 kmpnyabasvurrrprmsyn1786985.pro
 kmpnyabsvbrrprmsynn147852.online
 kmpnyabsvbrrprmsynn147852.pro
@@ -58714,6 +58725,7 @@ koc-finans.online
 koc-finans.sbs
 koc-holding-tr.sbs
 koc-holding-tr.shop
+koc-holding-turk.top
 koc-holding.sbs
 koc-holding.shop
 kocaktarimmuhendislik.com
@@ -64100,6 +64112,7 @@ masaisun.com
 masaj-militariresidence.ro
 masak-gov.com
 masak.ai
+masak.com
 masakadliye.org
 masakbilgi.com
 masakbilgi.net
@@ -71565,6 +71578,7 @@ obeymiss.click
 obeysingapore.com
 obeysouthafrica.com
 obeyturkiye.com
+obiiet.xyz
 obil3t.com
 obilet-app.vercel.app
 obilet-mobil.uk
@@ -76715,6 +76729,7 @@ phillipcapitaldanismanlik.com
 phillipcapitaldanismanliktr.com
 phillipcapitalportfoytr.com
 phillipcapitalportfoyyonetim.com
+phillipcapitalportfoyyonetimtr.com
 philosopherperplex.top
 philosophervibrate.top
 philosophicalevasive.top
@@ -83434,6 +83449,7 @@ rndevualmamrkrtk.net
 rndevualsmdi.cfd
 rndevulari.net
 rndevunuzzslasdsddnsh.net
+rndevuuhzmtleriim.com
 rndevuuhzmtlerim.com
 rndevuvar.net
 rndevvuhzmtlerimm.com
@@ -85051,6 +85067,7 @@ sahibinden-siparis.com.tr
 sahibinden-siparis.guvendesepetim.online
 sahibinden-sparam-guvende-ilan-no-376467832.gt.tc
 sahibinden-ticaret.xn--breysel-rfb.com.tr
+sahibinden-tr.guvenli-alisveris-hizmet.com
 sahibinden-tr.siparisim-guvende.online
 sahibinden-x.com
 sahibinden.ad0-odeme.com
@@ -85478,6 +85495,7 @@ sahibinden.secure-urun.net
 sahibinden.secureal-tr.ru.com
 sahibinden.securealimlar.com.tr
 sahibinden.secureapplication.com.tr
+sahibinden.secured-s.com
 sahibinden.securee-pay.com.tr
 sahibinden.securem.com.tr
 sahibinden.secureonlinem.com.tr
@@ -86012,6 +86030,7 @@ samsungpr0mo.online
 samsungs20.paramguvende-onlineodemehizmeti.tk
 samtaltunnnnqas.com
 samulaskrt.net
+samuraiaykkolnnn.duckdns.org
 samusoc.top
 sana-cok-iyihaberlerimvarr.com
 sana-commerce-data.com
@@ -86940,6 +86959,7 @@ secured-account.xyz
 secured-document-2b5aaa.webflow.io
 secured-ilan.com
 secured-mxserver-officecrosoft365.com
+secured-s.com
 secured.qnbebn.com
 secured.tr-ziraatbankasi.com
 securedenizsekure.net
@@ -87345,6 +87365,7 @@ sen-istedin-son-gunde-kapina-kadar-gitti-son-gun.net.tr
 sen-istedin-yorulmadan-kapina-kadar-geldi-mutlu.com
 sen-istersen-yaz-sonu-mutlu-olur.com
 sen-ol-on.com
+senacicek.net
 senasdqwesd.net
 senateimminent.top
 senateprosecute.top
@@ -92234,6 +92255,7 @@ ss9n1ti.cn
 ssa-storeattsment.com
 ssabenefitsnow.com
 ssaccountantadmin.com
+ssafgqwewsadas.click
 ssahibinden.aguvende.online
 ssahibinden.sbguvende.com
 ssamessagedirect.com
@@ -96147,6 +96169,7 @@ tebdecep-emekli.myonlineportal.ch
 tebdecepsube.com
 tebdedenndenekredilerini.site
 tebdeemeklipromosyonlari.my-homeip.de
+tebdeemeklipromosyonlari111.my-homeip.de
 tebden-basvuru.mobil-bankacilik.site
 tebdeonlinebasvurlarimylk.site
 tebdepromosyonlarikampanya1.my-homeip.de
@@ -96291,6 +96314,7 @@ teenfinger.online
 teent.store
 tefas.fonlab2023.workers.dev
 tefaskurumsalyonetim.com
+tefaskurumsalyonetimhizmetleri.com
 tefasplatfrom.com
 tefasportfoyyonetimi.com
 tefasportfoyyonetimtr.com
@@ -97954,6 +97978,7 @@ tkg-tapursavnevunz.com
 tkg-tapvrandunuz.com
 tkg-tapvrandunuz.net
 tkg-tapvrandunuz.online
+tkg-tapvrandunuzs.site
 tkg-tapvrdvsunuz.info
 tkg-tapvrdvsunuz.net
 tkg-tapvrdvsunuz.org
@@ -100013,6 +100038,7 @@ trendlysepet.online
 trendmintnews.com
 trendmotor.com.tr
 trendoyol.xyz
+trendpay.net
 trendpltf.com
 trendrally.online
 trendrivet.com
@@ -109881,6 +109907,7 @@ www-telegram.org
 www-temaweb-ayricalik-weptan.myonlineportal.ch
 www-tesctb-exit-cepte.myonlineportal.ch
 www-tesptb-cepte-wond.myonlineportal.ch
+www-thattb-remotevp-info01.myonlineportal.ch
 www-tkgm-gov-tr.translate.goog
 www-tl-xxx2.blogspot.com
 www-togg-com-tr-1.blogspot.com
@@ -112651,6 +112678,7 @@ yklsm.org.tr
 ykndaasncaerece543.online
 ykndaasncaerece543.pro
 ykndaasonacerecek5263.online
+ykndasnaserecek4214789.online
 ykndasonace45430.online
 ykndasonaecekkj4328.online
 ykndsonaecek4148.online
@@ -113721,6 +113749,7 @@ zir-bankasi-financial.top
 zir-dijitalbasvuru.sbs
 zir-dijitalbasvurular.sbs
 zir-dijitalinternetbasvuru.sbs
+zir360finans.com
 zira-atbank.com
 zira-trade.icu
 ziraa-t-login-int.my-homeip.de
@@ -113803,6 +113832,7 @@ ziraatyazkacirilmazfirsat.tk
 zirailillf.cfd
 ziraitarimfs.cfd
 ziralmobilonlineislemlerimtr.duckdns.org
+ziratbank.loan
 ziratbasvuruihtiyac.com.tr
 ziratkampanyadan.sbs
 ziratkampanyasi.sbs
