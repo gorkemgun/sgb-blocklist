@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114062
-# Last change: 2026-12-17 00:14:32 UTC (sync mode: delta)
+# Records: 114065
+# Last change: 2026-12-17 06:07:07 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -6942,6 +6942,7 @@ aktifbnncasonline.com
 aktifbnnceonline.com
 aktifbnonlinetr.com
 aktifduyuruprbtr.com
+aktifdyb.com
 aktifgirisbnca.com
 aktifgirisbnncetr.com
 aktifgirisparibu.xyz
@@ -42821,6 +42822,7 @@ gratis.ianmaffett.com
 gratis.is-a-caterer.com
 gratis.is-a-geek.com
 gratis.iynsed.com
+gratis.jayrodrigo.com
 gratis.jonestonic.com
 gratis.kasihinfo.com
 gratis.kywestfest.com
@@ -73030,6 +73032,7 @@ onlineresmibnncstr.com
 onlineresmigirsprbm.com
 onlineresmiprbu.com
 onlinerezervasyonbasvurusu-onaylicepyapi.vercel.app
+onlinerizecaysatisi.click
 onlinesahibindenguvendeode.com
 onlinesatiislaraozel.net
 onlinesatisci.com.tr
