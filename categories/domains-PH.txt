@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114181
-# Last change: 2026-12-17 19:04:27 UTC (sync mode: full)
+# Records: 114192
+# Last change: 2026-12-17 22:51:14 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -4990,6 +4990,7 @@ acdem.bond
 acdsafwevsd.giize.com
 ace-check.com
 ace.infolanmam.xyz
+aceacf2.giize.com
 aceaonporsa.gleeze.com
 aceelectricalsinc.com
 aceleetme.sbs
@@ -31116,6 +31117,7 @@ dvoxmq.top
 dvrmxencell.com
 dvs5kt1.cn
 dvsc-access.sbs
+dvssdgsg.homes
 dvtr-ewret.com
 dvvltgrisler-basvruekrani.com
 dvwe.escripcionales.xyz
@@ -36678,6 +36680,7 @@ fara.thetupaus.com
 farahcarfourindirimleri.duckdns.org
 fareades-gusloaders.com
 fareluaceze.click
+farenulo.com
 farepresumption.top
 farewellrecipe.top
 farindor.com
@@ -37577,6 +37580,7 @@ finans-firsat-kampanyalari.com
 finans-iadebasvuru.com
 finans-kampannya-basvuru.gq
 finans-kampanya-var-basvur-com.ml
+finansalbasvurular432634.sbs
 finansaldestekler.cfd
 finansalgelir.org
 finansalhizmet-hediye.com
@@ -38360,6 +38364,7 @@ flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
+flashbasvurularceptehemenbasvur1237512.sbs
 flashbasvurularceptehemenbasvur12523446435.com
 flashbasvurularceptehemenbasvur125342346435.com
 flashbasvurularceptehemenbasvur134634335.com
@@ -50641,6 +50646,7 @@ ikinci-el-sifir-alisveris-ilan.xyz
 ikinciel-siparis.com
 ikinciel-siparisler.com
 ikinciel-urun.com
+ikinciel-urunler.com
 ikincielguvenli.xyz
 ikincielsatis.com
 ikincietap.vercelserver.com
@@ -65774,6 +65780,7 @@ mhrsaghas.art
 mhrsanlikodemehizli.icu
 mhrsanlikolarakrandevuhak4nxd.duckdns.org
 mhrsanlkodemebra.duckdns.org
+mhrsbabasweqnmagni.xyz
 mhrsbasvuruportali.duckdns.org
 mhrsbeta.duckdns.org
 mhrsbilgi.duckdns.org
@@ -94554,6 +94561,7 @@ t0kibsvuru.sbs
 t0kiedevlet2025.giize.com
 t0kievvbaasvurularim.com
 t0klevlriprjekontevilk.online
+t10x-t10f.com
 t1o1comtr.online
 t2154bb2122.duckdns.org
 t2265newdne.com
@@ -95522,6 +95530,7 @@ tarmkoopmarket-onl.blogdns.com
 tarmkoopmarketccv.blogdns.com
 tarmkoopmarketcecev.blogdns.com
 tarmkoopmarketonline.blogdns.com
+tarmkoopmarkgcc.blogdns.com
 tarmkoopmarkhcc.duckdns.org
 tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksonl.blogdns.com
@@ -95571,6 +95580,7 @@ tarmkopsdsanaldaonlyn.is-certified.com
 tarmkopsdsanaldaonlynda.dyndns-office.com
 tarmkopsghkm.serveftp.org
 tarmkopsmar.duckdns.org
+tarmkopsvcc.is-found.org
 tarmkosgmark.shacknet.biz
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
@@ -114062,6 +114072,7 @@ ztraattrr-com.cfd
 ztraktor9092.myaddr.io
 ztraktor9093.myaddr.io
 ztrasattass.nicepage.io
+ztrrest.giize.com
 ztrrkt-katlim.cfd
 ztrtrtdsryl.cfd
 ztrtrtryl.cfd
