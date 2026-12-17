@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42757
-# Last change: 2026-12-16 18:01:40 UTC (sync mode: full)
+# Records: 42779
+# Last change: 2026-12-17 13:19:06 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -1897,6 +1897,7 @@ a-bc.xyz
 a-haber1453.net
 a-saki-r.cf
 a-stechnology.com
+a.168.bot
 a.360doo.cn
 a.3utilities.com
 a.bigbluedc.com
@@ -2420,6 +2421,7 @@ admarkam1.com
 admi2fib4exit.com
 admicrosoft.com
 admin-desk.in
+admin.168.bot
 admin.benefitsnotebook.com
 admin.catcoinglobal.top
 admin.chunhuating.best
@@ -4746,6 +4748,7 @@ aurora.arenvatica.ru
 aurora.dawn-904.workers.dev
 aurora.kemadrempa.com
 aurora.tionewayo.com
+auroraex.info
 auroragocoloforge.xyz
 ausare.net
 austbgjnvjxbhev.ru
@@ -7114,6 +7117,7 @@ c.mid.al
 c.pmexcon.world
 c.windowsk-cdn.com
 c.xs1.ccwu.cc
+c05.45-39-198-18.sslip.io
 c05122.top
 c053b3f4bf47.com
 c0d3.ddns.net
@@ -12686,6 +12690,7 @@ eoufaoeuhoauengi.ru
 eoufaoeuhoauengi.su
 eoy6vrzslpn9vu.m.pipedream.net
 eoytfd39hbrspa3.m.pipedream.net
+eozlys11waso3oz.m.pipedream.net
 ep-gov-ppk.cyou
 epan4demi2sosyaldestk2.site
 epandemiuygulamasitr.com
@@ -14759,6 +14764,7 @@ ftp.globalsecurity.com.uy
 ftp.horeca-bucuresti.ro
 ftp.indra-precision.co.th
 ftp.jeepcommerce.rs
+ftp.jiancai008.com
 ftp.klptruck.hu
 ftp.mailx.org.ng
 ftp.mercuresurabaya.com
@@ -16179,6 +16185,7 @@ greatzillart.ydns.eu
 grebiunti.top
 greececonsulate.top
 greecomfortt.com
+greedycat.oss-cn-hongkong.aliyuncs.com
 greedythomas.top
 greekpool.com
 greenbazaar.xyz
@@ -16347,6 +16354,7 @@ gunq.link
 guntac.bet
 guohfbmxpq8shda.icu
 gupdate.us
+gupdateonline.com
 gupiao.dev
 guputhy.site
 gurpinaresengulhotel.tk
@@ -16446,6 +16454,7 @@ h4aowa.mariostrategy.my.id
 h4rd4lb4r.xyz
 h4x0rgaby.ddns.net
 h4xznh.duckdns.org
+h5.auroraex.info
 h5.xyttkx.cc
 h5441eqzey.fun
 h5i8.n5cfk.com
@@ -20261,6 +20270,7 @@ kapkarabirseyvarburda1.com
 kaplumbagadelenler.com
 kappa.tiagentor.com
 kapsla.com
+kaquanhao.oss-cn-hongkong.aliyuncs.com
 kar1atasi5smaildirir.tk
 kar1atasismaildirir.tk
 karabasanhasereilaclamacilari.site
@@ -25344,6 +25354,8 @@ mzvyi.com
 n.duckdns.org
 n0a371zrldf4wqxu.tech
 n0ahark2021.ddns.net
+n0n-cases.net
+n0n.to
 n1o2d3e41.freemyip.com
 n29k4.ilert.ru
 n2dizlvinckupdl.icu
@@ -25694,6 +25706,8 @@ neleroluyorhayatta.xyz
 nelivo.com
 nelol0k0tys3-jbne.workers.dev
 neltron-geltron.shop
+nemesis-relay.coral-86-2.workers.dev
+nemesis-relay.infraestrutura-dab.workers.dev
 nemijqqjgephjube.com
 nemixxvgsbgurgl.cn
 nemo001.duckdns.org
@@ -26551,6 +26565,7 @@ ntp-clock-h.info
 ntp-clock-p.info
 ntp.sysupdates.org
 ntpc-co.com
+ntpsync.io
 ntrbg.com
 ntrysted.com
 ntservicepack-update-microsoft.serveftp.com
@@ -28030,6 +28045,7 @@ parrottalks.info
 parrparsons45.xyz
 parrz.com
 parsefilm.com
+parsleymedia.com
 parsrulman.com
 part223.xyz
 partallomorte.com
@@ -30814,6 +30830,8 @@ relaxmode.org
 relaxtionflouwerwi.shop
 relay-02-static.network
 relay-secure-smtp.com
+relay.168.bot
+relay.coral-86.eu.org
 relay.seopulsepro.sbs
 relay.shipperzone.online
 release780.xyz
@@ -35512,6 +35530,7 @@ tcslahq.com
 tcv.tiger1234.com
 tcxcqmyipbumxbp.su
 tcxkineljctjqki.ru
+td-pool-01.f1push-eino.workers.dev
 td.t95xux.info
 tdc.sorgupanel.net
 tdcwmiprq.com
@@ -36411,6 +36430,7 @@ todogalaxyapp.com
 tofaskhayattir.co.uk
 tofiopmoubjionean.hopto.org
 tofukai.cfd
+tog.re
 togochecklist.com
 togsfortoads.com
 tohna.net
@@ -37333,6 +37353,7 @@ ub1uxd9u4qz46t8y6s.com
 ub432.wagerenova.com
 ubadrium.com
 ubakafrank8.workers.dev
+uberip.com
 ubfxsklljlfrmifklwcy.com
 ubi-safemeeting.live
 ubi-safemeeting.online
@@ -41106,6 +41127,7 @@ xiuxw.com
 xixi.dj111.top
 xiyost.com
 xizr.inteleksys.com
+xj39k2update.pythonanywhere.com
 xj6.ddns.net
 xjhnwfc.com
 xjifteql.com
