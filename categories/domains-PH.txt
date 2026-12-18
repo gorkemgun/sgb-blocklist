@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114397
-# Last change: 2026-12-18 16:19:23 UTC (sync mode: delta)
+# Records: 114436
+# Last change: 2026-12-18 21:12:30 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -1522,6 +1522,7 @@
 1qwd9s99.click
 1reklammetaonline.cfd
 1rtanpeosat.giize.com
+1saattekapinda.com
 1savboa.wixsite.com
 1scdacdx123c123x12312.cfd
 1securecheckpoint.info
@@ -9729,6 +9730,7 @@ araliyaresort.com
 aralk-firsatlari.com
 aralkkampanayalaricim.store
 aralkkampanyalaricim.store
+aralkndirimleriburda.duckdns.org
 aralksnoukaamapanyl6aar43.shop
 aralktr-fnidny.com
 aram-guvende.com
@@ -10894,6 +10896,7 @@ atraskmm.online
 atrendy.my
 atrendy.vip
 atriocrm.com
+atrjyc8dh0.communicatingmagic.com
 atrmercmas.net
 atrmhsrokdrts.net
 atrmkoopmarketcivi.blogdns.com
@@ -16943,6 +16946,7 @@ bnwhzh.online
 bnxinenisynxdrmlrmbxn.sa.com
 bnxldmrisndixmdlridmsi.com.tr
 bo5wfb0f9.top
+bo6ntcc4ck.heartless-knight.com
 boapp.store
 boarbooks-rh.cloud
 boardbaffle.top
@@ -18647,6 +18651,7 @@ bunlarinda-icini-bilerekten-sonralarina-alindiririz.top
 bunlarkacmaz-birer.com
 bunlarkacmazkosgel.com
 bunlarkaltesendeortakol.info
+bunlarsana.abrdns.com
 bunninge.com
 bunnterion.com
 bunnwave.com
@@ -26291,6 +26296,7 @@ cuma-onlineozel.com
 cumaadresi-055bcad6b088.herokuapp.com
 cumaadresi1-a9bf5b700af0.herokuapp.com
 cumaadresi12-7fd3d00a504f.herokuapp.com
+cumaaktuelyildizlari.duckdns.org
 cumafirsatlari-a101de.duckdns.org
 cumagustos58.com
 cumagustos86.com
@@ -27641,6 +27647,7 @@ denialsergeant.top
 denimtears-turkiye.com
 deniskredilimiti.net
 deniyoruz.sbs
+deniz--as.duckdns.org
 deniz-agustosayiaonmart.tk
 deniz-bank-firsatlari.aralk-firsatlari.com
 deniz-bnklimit.com
@@ -29072,6 +29079,7 @@ digomine.com
 diigitaal100yilgarantislemenu.com
 diijiital-isbank-platform-com-tr.cf
 diijiital-vakifbank-platform-com-tr.tk
+diijiitalbbvva5235123.top
 diitalkampanyakatilimlarim.sbs
 diiveindulge.top
 dij-ital.store
@@ -29162,6 +29170,7 @@ dijitalbilgi-giriskampanya.sbs
 dijitalbilgi-sorgu.sbs
 dijitalbilgi-sorguislem.sbs
 dijitalbilgiform.sbs
+dijitalbilgiharitasi.info
 dijitalbilgilendirme.sbs
 dijitalbilgilendirmeler.xyz
 dijitalbinancekampanya.net
@@ -30606,6 +30615,7 @@ downwardlatitude.top
 downwardrigor.top
 downwardsintervene.top
 downwardsvenue.top
+dowynemem.xyz
 doxbin.com
 doxbin.net
 doxbin.org
@@ -31251,6 +31261,7 @@ dyson-online.com.tr
 dyson-ramazan-indirimi.online
 dyson-siparis.com.tr
 dyson-turkiye.com.tr
+dyson.one
 dyson.shopier.market
 dysoncomtr.rf.gd
 dysonfirsatlari.com
@@ -31870,6 +31881,7 @@ e5l6e36h3494e67e.theworkpc.com
 e5s4h22el4hw89h5.opik.net
 e5v2e66hle4e4shs.eth64.de
 e60layanlatuvturktakilma.net
+e6qjwfqo90.conotegway.xyz
 e71cc0af.dj-hd5kfu.shop
 e74678f4-f.b-cdn.net
 e8eyikf.cn
@@ -34216,6 +34228,7 @@ enquiryredundant.top
 enquiryshaft.top
 enquiryunification.top
 enquiryyawn.top
+enracve.giize.com
 enrichcertain.top
 enrichcircle.top
 enrichgraze.top
@@ -37467,6 +37480,7 @@ filemobil.com.tr
 filemobil.cyou
 filemobil.duckdns.org
 filemobil.tr
+filemrketindirimlerisz.com
 filemrktm.click
 filenwgun.giize.com
 fileonline365market.shop
@@ -37640,6 +37654,7 @@ finans-firsat-kampanyalari.com
 finans-iadebasvuru.com
 finans-kampannya-basvuru.gq
 finans-kampanya-var-basvur-com.ml
+finansalbasvurular1223414.sbs
 finansalbasvurular2342344.sbs
 finansalbasvurular432634.sbs
 finansaldestekler.cfd
@@ -37801,6 +37816,7 @@ finorbitz.com
 finpartner.world
 finpeak.online
 finpeaks.online
+finportall360.com
 finprog.info
 finreachr.com
 finryn.com
@@ -42533,6 +42549,7 @@ goshaw.milanopitza.cfd
 goshensorg.securemailencryptit.com
 goshoppage.com
 goshshare.online
+gosilimanyj.pro
 gospelefficient.top
 gospelfall.top
 gospelfortnight.top
@@ -58945,6 +58962,7 @@ kolaycaodeme.com
 kolaycasnedlkdmkdlrlr.duckdns.org
 kolaydegflsf.net
 kolaydiploma.com
+kolayfilokirala.com
 kolaygecisrhberi.vercel.app
 kolayhasrasar.net
 kolayhizmet.b-cdn.net
@@ -59943,6 +59961,7 @@ kuwaitonlinetrislemleri.space
 kuweuyt-turk-krddi-erisim.online
 kuweytiluslamhaklari.ignorelist.com
 kuweytturkislemtrgo.fun
+kuwkdisq9v.fiazahforla.com
 kuxcoinlogiinb.webflow.io
 kuzeyfinans.net
 kuzeyfinansgroup.com
@@ -68418,6 +68437,7 @@ mybestcontroldone.com
 mybookingstatus.com
 myboycott.top
 mybudgetstorelk.com
+mycidutodod.company
 myciqoi.digital
 mycloud2021.tk
 mycloudfox.com
@@ -69292,6 +69312,7 @@ neroarte.com
 neroicsuffer.com
 neropanel.online
 nerti32jor.com
+nervacvec.opik.net
 nervechunk.top
 nervedegenerate.top
 nervedrum.top
@@ -69546,6 +69567,7 @@ newbasdwqesad.net
 newbaykar-store.info
 newbaykar.site
 newbnccampaigns.net
+newbooker.com
 newcampaignjanuaryandyear.cloud
 newcampaigns-glb.net
 newcampaing-julybn.net
@@ -69623,6 +69645,7 @@ news24go.com
 news4you.digital
 newsado.com
 newsaxisflow.com
+newsbandelandersa.duckdns.org
 newsbeaconer.com
 newsbox-2026.co.com
 newsbridgehub.com
@@ -74107,6 +74130,7 @@ otoplusaracim.com
 otoplusaraclar.com
 otoplusaracsatis.com
 otopluseskisehir.com
+otopluskampanyalari.com
 otoplusonlinesatis.com
 otoplusrent.com
 otopluss.site
@@ -74424,6 +74448,7 @@ oyunvegencgirisimcilergelisim.xyz
 oyunyagmuru.xyz
 oyver.site
 oywuzb.shop
+oz25ssuqdu.inseteadii.pics
 ozbakis.gifts
 ozbnkrt.net
 ozdemirasafvakfi.org
@@ -77254,6 +77279,7 @@ planetaryinsulation.top
 planetarymediate.top
 planetarynickname.top
 planethardy.top
+planetmaison.com
 planetslot.top
 planetwharf.top
 planexposition.top
@@ -89634,6 +89660,7 @@ siparinizolusturuldu.click
 siparis-alim.com
 siparis-baglantisi-kisa-link.com
 siparis-cekme.pages.dev
+siparis-firsatim.com
 siparis-geldi.com
 siparis-get-servis.online
 siparis-hizliislem.com
@@ -95682,6 +95709,7 @@ tarmkoopmarketonline.blogdns.com
 tarmkoopmarkgcc.blogdns.com
 tarmkoopmarkgcvc.blogdns.com
 tarmkoopmarkhcc.duckdns.org
+tarmkoopmarkktcvc.blogdns.com
 tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
@@ -95703,6 +95731,7 @@ tarmkoopmarsdgh.blogdns.com
 tarmkoopmonlinds.blogdns.com
 tarmkoopmonlindsbur.dyndns-at-work.com
 tarmkoopmonlindsvukk.blogdns.com
+tarmkoopmsd.blogspot.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -98500,7 +98529,6 @@ toggonkayit.com.tr
 toggonsatis.com.tr
 toggonsatis.site
 toggotomobil.net
-toggprodcdn.blob.core.windows.net
 toggreserve.com
 toggresmitr.com
 toggrezerv.com
@@ -99188,6 +99216,7 @@ toxiccomplintary.top
 toxicoutlaw.top
 toxicsubordination.top
 toxihemia.com
+toxivi.com
 toxkzxkimslllhadx.click
 toyairborne.top
 toyato.top
@@ -101402,6 +101431,7 @@ tubitakfenlisesi.site
 tubitakgovtr.formstack.com
 tubitakorg.typeform.com
 tucasacr.org
+tucenynumu.world
 tucfcs.top
 tuchinehd.com
 tuckconverse.top
@@ -101963,6 +101993,7 @@ turkiyesigortam.com
 turkiyesohbettekiler.com
 turkiyesosyal-vllergicim.net
 turkiyevakiflarbirligi.org
+turkiyeverifin.info
 turkiyevista.com
 turkiyeworks.com
 turkiyeworlds.com
@@ -102367,6 +102398,7 @@ tvrtruk.b-cdn.net
 tvrturkrandvu.com
 tvs-randvenuz.com
 tvs-randvenuz.net
+tvs-randvenuz.site
 tvsnsv.net
 tvtdshlse.net
 tvtdslasskerss.net
@@ -104246,6 +104278,7 @@ v4qk8x6m2n7s9b5h3a.cfd
 v4rgix3wxdfgifixode.net
 v5rxg1c1pdex.net
 v707070.site
+v8xux8mxjh.boardvaultrec.com
 v8z.us
 v97uilu.cn
 v99999.site
@@ -105565,6 +105598,7 @@ vertigot.com
 vertqwlemb.cc
 vertransmitcontrol.com
 vertyingmassakbntakim.org
+verunaro.club
 verververakdos.com
 verxigiodemev.net
 very-adlim-look.myonlineportal.ch
@@ -105779,6 +105813,7 @@ viksans-tr.com
 viktoriachk.shop
 vilarecife-id854.world
 vildstom.com
+vilhoyzw9m.jaxongadget.com
 villa-la-brise.com
 villa-sepeti.com.tr
 villabahar.com
@@ -106058,6 +106093,7 @@ vizyoncephesi.com
 vizyoncicekevi.com
 vizyonfikirrotasi.com
 vizyongelisimrotasi.com
+vizyongelisimyolu.com
 vizyonhaber.info
 vizyonmimarliktr.com
 vizyonpanel.com
@@ -106225,6 +106261,7 @@ voidsentinel.space
 voidspark.online
 voidsystems.shop
 voidversatility.top
+voitry.com
 vokcarti.tr
 vokmerqa.gifts
 vola1o1.net
@@ -110016,6 +110053,7 @@ www-listele-weptan-cpttb.myonlineportal.ch
 www-lo.com
 www-maptb-cepteyiz-ayrica.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
+www-memorization-cptb-vpay.myonlineportal.ch
 www-mercedes-benz.com.tr
 www-mercedes-benz.online
 www-merkezbankasi-aidat-iadeleri-gov.gq
@@ -114271,6 +114309,7 @@ zrzzxixxatkrrixedidsrtex.online
 zsaddvtds-vdvtt.com
 zsaude.com.br
 zt93mx87zr300cxa.cfd
+ztagrlsesse.duckdns.org
 ztide.lat
 ztoehcian.156953coinbase.com
 ztraattrr-com.cfd
