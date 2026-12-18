@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66855
-# Last change: 2026-12-17 13:19:06 UTC (sync mode: delta)
+# Records: 66916
+# Last change: 2026-12-18 16:19:23 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -4712,6 +4712,7 @@
 5g16m5bjh.duckdns.org
 5g3noc2.duckdns.org
 5g3w954hi.duckdns.org
+5g5llil.cloud
 5g5of3u0.duckdns.org
 5g5s340.duckdns.org
 5g62w1suu.duckdns.org
@@ -8153,6 +8154,11 @@ account-blockchain.info
 account-centre.com
 account-confirmation.online
 account-confirmz.com
+account-customer-serviceid117689.com
+account-customer-serviceid14988.com
+account-customer-serviceid17259.com
+account-customer-serviceid182689.com
+account-customer-serviceid9126809.com
 account-daccess.ddns.net
 account-dangerous.limited
 account-data-verification.com
@@ -8274,6 +8280,7 @@ accountrecovery.org
 accountrenewsinformation.com
 accountreportalertstatement.duckdns.org
 accounts-craigslist.com
+accounts-customersseriid17060285.com
 accounts-disable.com
 accounts-limitation.com
 accounts-limited.com
@@ -9606,6 +9613,7 @@ allmydadygo.com
 alloperatormalaysia-20gb.com
 allowlisted.net
 allp706.zapto.org
+allphanit.com
 allpredator2.ddns.net
 allprizeshub.life
 allreadytravel.com
@@ -11336,6 +11344,7 @@ atfbvqkffw.duckdns.org
 atgbxbhuujfhusicv.com
 atgomipi.ddns.net
 ath2g75os.duckdns.org
+athaang.in
 atheere.com
 athentitevent.com
 athery1sh.ddns.net
@@ -11832,6 +11841,7 @@ ax7pcxv.duckdns.org
 ax8yceln.duckdns.org
 ax9pj41.duckdns.org
 axabamk.com
+axabite.surf
 axadsdsdwa.duckdns.org
 axafrw.duckdns.org
 axavuwtf.info
@@ -12310,6 +12320,7 @@ bakanlik-destekhibesi.com
 bakanlikdestekbirimi.epizy.com
 bakanlikktanpandemidestek1.com
 bakazone.ddns.net
+bakeit.lat
 bakerkellyballoon.com
 bakewyw.duckdns.org
 bakit.duckdns.org
@@ -14101,6 +14112,7 @@ bomsbons.ru
 bon0963ident92.ddns.net
 bonasavoirrefome.duckdns.org
 bonaven.duckdns.org
+bonboncraft.com
 bondageloccalendars.com
 bonesad.ddns.net
 bongon.hopto.org
@@ -14113,6 +14125,7 @@ bonlj.duckdns.org
 bonner.hopto.org
 bonnightlifebusiness.com
 bonoud.com
+bonsaish1.lat
 bonus-finansbank.com
 bonusdominohigss.duckdns.org
 bonuslesbianboston.com
@@ -17748,6 +17761,7 @@ connect.contractorquote.info
 connect.giraffetoothpaste.xyz
 connect.heritageagencies.com
 connect.holecompany.info
+connect.onemanregiment.info
 connect.reactionbit.info
 connect.simplebutmatters.com
 connect.southerntransitions.com
@@ -17979,6 +17993,7 @@ counter-1.adscounter.com.ua
 countinfo.com
 countrystickstyle.com
 countto8.zapto.org
+couplelens.com
 coupon365.hopto.org
 couragebank-block.com
 courtneyhones.ac.ug
@@ -18686,6 +18701,7 @@ customer-6yrth.duckdns.org
 customer-7876.duckdns.org
 customer-8vdhtrhre.duckdns.org
 customer-alert.ddns.net
+customer-service-id11226.com
 customer-session.site
 customer-tt56tj.duckdns.org
 customer.com-3654623478192.site
@@ -19515,6 +19531,7 @@ db-b-s.com
 db-service.ddns.net
 db2017417b23.zapto.org
 db7093.com
+db8j2zrjsjpve.cloudfront.net
 db8snh4a.duckdns.org
 dbam.zapto.org
 dbaxsgauuq.duckdns.org
@@ -20143,6 +20160,7 @@ devolutionrdp.com
 devonclemedverif.ddns.net
 devonscontrol.ddns.net
 devops-offensive.cc
+devosetup.com
 devprojebizden.com
 devps.net
 devstvennik-gang.ddns.net
@@ -21250,6 +21268,7 @@ dropboxxiau.hopto.org
 dropboxxshare.ddns.net
 dropostaptale.hopto.org
 dropsecure.ddns.net
+drotdserty.com
 drpbx.life
 drpnomkkzv.duckdns.org
 drrashash.zapto.org
@@ -22023,6 +22042,7 @@ eayur.duckdns.org
 eayvrfcyvu.duckdns.org
 eayxllhdzv.duckdns.org
 eazngprbau.duckdns.org
+eazysets.com
 eb4wu78.duckdns.org
 eb5o25s.duckdns.org
 eb81s7.duckdns.org
@@ -22638,6 +22658,7 @@ elderscrool.ddns.net
 eldiablillo23.duckdns.org
 eldqyya4v.duckdns.org
 eleanorlarsonart.com
+electro87776encefalografista00111.com
 electrocadeaux.ddns.net
 electrodepotcadeau.ddns.net
 electrodepots.ddns.net
@@ -24334,6 +24355,7 @@ fedorik.ddns.net
 feeavuidbz.duckdns.org
 feedback.zapto.org
 feedbacks-cashapp.ddns.net
+feedbacktesco.org
 feedhostname.ddns.net
 feedrun.online
 feeeda.fit
@@ -24509,6 +24531,7 @@ fgr0.zapto.org
 fgrv0.zapto.org
 fgstd.com
 fgtb6gch.duckdns.org
+fgutsvmytv.top
 fguvbstgoy.duckdns.org
 fgv6ebg.duckdns.org
 fgxkvgbputjcpr.com
@@ -24825,6 +24848,7 @@ fjftzg.duckdns.org
 fjgcfjdshs.duckdns.org
 fjh03l.duckdns.org
 fjhpjqbpmf.duckdns.org
+fjksdjfdtitive.net
 fjmkfwsoom.duckdns.org
 fjp1o7u.duckdns.org
 fjpconstrucoes.com
@@ -27011,6 +27035,7 @@ godisincontrol.hopto.org
 godismyhope.ddns.net
 godisone.ddns.net
 godohanabt.ddns.net
+godpanel.top
 godpow.zapto.org
 godslove1.ddns.net
 godslovem.ddns.net
@@ -27305,6 +27330,7 @@ govger.ddns.net
 govlens.net
 govn.zapto.org
 govno123.hopto.org
+govs-services-in-default-rtdb.firebaseio.com
 govtop.one
 govtrd.store
 govtrehizmetlier.site
@@ -28573,6 +28599,7 @@ hccr.hopto.org
 hceikizwge.duckdns.org
 hcerpcnydd.duckdns.org
 hcfgjhuvnq.duckdns.org
+hcisupport.in
 hcjzbv9d6.duckdns.org
 hckgyetma.com
 hclmiryfjwvb.xyz
@@ -28748,6 +28775,7 @@ hellifieldvillagehall.org.uk
 hellip433.hopto.org
 hello-planet.com
 hello-there.ddns.net
+hellofaday19-10.com
 hellointra.hopto.org
 hellokasimka.hopto.org
 helloketa.ddns.net
@@ -31545,6 +31573,7 @@ intpostulare.online
 intpotes.online
 intqua.online
 intra.cfecgcaquitaine.com
+intra.courses
 intranet.ohchr.account-protect.work
 intrawld.com
 intraxisinfo.info
@@ -33482,6 +33511,7 @@ jueeqyijklgf.space
 juerneshfguisdfo.duckdns.org
 juevestelegram.duckdns.org
 jufbkldvimb.org
+jufuzc.cloud
 jugadutools.com
 jugoken567.ddns.net
 jugoong3423.duckdns.org
@@ -35470,6 +35500,7 @@ lacerdaac.duckdns.org
 lacherprise.net
 lackservice.short.gy
 lacocala.zapto.org
+lacolpisca.lol
 lacostelacoste.zapto.org
 lacosturera.es
 lacroisade.ddns.net
@@ -37424,6 +37455,7 @@ magical-energy.com
 magicbrandhub.top
 magicfingers.hopto.org
 magicofis.com
+magicsession.pro
 magicstream.ddns.net
 magicunicorn.ddns.net
 magnaqual.com
@@ -37591,6 +37623,7 @@ mallqicjdn.duckdns.org
 malpices.com
 malrzibrec.duckdns.org
 maltaico.com
+maltball.ltd
 malukir.at
 malvapraha.cz
 malwarebytes-free.com
@@ -37605,6 +37638,7 @@ mamazon-serf.hopto.org
 mamba.live
 mambaboom.top
 mamiga07.zapto.org
+mamihu.surf
 mamimami.zapto.org
 maminoleinc.tk
 mamj.ru
@@ -39395,6 +39429,7 @@ modder.hopto.org
 modeloptics.in
 modelshared.xyz
 modernlink.ddns.net
+modernnaked.com
 moderntips.org
 modsmasync.duckdns.org
 modt1226ne3ay24-zi3h5eihn8.stream
@@ -40428,6 +40463,7 @@ mybofamail247.ddns.net
 mybofapreadminxbdsx.ddns.net
 mybofapreedalertxnd.ddns.net
 mybokfacaedeprednbs.ddns.net
+mybooksetup.com
 mybuddies.ddns.net
 mycardprocessingpre.hopto.org
 mycbasupport.ddns.net
@@ -40727,6 +40763,8 @@ mystarlink.org
 mysteryquickchunkstreet.top
 mystore-documents.ddns.net
 mystulchik.com
+mystuporatal.com
+mystuportal.com
 mysucursal.ddns.net
 mysweeterbk.ddns.net
 mytaxrebaterefund.ddns.net
@@ -43046,6 +43084,7 @@ ocr3vq.duckdns.org
 ocsdbnzbor.duckdns.org
 ocservice.duckdns.org
 oct2.xyz
+octa27chegiornata.com
 octavoserrem.duckdns.org
 octjayyp.duckdns.org
 octobot1.ddns.net
@@ -45439,6 +45478,7 @@ petersprivateserver.ddns.net
 peterzag63.ddns.net
 petitemodels.click.siterank.cc
 petpangaea.com
+petrasulin.casa
 petrelin.zapto.org
 petrochemus.com
 petromarket.ir
@@ -46034,6 +46074,7 @@ pokis-to.hopto.org
 poko.b-cdn.net
 pokshd654.duckdns.org
 pola123rr.hopto.org
+polabghyu56.shop
 polandnelly.duckdns.org
 polania.duckdns.org
 polesn.net
@@ -46818,6 +46859,8 @@ pub-575e7adf57f741ba8ce32bfe83a1e7f4.r2.dev
 pub-620528e2dc874e16937673265aa23d39.r2.dev
 pub-6ae0497c224b4ee497b9d8906da627d5.r2.dev
 pub-9682d5896df841679c5a17eb41273f89.r2.dev
+pub-e3fe7db48d6c471d97997e022528a52f.r2.dev
+pub-e99c2f4ff28442a4bc61ebc4df8d0723.r2.dev
 pub.welcometothepub.com
 pubgajsu.hopto.org
 pubganniversyeventterbaru.duckdns.org
@@ -48235,6 +48278,7 @@ ramazanpandemi-destegi.com
 ramazanyardimi.com
 ramb.zapto.org
 rambutanvcx.run
+ramcarriers.com
 ramcltd.zapto.org
 ramcourse.duckdns.org
 ramece2667.ddns.net
@@ -48775,6 +48819,7 @@ redline.zapto.org
 redlodr.com
 redluck0.com
 redownloadsoft.com
+redpill.beer
 redpritfedu.zapto.org
 redsecuer.ddns.net
 redshadow.ddns.net
@@ -48859,6 +48904,8 @@ relaisvingettclient.ddns.net
 relance-sp0tify.ddns.net
 relationgenrale-particuliers.duckdns.org
 relaxatinownio.shop
+relay.advicksy.com
+relay.binspanel.com
 relay.lmfao.su
 relayvalid.hopto.org
 relbr06t.duckdns.org
@@ -49567,6 +49614,7 @@ rocosacloud.ddns.net
 rocqcff.duckdns.org
 rocxnrxwvqmtsq.info
 rodecaster.net
+rodpipe.com
 rodujuhocafy.biz
 roffdbyxnl.duckdns.org
 rofixma.ddns.net
@@ -49681,6 +49729,7 @@ route.creatorpot.cricket
 routekeeper.space
 routeshield.space
 routstreetcars.com
+rovelaire76minisodeliteris.com
 rovn1y.ddns.net
 rowbetcoaning.com
 rowevengleftrop.com
@@ -50755,6 +50804,7 @@ school.suliparwarda.com
 schoolofculture.ddns.net
 schoolptm.com
 schuiycipa.duckdns.org
+schule.surf
 schungary.hu
 schw4rz.com
 schw4rz.in
@@ -52715,6 +52765,7 @@ shhiazxwka.duckdns.org
 shia-voice.com
 shib.york.ac.uk.iftl.tk
 shibboleth.mcgill.ca.iftl.tk
+shidopanel.com
 shield-checker.com
 shieldtunnel.space
 shikatmhasgdk-fdksujgirsmnhgfdftgeasa.duckdns.org
@@ -53670,6 +53721,7 @@ somliyvvrp.duckdns.org
 sommlmbyvt.duckdns.org
 somorafa.duckdns.org
 somp0pa.duckdns.org
+somtinn.com
 son-destekk-basvuru.com
 son4fazdestek.com
 sonageamo.duckdns.org
@@ -53838,6 +53890,7 @@ soufrisementes.zapto.org
 souguenabean.duckdns.org
 soulcarelife.org
 soulimalgb.duckdns.org
+soulpreneur.lat
 soumhthasderivedtthe.ru
 soundfyles.eloyed.com
 soundgoodhj.info
@@ -56169,6 +56222,7 @@ test7897.ddns.net
 test87237.ddns.net
 test9856.ddns.net
 testabc.hopto.org
+testacc-firebase-leno-pad-default-rtdb.firebaseio.com
 testandoo.hopto.org
 testappledoi.ddns.net
 testbxc.u-host.ru
@@ -56427,6 +56481,7 @@ thelastuf34.com
 thelendgenuity.com
 theloopofgisterezisg.com
 theloveproject.com
+thelytewave.com
 themainnotmainstreet2.com
 themainnotmainstreet4.com
 themainsourceforcontents.date
@@ -56458,6 +56513,7 @@ theperfectcentalforcontentsalways.download
 thephahedthe.com
 thepiratecinemaclub.org
 thepleasurelive.com
+theprints.org
 therazor.duckdns.org
 thereadysystemscontentingprepared.trade
 thereal2333.hopto.org
@@ -56935,6 +56991,7 @@ tonystark2021.duckdns.org
 tonystark2025.duckdns.org
 toolsathomes.com
 toolsserv.com
+toonworks.surf
 tooouimi.zapto.org
 tooox.zapto.org
 toorunn.com
@@ -56953,6 +57010,7 @@ topbannersun.com
 topcareerguide.info
 topcinemaclub.com
 topclubpalmas.com.br
+topdogcoffeebar.top
 topfiless.com
 topiclistes.icu
 topirata26.zapto.org
@@ -59564,6 +59622,7 @@ vanea123.hopto.org
 vanengelenstichting.org
 vanessajackson.co.uk
 vanfuaert-ered.ddns.net
+vanhoekpro.com
 vanilladed.com
 vankapetkavanis4.pw
 vankaremix.ddns.net
@@ -60418,6 +60477,7 @@ viterkato.top
 vithos.de
 vitinhoplaycf.ddns.net
 vitlescaux.com
+vitmass.com
 vitons.zapto.org
 viu79.zapto.org
 viva-glade.duckdns.org
@@ -61615,6 +61675,7 @@ webdesigning.name
 webdevelopment.pw
 webdevletdevletsosyalyardim.com
 webdevletsosyaldestek.com
+webdevurl-cc389-default-rtdb.firebaseio.com
 webdunyasaglik-pandemisitr-girisweb.com
 webeex.top
 weberteam.hu

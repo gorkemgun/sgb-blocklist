@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42784
-# Last change: 2026-12-17 19:04:27 UTC (sync mode: full)
+# Records: 42821
+# Last change: 2026-12-18 16:19:23 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -2906,6 +2906,7 @@ ai.limsjo.p-ekr
 ai.negapa.p-e.kr
 ai.negapa.p-ekr
 ai.qianxing.co
+ai.rxnsrvrgu.ru
 ai.wenxinzhineng.top
 aiadgenerator.app
 aiahyhhchgushex.ru
@@ -4019,6 +4020,8 @@ apneabirmingham.info
 apo9plak.website
 apoggjfrfagsgfj.ru
 apoistestingshit.ddns.net
+apoliticrand.org
+apoliticsurvey.com
 apooow4.space
 apoporangi.com
 apotube.com
@@ -4632,6 +4635,7 @@ atko.ssxuu.ru
 atlant20.azureedge.net
 atlantar.ru
 atlantic-council.com
+atlanticcouncil.co
 atlantisbahisegel.com
 atlasnode-app204.vercel.app
 atlasnode-ext957.vercel.app
@@ -4841,6 +4845,7 @@ avondalemclarenparts.com
 avordic.site
 avqtudjpm.com
 avrasya-tuneli.net
+avrennqolmitexa.website
 avrupagoz.online
 avs.myftp.biz
 avsecretarial.com
@@ -6585,6 +6590,8 @@ bpkjvfye.com
 bpkrqeg.com
 bpoakx.com
 bpogbdxrijkkqkq.cn
+bpoliticrand.org
+bpoliticsurvey.com
 bpoqtunylurcrwd.site
 bproduction.zapto.org
 bps.tr2eq.com
@@ -6793,6 +6800,7 @@ bruncolinc59.lumiscoconsupoltronsia.org
 brunorekbirisse26.ddns.net
 brusln.com
 bruv.media
+bruxenvaltorika.website
 brvko.spawbonte.ru
 brvqdlgp.com
 brxxfd54s5bo.com
@@ -7574,6 +7582,7 @@ cbmwqyoud.com
 cbphe.com
 cbpheback.com
 cbryt.buzz
+cbsnews.date
 cbsw.70z6.com
 cbtlz.com
 cburkloz.com
@@ -7594,6 +7603,7 @@ ccb112e217d4.com
 cccodes.cloud
 ccenter.tech
 ccgmfbhaogcudtb.cn
+cch-travel.com
 cclawdbot.getintwopc.site
 ccleaner-2.ddns.net
 ccleaner.hopto.org
@@ -7666,6 +7676,7 @@ cdn.laokpl.com
 cdn.lgaircon.xyz
 cdn.logosports.net
 cdn.metricastats.com
+cdn.mettel.net
 cdn.microsoftdocs.workers.dev
 cdn.mirror-codes.net
 cdn.muincxoil.com
@@ -9286,6 +9297,8 @@ cphpxjhdefbs.pw
 cpjav.com
 cplbet168.xyz
 cpmm8213123.com
+cpoliticrand.org
+cpoliticsurvey.com
 cpppemwjewjoiwejow.sale
 cpsvr.hiominsa.com
 cpt.lol
@@ -9671,6 +9684,7 @@ customer.competeorder.com
 customer.thewayofmoney.us
 customercareservice.azurewebsites.net
 customercareserviceapi.azurewebsites.net
+customerlop.top
 customernoble.com
 customers-activities.site
 customers-recovery.site
@@ -11447,6 +11461,8 @@ dpnky.ykjachoc.ru
 dpnlyte.com
 dpnmvomjaaocmvqm.com
 dpojzm.com
+dpoliticrand.org
+dpoliticsurvey.com
 dprouds.casacam.net
 dpsiframe.s3.eu-central-1.amazonaws.com
 dpsk.dghjwd.cn
@@ -11827,6 +11843,7 @@ dwkapl.xyz
 dwm.publicvm.com
 dwmfplr.com
 dwn.rundll32.ml
+dwn2.artemiscloud.lol
 dwnlld.com
 dwnlld.info
 dwnlld.infomfa-gov-lk.dwnlld.info
@@ -15555,6 +15572,7 @@ gistalastarimaskar.info
 git-api.com
 git-hub.me
 git-tanstack.com
+git.rxnsrvrgu.ru
 git.tzsafe.com
 gitbrancher.com
 gitbusercontent.com
@@ -22914,6 +22932,7 @@ mail.coperwire.com
 mail.covid19support.top
 mail.cpbgdigital.com
 mail.crusatabogados.com
+mail.customerlop.top
 mail.cxtopy.top
 mail.cyber.net.pk
 mail.datastatistics.nl
@@ -23708,6 +23727,8 @@ meerkaty.digital
 meet-logic.at.ply.gg
 meet-noted-tax-qualification.trycloudflare.com
 meet-work.info
+meet.atlanticcouncil.co
+meet.atlanticcouncil.live
 meet.caladangroup.xyz
 meet.selinicapital.xyz
 meet.ubi-safemeeting.online
@@ -27607,6 +27628,7 @@ ouidji12345.ddns.net
 ouixvpdqb.com
 oujmztbvx.com
 ouksqgh.net
+ouler.cc
 oumandaes.ga
 oumjst.com
 oumymob.shop
@@ -28946,7 +28968,9 @@ polish223.xyz
 politefrightenpowoa.pw
 political22.xyz
 politicalgreenway.weebly.com
+politicrand.org
 politics-pm.gl.at.ply.gg
+politicsurvey.com
 polityka.link
 polliseax.fit
 polokinyea.gleeze.com
@@ -29573,6 +29597,7 @@ psvfy.com
 psvumntwhijs.info
 pswrdlk.tk
 psycch2.za.com
+psychiasistowerworthoteldom.com
 psychologie-heute.eu
 psychologies.top
 psychology-blog.ezua.com
@@ -29670,6 +29695,7 @@ pullukarabiber.site
 pullusarimsak.site
 pullusarimsaklasak.site
 pulse-vol.com
+pulse.spiritlink.lol
 pulseathermakf.com
 pulserecordbp.com
 pumghakaranika.club
@@ -31661,6 +31687,7 @@ rxdctvgasc87c29as42casc4ascxc42.site
 rxetcryvtubyinurxetcryvtubyinumcryvetucaybnu.com
 rxfqkboqtrkwsti.cn
 rxms.duckdns.org
+rxnsrvrgu.ru
 rxozck.com
 rxrr.duckdns.org
 rxukadtqf.com
@@ -31770,6 +31797,7 @@ s3-contemp.s3.sa-east-1.amazonaws.com
 s3-microsoft.com
 s3-updatehub.cc
 s3.milonic-jquery.top
+s3.rxnsrvrgu.ru
 s3.us-west-004.backblazeb2.com
 s3bucket-azure.online
 s3cloud-azure.com
@@ -34658,6 +34686,8 @@ stopper20.absorbeni.ru
 storage-e13.sharepoint-e13.workers.dev
 storage-fixes.squarespace.com
 storage-hub.pub
+storage.rxnsrvrgu.ru
+storage2.rxnsrvrgu.ru
 storage6799.xyz
 storagecryptogate.com
 storagedrive.pub
@@ -36992,6 +37022,7 @@ ttareyice.jkub.com
 ttasbsj002.ddns.net
 ttbdigitalsolutions.com
 ttctsslre20.cc
+ttdubai.com
 ttewe.quest
 tthcsslread21.cc
 ttincoming.traveltraffic.cc
@@ -37773,6 +37804,7 @@ update.certexvpn.com
 update.chromeconnect.digital
 update.cloudjscdn.com
 update.coinmarketsap.com
+update.customerlop.top
 update.delldrivers.in
 update.devicebug.com
 update.dl-files.com
@@ -37871,6 +37903,7 @@ uplandpro.com
 uplayground.online
 upliftpropertysolutions.com
 upload-microsoft.com
+upload.rxnsrvrgu.ru
 upload.sharefile.buzz
 upload101.net
 upload404.club
@@ -38143,6 +38176,7 @@ uvpqhew.com
 uvuladitur.com
 uwcgxwvqxvnbtvh.cn
 uwcvkearaxwirbxgp.org
+uwefji.it.com
 uwgaioshl.com
 uwgvdrnycjqqqsd.ru
 uwgyjebaewhtjhh.cn
@@ -39100,6 +39134,7 @@ vpn-connection.pro
 vpn.atooi.ga
 vpn.dailyglad.org
 vpn.komaru.today
+vpn507850261.softether.net
 vpncity.live
 vpnkerio.com
 vpqersqjmanyfdw.su
@@ -39429,6 +39464,7 @@ warzoneburky.ddns.net
 warzonecdt.duckdns.org
 warzonecheat.ddns.net
 warzonnnee.com
+wasafaisalabad.gop.pk
 wasaguiyasuo.ddns.net
 wash-less.online
 washfaiir.com
@@ -39576,6 +39612,7 @@ web.laomoodwin.com
 web.laovoanew.com
 web.mryhelp.top
 web.rtekno.com
+web.rxnsrvrgu.ru
 web.shconstmarket.com
 web.vpnkerio.com
 web.xmlpost.xyz
