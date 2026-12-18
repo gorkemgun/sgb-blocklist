@@ -1,12 +1,12 @@
 {
   "layout": 3,
-  "last_run": "2026-12-18 02:26:18",
+  "last_run": "2026-12-18 09:45:43",
   "last_full": "2026-12-17 19:04:27",
   "last_mode": "delta",
-  "date_gte": "2026-12-17 16:51:14",
-  "newest_record_date": "2026-12-17 22:21:37.608429",
+  "date_gte": "2026-12-17 20:26:18",
+  "newest_record_date": "2026-12-18 07:36:28.128858",
   "fetched": {
-    "domain": 29,
+    "domain": 0,
     "url": 0,
     "ip": 4,
     "ip6": 0,
@@ -15,10 +15,10 @@
   "counts": {
     "domains.txt": 486291,
     "urls.txt": 6927,
-    "ipv4.txt": 19099,
+    "ipv4.txt": 19103,
     "ipv6.txt": 6,
     "ipv6net.txt": 0,
-    "url-list.txt": 512323,
+    "url-list.txt": 512327,
     "domains-from-urls.txt": 3305
   },
   "category_counts": {
@@ -30,10 +30,10 @@
     "categories/domains-MU.txt": 759,
     "categories/domains-PH.txt": 114192,
     "categories/ipv4-BP.txt": 106,
-    "categories/ipv4-CA.txt": 1175,
+    "categories/ipv4-CA.txt": 1176,
     "categories/ipv4-MC.txt": 12455,
     "categories/ipv4-MD.txt": 484,
-    "categories/ipv4-MI.txt": 4190,
+    "categories/ipv4-MI.txt": 4193,
     "categories/ipv4-MU.txt": 64,
     "categories/ipv4-PH.txt": 625,
     "categories/ipv6-MC.txt": 6,
@@ -48,7 +48,12 @@
     "domains_added": 0,
     "domains_removed": 0
   },
-  "changed_files": [],
+  "changed_files": [
+    "categories/ipv4-CA.txt",
+    "categories/ipv4-MI.txt",
+    "ipv4.txt",
+    "url-list.txt"
+  ],
   "skipped": {},
   "api": "https://siberguvenlik.gov.tr/api/address/index",
   "generator": "scripts/sgb_sync.py"
