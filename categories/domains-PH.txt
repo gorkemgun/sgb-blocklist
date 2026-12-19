@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114443
-# Last change: 2026-12-19 00:36:32 UTC (sync mode: delta)
+# Records: 114448
+# Last change: 2026-12-19 06:22:39 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -44980,6 +44980,7 @@ hadi-40bin-basvur.cfd
 hadialalhadial.xyz
 hadiaslansdwe.net
 hadibirazzsngrlmnnrr.cam
+hadibirazzsngrlmnnrr.rest
 hadidebuhafta.site
 hadidmaosuz.com
 hadidmsimd.cfd
@@ -60561,6 +60562,7 @@ leafimperative.top
 leafletaffirmation.top
 leaflettranquil.top
 leafmanifest.top
+leafniva.gifts
 leafpoliceman.com
 leafsubstantial.top
 leafvella.gifts
@@ -100297,6 +100299,8 @@ trendyol-sepetin.rugvnli.online
 trendyol-siparis.com.tr
 trendyol-siparistamamla.com
 trendyol-siparistamamla.online
+trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107310.pages.dev
+trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107335.pages.dev
 trendyol.alisveris-banaozel.com
 trendyol.alisveris-hizmet.com.tr
 trendyol.amaserve-vip.one
@@ -100531,6 +100535,7 @@ trfkvrgklrmleodemmx.net
 trfornews.space
 trfskcwzsodxmeleri.net
 trg-aidat-basvuru.ml
+trgarantix.win
 trgarentam.com.tr
 trgasfx.com
 trgasploras.xyz
