@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114436
-# Last change: 2026-12-18 21:12:30 UTC (sync mode: full)
+# Records: 114443
+# Last change: 2026-12-19 00:36:32 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -18208,6 +18208,7 @@ btcturk.kriptom.cc
 btcturk.kriptom.info
 btcturk.kriptom.pro
 btcturk.kriptom.website
+btcturk.teknoloji.cc
 btcturkc.com
 btcturkcekilisi.co
 btcturkcekilisi.online
@@ -21801,6 +21802,7 @@ clearingwhereby.top
 clearlivate.com
 clearlybolster.top
 clearlyretarded.top
+clearmira.gifts
 clearpact.top
 clearrsteps.com
 clearsestaryrunek.com
@@ -29163,6 +29165,7 @@ dijitalbasvuru-simdikampanya.duckdns.org
 dijitalbasvurugiris-denizacik.com
 dijitalbbvaagiiriisincepte36422.top
 dijitalbbvaagirsim46523.top
+dijitalbbvvaa21554.top
 dijitalbbvvaa3251.top
 dijitalbbvvaagirisincepte2531.top
 dijitalbilgi-giris.sbs
@@ -65832,6 +65835,7 @@ mhr.serceparmak.xyz
 mhr23623wfqwd.duckdns.org
 mhr23k6m236njsdf.duckdns.org
 mhr2srandv5larnzi.duckdns.org
+mhr4g0vtr.xyz
 mhrandevugov.net
 mhrasd432734jnsdf.duckdns.org
 mhrefshemenrndv.ice.lol
@@ -69655,6 +69659,7 @@ newschannelnow.com
 newscome.online
 newscorp-okta.com
 newscovia.com
+newsdeladanete.duckdns.org
 newsdelta.org
 newsdelta.world
 newsdigestdesk.com
@@ -102777,6 +102782,7 @@ ucutips.org
 ucuz-frst-indirim-kacima.com.tr
 ucuz-kontor-yukle.com
 ucuz-urunler-burada.biz.tr
+ucuz-urunler-burada.org
 ucuz.obilet-tr.uk
 ucuzaalin.cfd
 ucuzabindim.com.tr
@@ -110054,6 +110060,7 @@ www-lo.com
 www-maptb-cepteyiz-ayrica.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
 www-memorization-cptb-vpay.myonlineportal.ch
+www-memoryweb-organizationtb-cpt.myonlineportal.ch
 www-mercedes-benz.com.tr
 www-mercedes-benz.online
 www-merkezbankasi-aidat-iadeleri-gov.gq
