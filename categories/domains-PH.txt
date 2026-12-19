@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114483
-# Last change: 2026-12-19 13:19:08 UTC (sync mode: delta)
+# Records: 114508
+# Last change: 2026-12-19 18:30:26 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -6687,6 +6687,7 @@ akaidatiadeservisi.net
 akailko.global
 akakakakak.duckdns.org
 akal.cf
+akalnklana.com
 akanasas.online
 akapimda.info.tr
 akapimizdan.online
@@ -10054,6 +10055,7 @@ aroraparca.com
 arorasatisnoktasi.com
 aroraturkiyesatis.com
 aroraurunleri.com
+arorayedekparcalarim.com
 arorayedekparcalarisatis.com
 arorayedekparcalistesi.com
 arorayedekparcamagaza.com
@@ -11656,6 +11658,7 @@ avisotokoconline.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
+avisotomobil.com
 avisotomobilkiralama.com
 avisotomobilkiralama724.com
 avisotomotivfilo.com
@@ -11749,6 +11752,7 @@ avrupavakfi.com
 avs.otoko-cfilo.xyz
 avsa1.com
 avsanindakapinda.com
+avsanindakirala.com
 avsaraba.com
 avsarabakiralago.com
 avsaracinfilo.com
@@ -11759,6 +11763,7 @@ avsarackirala.online
 avsarackiralafilo.net
 avsarackiralamafilo.com
 avsaracmerkezi.com
+avsaractr.com
 avsaracturkiye.com
 avsarotokiralama.online
 avsarotomobil.online
@@ -18212,6 +18217,7 @@ btcturk-platform.com
 btcturk-promobile.com
 btcturk-togg.com
 btcturk.cab
+btcturk.digital
 btcturk.eu.com
 btcturk.gr.com
 btcturk.kriptom.cc
@@ -18685,6 +18691,7 @@ burada-her-sey-zamaninda.com
 burada-kamp-stkeflise-aldin-aldsn.net
 burada-nisan.biz.tr
 burada-nisan.web.tr
+buradabasla.info.tr
 buradaboyle.club
 buradaboyle.online
 buradaboyle.site
@@ -38024,6 +38031,7 @@ firsatgemisidenizile.xyz
 firsatgibifirsat.online
 firsatgoodtodaycamping.net
 firsatgratis.ooguy.com
+firsatgunleri.web.tr
 firsatgunlerikcmz.duckdns.org
 firsatgunlerikmpny.duckdns.org
 firsatgunlerimiz.com.tr
@@ -42548,6 +42556,7 @@ goriginatestart.shop
 gorillagluekampanyakatiliminizitamamlayin.cloud
 gorillapredominate.top
 goriqydi.com
+gorkembuket.com
 gorkypark-ticket.ru
 gorllhvleeglyronyyvr.buzz
 gorselhaber.club
@@ -43264,6 +43273,7 @@ growwithusnetflx.com
 grprmognri.cfd
 grrandventure.site
 grs724.com.tr
+grsleronlna.duckdns.org
 grsz1rtark.cfd
 grsziryut.cfd
 grtnvba.cf
@@ -47501,6 +47511,7 @@ hhhasstne.duckdns.org
 hhhhgsxyiyedimknk.shop
 hhhhgsxyiyedimknk.store
 hhhhgsxyiyedimknk.wiki
+hhhphle6ksvvehh.mytunnel.org
 hhizli-gecis-bakiye-yukle22.web.app
 hhizli-gecis-bakiye-yukle23.web.app
 hhizli-gecis-bakiye-yukleme18.web.app
@@ -48498,6 +48509,7 @@ hlnktans.net
 hlp4969465.com
 hlqa1l5j7l52.icu
 hlsgcodee.net
+hlshh8dehcrv.ooguy.com
 hlsknta.net
 hlznarandvlar.com
 hlzrndlsa.com
@@ -48534,6 +48546,7 @@ hmksym.homes
 hmlink.cloud
 hmlknat.net
 hmllnaknta.net
+hmlnktan.net
 hmmhyls.site
 hmmnnasertyy.com
 hmmuon.cc
@@ -50126,6 +50139,7 @@ ibmquantify.com
 ibovelidarsdsa.online
 ibrahimtatlisesplak.duckdns.org
 ibrarali565758.site
+ibraz.email
 ibssrii-yklee.net
 ibstnbl.net
 ibttbkrrttyklmeeee.com
@@ -55534,6 +55548,7 @@ jgsw4g.cn
 jgu0.com
 jgvmfkcml34ws.shop
 jh0l.org
+jhashdhsahdas.click
 jhashdhsahdas.online
 jhbn.me
 jhdgfad.nicepage.io
@@ -59140,6 +59155,7 @@ koopmarket.sbs
 kooponline.vercel.app
 koopt.cyou
 koopt.tr
+kooptrmgunbin.giize.com
 kop-tan-al.duckdns.org
 koparmatifmarket.blogdns.com
 kopasertgois.info
@@ -66521,6 +66537,7 @@ mirageparkhotels.com
 mirageworx.store
 miragons.com
 mirakurumlari.com
+miralcicek.com
 miralynthos.xyz
 miravanta.com
 miraxelov.com
@@ -69350,6 +69367,7 @@ nervedrum.top
 nervefragrant.top
 nervermlskdercn.net
 nesanka.net
+nesbebandelarte.duckdns.org
 nescr.online
 neseli-yuzler-karsinizda-yenilikler-daima.com
 neselievler.com
@@ -83949,6 +83967,7 @@ rovercrc.com
 rovexahq.site
 rovider.net
 rowderail.top
+rowencicek.com
 rowenta-turkiye.com
 rowentasturkiye.com
 rowsylu.top
@@ -89732,6 +89751,7 @@ siparis1erinizbizlerlesepette.com.tr
 siparis1erinizbizlerlesepette.online
 siparis1erinizbizlerlesepette.xyz
 siparisaktif.online
+siparisbilgilendirmenizvedetaylari.duckdns.org
 siparisguvende.com
 siparisguvenli.com
 siparishazir.click
@@ -95699,6 +95719,7 @@ tarimkoopalisveris1.online
 tarimkooparatif.vercel.app
 tarimkooperatif-market.blogdns.com
 tarimkooperatifmarkette.cfd
+tarimkoopmsfc.blogspot.com
 tarimkooptegel.duckdns.org
 tarimkoperatfmarketonlinee.blogspot.com
 tarimkoperatifsepeti.online
@@ -99861,6 +99882,7 @@ trakbnkiadesihizmetinizdeyizsubatt2023tr7.com
 trakbnkiadesihizmetinizdeyizsubatt2023tr8.com
 trakfkbkorcodem.net
 traksiqor.com.tr
+traktorfamlla.duckdns.org
 trakyadernegi.com
 tralisverisim.com
 tralkegr.duckdns.org
@@ -102263,6 +102285,7 @@ tuvarac.com
 tuvaracmuaynehizmetleri.net
 tuvaslaturtuv.com
 tuvastuvastuv.com
+tuvastuvlaaatuv.com
 tuvexlo.cfd
 tuvhizlihizmetmobil.site
 tuvislem.site
@@ -106578,8 +106601,10 @@ vu0kiqo.cn
 vudvt0l.cn
 vugca.cn
 vugufere-filospdere.lol
+vugufueredesedelilosede.pics
 vuguhudere-redesede.lol
 vuhukul-daeredesede.lol
+vukodraakglddddkcnn.rest
 vukodrakaykkolunn.rest
 vulgaparrot.top
 vulidaronme-cedere.lol

@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261360
-# Last change: 2026-12-19 00:36:32 UTC (sync mode: delta)
+# Records: 261372
+# Last change: 2026-12-19 18:30:26 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -28398,6 +28398,7 @@ armys.click
 arnasfuller7456.xyz
 arnazon.co.jp.c6zdwm.cn
 arnazon.co.jp.har7g.cn
+arnfilokiralama.online
 aro-ang-aol.myonlineportal.ch
 aroadcast.com
 arolasifirsatgirisim.com
@@ -28410,6 +28411,7 @@ arorafabrikaonline.com
 aroramotorluaraclar.com
 aroraonline.com
 aroraonline.com.tr
+aroraonlinecomtr.online
 arorasatis.com
 arorasatisonline.com
 aroratr.com
@@ -29844,6 +29846,7 @@ averfytesssein01123.org
 avesarackiralama.com
 avescar.com.tr
 aveseskiralama.com
+aveskirala.online
 avetineter.pro
 avetra.shop
 aveutiok.pro
@@ -30304,6 +30307,7 @@ avs-kiralama.com
 avs-rentacars.com
 avs.kiralama-online.com.tr
 avs.kiralama-tr.com
+avsarabakirala.online
 avsarabakiralama.net
 avsarabakiralama.online
 avsarackirala.com.tr
@@ -69783,6 +69787,7 @@ devletbasvuru-kanalimiiz.com
 devletbasvuru-kanaliniz.com
 devletbasvuru.org
 devletbasvuruformugiris.com
+devletbasvurukapisigovtr.cfd
 devletbasvurukapisigovtr.sbs
 devletbilgikapisi.blog
 devletbizim-destekleri.com
@@ -84421,6 +84426,9 @@ eidaleronlineformudoldur.com
 eidaribilgi.org
 eidaridava.org
 eidaridosya.org
+eidarikamu.org
+eidarikurum.org
+eidarimaliye.org
 eidarisorgu.org
 eidekk.com
 eidets.com
@@ -85633,6 +85641,7 @@ emailemailemailemail.email
 emailliveoakbank.com
 emailqnbfinansbank.com
 emakverg.blogspot.com
+emalicezasorgu.com
 emalidosyasorgu.com
 emaliye-aidat.ml
 emaliye.com
@@ -94277,6 +94286,7 @@ finehaber.life
 fineislem.22web.org
 finelyu.com
 finestinstitute.club
+finfiloarackiralama.online
 finflovv.com
 fingerprintstats12.store
 fingersislem.22web.org
@@ -252768,6 +252778,7 @@ yapkredi-internet.com
 yapkredi-internetsubesi.com
 yapkredi-iweb.com
 yapkredi-online-sube.com
+yapkredi-tr.com
 yapkredi.com
 yapkredi.com.tr
 yapkredi.net
@@ -257038,6 +257049,7 @@ yonlendiriliyors314.duckdns.org
 yonlendiriliyorsun-wsynx.sbs
 yonlendiriliyorsundawea.duckdns.org
 yonlendiriliyorsundj.duckdns.org
+yonlendiriliyorsunuz-amp.icu
 yonlendiriliyorsunuz-bekleyin-wsynx.shop
 yonlendiriliyorsunuz.duckdns.org
 yonlendiriliyorsunuz.online
