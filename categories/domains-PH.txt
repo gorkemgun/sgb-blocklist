@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114448
-# Last change: 2026-12-19 06:22:39 UTC (sync mode: delta)
+# Records: 114483
+# Last change: 2026-12-19 13:19:08 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -2856,6 +2856,7 @@
 58f667d2.dsfiurb-u.shop
 59000124.sbs
 59127768203882.cloud
+59353prmsykmpnyabsvr.online
 5943kmpnyasadprsmyn.online
 5959snfprsmasdj.info
 5959snfprsmasdj.pro
@@ -5613,6 +5614,7 @@ adalettrgov.sa.com
 adalthealths.com
 adalyatapurandevu.com
 adamiboleskerzddskskvsdva.sbs
+adamodam.com
 adamscountycogov.securemailencryptit.com
 adanademir.net
 adanaindirimlerii.online
@@ -5927,6 +5929,7 @@ advancingthefutureofmedicine.online
 advantagealienation.top
 advantageauto.host
 advantages-unbro.tyroidrings.it.com
+adventcalendertr.com
 adventline.com
 adventure-hut.com
 adventure-id8194.world
@@ -9346,6 +9349,7 @@ aracim360-portal.online
 aracim360.vercel.app
 aracim360.xyz
 aracim360bakiye.cfd
+aracim360portal.online
 aracimadreseteslim.xyz
 aracimadresimde.xyz
 aracimadresimdeolurmu.store
@@ -9853,6 +9857,7 @@ arcmarcmyasdnamsx.net
 arcmtrmmsae.com
 arcmtynerndevumrksrv.net
 arcmuaynerrandevudcs.com
+arcmyenedanismanlik.blogspot.com
 arcmynaexsi.net
 arcmynxslmlermr.net
 arcnmuaayn.store
@@ -11754,6 +11759,7 @@ avsarackirala.online
 avsarackiralafilo.net
 avsarackiralamafilo.com
 avsaracmerkezi.com
+avsaracturkiye.com
 avsarotokiralama.online
 avsarotomobil.online
 avsbaerd.giize.com
@@ -11764,6 +11770,7 @@ avscarfilom.com
 avscarrent.genel-merkez.com.tr
 avscarrental.net
 avscarsfilo.com
+avscarturkey.net
 avscehwvsvanasb.org
 avscomtr.com
 avseasecsae.opik.net
@@ -11786,6 +11793,7 @@ avsfilorent.com
 avsfilorental.com
 avsfiloturkey.net
 avsglobalkiralama.xyz
+avsgoarac.com
 avsgocar.com
 avsgroupcar.com
 avsgroupcar.online
@@ -12410,6 +12418,7 @@ badpropeller.top
 badsfghsadasdds.gleeze.com
 badusyruzokuwe.live
 baelandworld.com
+baerbdfb.giize.com
 baerhcbc.giize.com
 bafbolta.duckdns.org
 bafd7a50.gfwisd-235.shop
@@ -15710,6 +15719,7 @@ birlinks-tr.online
 birlinnoffsh.zapto.org
 birmirok.site
 birolalimisterdim.sbs
+birotofilo.com
 biroybirhayatsiddeteson.com
 birpttingr.lat
 birseyldenzonaykredigiris.com
@@ -37466,6 +37476,7 @@ filebayssongun.giize.com
 filebinsubesin.sbs
 filecentral2027marketing.sbs
 fileexpress724market.rest
+filegenelurunler360market.rest
 filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 filegust.sbs
@@ -38073,6 +38084,7 @@ firsatklima-kampanya.site
 firsatkmpanyasiszlereozelburada.tech
 firsatkutusu.sbs
 firsatkuyrugular.com
+firsatl-kapidalarsimdi.click
 firsatl-kapidalarsimdi.online
 firsatlakampanyam.net
 firsatlar-1-0-1.com.tr
@@ -38314,6 +38326,7 @@ fisios5-amet89.sbs
 fiskos.click
 fislkukevni.net
 fissarartabufisrat.xyz
+fissler-turkiye.com
 fissshark.com
 fistanlitemmuzz.duckdns.org
 fistoise.top
@@ -38997,6 +39010,7 @@ formhotelview24.com
 formidableevade.top
 formidableterrace.top
 formjack.top
+formlartokibasvuru.info
 formm.xyz
 formrepel.top
 formres-confrimesgueste.com
@@ -41546,6 +41560,7 @@ gibgiris.com
 gibgov.com
 gibgovern.biz.id
 gibgovern.my.id
+gibgovernn.web.id
 gibgovre.web.id
 gibgovrem.biz.id
 gibgovrem.my.id
@@ -45366,6 +45381,7 @@ hangikredi.shop
 hangikredim.com
 hangikredin489874120.sbs
 hangwhirl.top
+hanhirdavat.com.tr
 hanibalborcha.duckdns.org
 hanisa1010szcxza.cfd
 hanistatrous.top
@@ -46610,6 +46626,7 @@ hemenolsnn.xyz
 hemenotoarackiralama.com
 hemenotomobilkirala.com
 hemenotomotiv.com
+hemenotomotivkirala.net
 hemenotorentacar.net
 hemenotorentacar.online
 hemenozelbasvurubinnce.tech
@@ -48019,6 +48036,7 @@ hizlianlikserilkampanyalarimburada.xyz
 hizliarabanikirala.com
 hizliaracadreseteslimat.online
 hizliaracbzdolabi.xyz
+hizliaracfilom.net
 hizliaracinikirala.com
 hizliarackirala.com
 hizliarackiralamak.net
@@ -55516,6 +55534,7 @@ jgsw4g.cn
 jgu0.com
 jgvmfkcml34ws.shop
 jh0l.org
+jhashdhsahdas.online
 jhbn.me
 jhdgfad.nicepage.io
 jhdgfadd.nicepage.io
@@ -56698,6 +56717,7 @@ kapida-online93kcwmn4-xum3nf2.click
 kapida-siparisx.com.tr
 kapida-sok.com.tr
 kapida-w101.com.tr
+kapida.workers.dev
 kapida101teslim.com.tr
 kapida1o1frrrsatnn.com
 kapidaaa-byrm-eksstraa.com
@@ -59097,6 +59117,7 @@ koolpandaz.com
 kooltukfasf.xyz
 koop-aralktn.duckdns.org
 koop-web.imthebestimthegod.app
+koop.life
 kooparatifmarketonline.unaux.com
 koopera-afmarketlnd.dynathome.net
 kooperatif21.online
@@ -60348,6 +60369,7 @@ lastcomplacent.top
 lastfmmusicspace.com
 lastfmwebplayer.com
 lasthuddle.top
+lastikdunyam.com
 lastikkolik.com
 lastiksepet.com
 lastikvitrin.com
@@ -61230,6 +61252,7 @@ linatatravel.com
 linavixor.com
 linavo.store
 lindacarmical.com
+lindafilorentacar.com
 lindarentacar.com
 line-d.vip
 line-zhcn.com
@@ -63518,6 +63541,7 @@ maliye-uyapsorusturma.com
 maliye-vezne.com
 maliye.info
 maliye.online
+maliyebakanligi.org
 maliyebildiri.net
 maliyebildirim.com
 maliyebirim.net
@@ -68705,6 +68729,7 @@ nacoxsfgsal.net
 nadafilo.com
 nadawaeqw.net
 nadethpain.top
+nadircicek.com
 nadirg.shop
 nadirhaber.club
 nadirhaber.online
@@ -69688,6 +69713,7 @@ newslogix.ch
 newsmingle.top
 newsmonitor.icu
 newsmyorf.com
+newsnewkrander.duckdns.org
 newsnjgfsd.net
 newsnowl.art
 newsodo.com
@@ -81489,6 +81515,7 @@ randtapv.online
 randuman.webredirect.org
 randumanduman.co
 randumanduman.net
+randuvuturturk.lol
 randv-kontlr-etmek-m.web.app
 randvcerlas.net
 randvhsziemtsd.store
@@ -83328,6 +83355,7 @@ rezervasyon-gunay-restorant.com.tr
 rezervasyon-gunayrestoran.com.tr
 rezervasyon.loan
 rezervasyonbirimileri.nl
+rezervasyonchide.com
 rezervasyongarenta.com
 rezervasyontuvturk.com
 rezervasyontuvturk.ga
@@ -84679,6 +84707,7 @@ safetyvault-coinbase.com
 safevault-coinbase.com
 safewallet-coinbase.com
 safezmnhmn.net
+safirpasta.com
 safjafjsafjfassafjkasfjk.duckdns.org
 safksafsafkjasfjkfssssfasafasafkj.com
 saflapfsalfsafksamfsmak.com.tr
@@ -95580,6 +95609,7 @@ tapsauczxc.net
 tapswapusdt.vip
 taptapsendapk.com
 taptapsendexchange.com
+taptapss.web.app
 taptaptap.online
 taptaptappp.web.app
 taptrndshvshzmet.store
@@ -103970,6 +104000,7 @@ uygunkiralikaraba.site
 uygunkonumateslim.online
 uygunnevresim.store
 uygunode.com
+uygunotocar.com
 uygunotokiralama.net
 uygunperakendekampanyasifirsati.site
 uygunproje.click
@@ -105635,6 +105666,7 @@ vesalesna.net
 vesanana.net
 vesansa.net
 vesasasan.net
+vesorskansca23.theworkpc.com
 vespatch-lybr.ink
 vesperavillas.com
 vesselbusiness.top
@@ -110085,6 +110117,7 @@ www-only-tb-ceptewby.myonlineportal.ch
 www-onsatis.online
 www-onsatis.xyz
 www-ontb-web-ayrica.myonlineportal.ch
+www-organizationtb-cpt-vptn2.myonlineportal.ch
 www-out-linetb-weptan.myonlineportal.ch
 www-oytb-extend-ayrica.myonlineportal.ch
 www-pandemi-aidatsorgu.org
@@ -111236,6 +111269,7 @@ xn--mzedtiairik-thb60k.net
 xn--mzmrkart-skb.com
 xn--nabercanms-6ub.com
 xn--nabznagrehaberidmi-j3b09i61a.net
+xn--nadiriekilik-odbbc.com
 xn--nadrgold-e2a.com
 xn--naktbahis652-34b.com
 xn--nastonyasn-dcb57j.net
@@ -111335,6 +111369,7 @@ xn--salgunundabykfrst-evc.shop
 xn--salomonayakkab-jgc.com
 xn--sanalguvenlidemeadresiniz-9rc.online
 xn--sanazelburada-lmb.com
+xn--sarrafyedekpara-rmb.com
 xn--savclkuzlatrma-8fcbg04f.my.canva.site
 xn--sbnaneidaesbrd-uzc.dev
 xn--secure-sahbinden-jqc.com.tr
