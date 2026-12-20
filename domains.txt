@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - all categories
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain
-# Records: 130028
-# Last change: 2026-12-20 13:28:24 UTC (sync mode: delta)
+# Records: 130062
+# Last change: 2026-12-20 18:31:50 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0-0.coinbase-com.info
 0-000-0.pages.dev
@@ -8347,6 +8347,7 @@ a1o1indir.com
 a1o1indir.duckdns.org
 a1o1indirim.blogspot.com
 a1o1indirim.com.tr
+a1o1indirim.vercel.app
 a1o1indirimkapinda.com
 a1o1indirmlerikapinda.online
 a1o1indirmlerikapinda.space
@@ -15847,6 +15848,8 @@ avsaracturkiye.com
 avsbaerd.giize.com
 avsbayi.com
 avsbayisi.com
+avsbireyselarac.com
+avsbireyselfilo.com
 avsbireyselkirala.com
 avsbireyselkiralama.com
 avscarfilo.net
@@ -15964,8 +15967,10 @@ avsotokiralama.online
 avsotokiralik.com
 avsotokoc.net
 avsotokockiralama.com
+avsotomobil.net
 avsotomobilkirala.com
 avsotomobilkiralama.com
+avsotomobiltr.com
 avsotomotivkirala.com
 avsotomotivturkiye.com
 avsotorentacar.com
@@ -20688,6 +20693,7 @@ birakilmayan-sozlerin-ardindan-gelenler.top
 birakipgittinizistanbulda20senedirfinkatiyorum.shop
 biralanabirharikaekmekveriyorum.space
 biramodi-folepara.lol
+birances.shop
 birandasepetteurunler.com.tr
 birandasepetteurunler.online
 biraskaesirolmus.click
@@ -27294,6 +27300,7 @@ cep-tebde-promosyonlar.duckdns.org
 cep-tr-mobilde-online-sepet.cfd
 cep-tr-mobilde-online-sepet.sbs
 cep.my-homeip.de
+cep.teb.com.se
 cepakillimobildeniz.duckdns.org
 cepaninda.sbs
 cepapsdpasd.duckdns.org
@@ -33020,6 +33027,7 @@ dashboard.nzlifecoaching.com
 dashboard.onfido.us.com
 dashboards.onl
 dashgamein.info
+dasjdbnasdas.store
 daspcz.help
 daspino.vu
 daspol.surf
@@ -34603,6 +34611,7 @@ dijiitaalbbvvaa325125.top
 dijiitaalbbvvaa45613.top
 dijiitaalbbvvaa4658.top
 dijiitaallbbvaa24562.top
+dijiitaallbbvaa791102.top
 dijiital-fines.com
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
@@ -34759,6 +34768,7 @@ dijitalbireyselmobil-ziraat.com
 dijitalbireyselozel-ziraatwebmobil.com
 dijitalbireyselweb-ziraat.com
 dijitalbireyselweb-ziraatmobil.com
+dijitalblok.online
 dijitalborsa.online
 dijitalbuguneozel-kampanyasi.sbs
 dijitalcep-ziraatwebbireysel.sbs
@@ -34996,6 +35006,7 @@ dijitalonline-kampanyalar.duckdns.org
 dijitalonline-kampanyaliurunler.duckdns.org
 dijitalonline-kapinda.duckdns.org
 dijitalonline-sepetsiparis.sbs
+dijitalpara.online
 dijitalpencere.com.tr
 dijitalpendik.com
 dijitalpltformtebdes.online
@@ -40496,6 +40507,7 @@ etrona.shop
 etrona.site
 etrona.store
 etrtgrsaktf.com
+etstur.help
 etsy-car.switchero.cfd
 etsy-oop-3233.sbs
 etsy.1562587027.cfd
@@ -41020,6 +41032,7 @@ ewmarkt.com
 ewmb-of-turkey.loan
 ewqeqeqweqweqwewqe.cfx-re.org
 ewqeuwqewqewq.site
+ewqewqew.store
 ewqwevatwx4wx.click
 ewrberveqwrbwerh.click
 ewrewrewcxv.nicepage.io
@@ -44250,7 +44263,9 @@ flashbasvurugiris1533235bs.sbs
 flashbasvurugiris234633243.sbs
 flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
+flashbasvurular1212356.sbs
 flashbasvurular1254356.sbs
+flashbasvurular234653256.sbs
 flashbasvurular89456.sbs
 flashbasvurularceptehemenbasvur1237512.sbs
 flashbasvurularceptehemenbasvur12523446435.com
@@ -44367,6 +44382,7 @@ flirting19.com
 flixwire.com
 flizever.com
 flk-ipfs.xyz
+flknoens.ooguy.com
 flksdfasclocksalsasdf.cfd
 flnaresgurard.com
 flncbxmnss.shop
@@ -44858,6 +44874,7 @@ formhotelview24.com
 formic.raisetgb.com
 formkapisi.com
 formlartokibasvuru.info
+formlartokievleri.org
 formres-confrimesgueste.com
 forms-gle.online
 forms.works
@@ -57306,6 +57323,7 @@ hmnbrldmsnzsageln.com
 hmnbsdbsd.art
 hmnbsvranlk.art
 hmnbsvrsnde.art
+hmndeal.sbs
 hmneislemnktasi.net
 hmnenislemnoktas.net
 hmngzlrbiz.com
@@ -69327,6 +69345,7 @@ kilomtresorgla.sa.com
 kilomtresorglamchp.xyz
 kilomtresorglarimchpkante.xyz
 kilomtresorglchp.xyz
+kilomtresorglma.web.app
 kilomtresorglmachp.xyz
 kilomtresorglmachpp.xyz
 kilomtresorglmahizmetichp.xyz
@@ -69784,6 +69803,7 @@ kkoldsmdsnc.click
 kkomdsancnerlick.click
 kkomsoanddyabaytr.com
 kkoooosmanlikkfearles.com
+kkoperatftarmmarket.blogdns.com
 kkosmanfearleesdser.com
 kkosmanfearles.duckdns.org
 kkosmanfearleskk.duckdns.org
@@ -71342,6 +71362,7 @@ kolayfiz.netlify.app
 kolaygecisrhberi.vercel.app
 kolaygelsinkargotakip.com
 kolayhizliserimhrs.site
+kolayicerikrehberi.online
 kolayislem.com.tr
 kolayislemlerinizile.com
 kolaykampanyan.click
@@ -71782,6 +71803,7 @@ kopr-fafmarkde.blogdns.com
 kopr-fafmarkdekav.blogdns.com
 kopr-fafmarkdevak.blogdns.com
 kopratf-mrkat.blogdns.com
+kopratfartmarket.blogspot.com
 koprdrflndmrlreklmar.dyndns-blog.com
 koprofili.cfd
 koprtafnrmleklekle.dyndns.tv
@@ -72557,6 +72579,7 @@ krilloinc.com
 kriminal-online.sbs
 kripto-btc-turkbonus20.com
 kripto-hesap.com
+kripto-token.online
 kripto.ac
 kripto.mobi
 kripto.xn--bctrk-gva76e.com
@@ -73802,6 +73825,7 @@ lepradonte.pro
 leptodora.com
 leqdger.click
 leqxruw1mcwf.storage.googleapis.com
+lerek12.site
 lermonver.com
 lernrklms25.com
 lerosiku-manutafe.lol
@@ -74496,6 +74520,7 @@ loantipro-verynion.fpr.net
 loavetinet.store
 loayrexdru.sbs
 loayrexdru.top
+locachecker.site
 local-mailer.com
 local-subsidy.com
 local.chronotypelabs.workers.dev
@@ -82782,6 +82807,7 @@ nitelikleriniz.online
 nitix.click
 nitlebuf.com
 nitrahud.shop
+nitrodevran.sbs
 nitromuhendislikcnc.com
 nitroswim.opticaberl.com
 niturkcart.xyz
@@ -86731,6 +86757,7 @@ otokocarackirala.net.tr
 otokocarackirala.org
 otokocavis.com
 otokocaviskiralama.net
+otokocavistr.com
 otokocavs.org
 otokocavskiralama.com
 otokocelektroniksozlesme.com
@@ -87672,6 +87699,7 @@ panel.hedefonmusteripanel.com
 panel.hedefonportfoyum.com
 panel.qsewjn.icu
 panel.x00x.online
+panelabi-52345.top
 panelabi.top
 panelabi.xyz
 panelabi1.xyz
@@ -88228,6 +88256,7 @@ parponsor.club
 parrakar.com
 parram-guvende.com
 parramguvendee.site
+parsanak.click
 parsdoktorwebs.xyz
 parselsorgula.app
 parselsorgulama.app
@@ -90444,6 +90473,7 @@ pratik-basvurum.cfd
 pratik-basvurum.sbs
 pratik-portal.shop
 pratika-basvuru.sbs
+pratikarackirala.net
 pratikbasvuru.site
 pratikgozluk.com
 pratikodeme.com.tr
@@ -100728,6 +100758,7 @@ senbanaddosatbensanaclick.sbs
 senbendengittingdeli.sbs
 senbennasilceharlasd.com
 senbenolamazsin.com
+senbizlekalirsan.com
 senbnademdnmmvgzl.com
 senbunualmayidusun.sbs
 senbunuhaketmistin.xyz
@@ -106314,6 +106345,7 @@ speedmaxyuzbirinidirm.xyz
 speedproz.xyz
 speedrul.cfd
 speedtestcheck.org
+speedydevran.sbs
 speedyrac.icu
 spehora.xyz
 spencer-earlier-varies-coins.trycloudflare.com
@@ -109915,6 +109947,7 @@ tarimkooperatifmarketi.cfd
 tarimkooperatifmarkette.cfd
 tarimkoopmarket.sbs
 tarimkoopmsfc.blogspot.com
+tarimkoopmsfcfff.blogspot.com
 tarimkooptegel.duckdns.org
 tarimkoperatfmarketonlinee.blogspot.com
 tarimkoperetifarket.blogdns.com
@@ -123866,6 +123899,7 @@ www-detail-cptb-ayrica.myonlineportal.ch
 www-detailtb-seeweb-cepte.myonlineportal.ch
 www-detaycepte-ayrica.myonlineportal.ch
 www-detaytb-cepte-gir.myonlineportal.ch
+www-devicetb-operatveb-ayrca1.myonlineportal.ch
 www-dialogweb-newcepte-tb.myonlineportal.ch
 www-dot-turkiye-dot-gov-dot-tr.jp.gmproxy.org
 www-ediltb-luo-cepte.myonlineportal.ch
