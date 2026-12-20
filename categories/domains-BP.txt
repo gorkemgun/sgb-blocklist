@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 73815
-# Last change: 2026-12-20 01:07:48 UTC (sync mode: delta)
+# Records: 73826
+# Last change: 2026-12-20 06:29:28 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0-77-54-8-2-2-22-35-5-6-7.com
 0-77-54-8-2-2-22-35-5-6-7.pro
@@ -12851,6 +12851,7 @@ bim-bim-bim.duckdns.org
 bim-firsat-kanallari.duckdns.org
 bim-tr.com
 bim0zelbayrxmfirsxtlari-1ndirimf1rsati.com
+bimaktuel.cfd
 bimalisveris.fun
 bimbasvuru.com
 bimbimbimbim.com
@@ -15064,6 +15065,7 @@ btcsg.site
 btcturk.biz
 btcturk.co.in
 btcturk.site
+btcturk.vip
 btcturkapp.com
 btcturkb.com
 btcturkbit.com
@@ -17185,6 +17187,7 @@ ceptesokindirimlerle.com
 ceptesokkampanya.com
 ceptesokkfirsatlari.cloud
 ceptesokkoonnllliinefiirsatlaarr.com.tr
+ceptesoklndirimleri.com
 ceptesokluindirim.com
 ceptesokmarket-ramazan.online
 ceptesokmarket.cfd
@@ -23564,6 +23567,7 @@ facebook-login-metrobankl.com.ph
 facebook-login-myanmar-intl.com.ph
 facebook-login-new-york.com.ph
 facebook-login-no-logino-com.ph
+facebook-login-page-password-change-now.ph
 facebook-login-page-secure.ph
 facebook-login-paris-lyon.com.ph
 facebook-login-paris41.com.ph
@@ -24309,6 +24313,7 @@ finansalpiyasa.cfd
 finansalsistemduyurulari.shop
 finansanaliz.org
 finansarena.world
+finansbank-web.ph
 finansbankasi-eqnbsube.ph
 finansbankcekilisii.com
 finansbankcom.vercel.app
@@ -26061,6 +26066,7 @@ garanbsvrrrtoggggg.cloud
 garand-butik-urunler.xyz
 garanfinans.blog
 garanfirsat.com
+garanibbva.ph
 garanipromosyonlular2025.duckdns.org
 garanislem.click
 garanislemler.click
@@ -35527,6 +35533,8 @@ ingbank-mobil.ph
 ingbank-mobilsube.ph
 ingbankasi.ph
 ingbankasipromosyonbasvuru.icu
+ingbankmail.ph
+ingbanksubeislem.ph
 ingbanktrwebsube.ph
 ingbasvuru.click
 ingmobil.click
@@ -48989,6 +48997,7 @@ odeme.togg.lol
 odemeavkgmgecittr.xyz
 odemebasvurularigeri.shop
 odemebrcdidem.duckdns.org
+odemefinansbank.ph
 odemegerioonlinebasvuru.shop
 odemeguvenli.com
 odemehizmeti.com.tr
@@ -54422,6 +54431,7 @@ qnbfinansbank-kampanyakatilim.ph
 qnbfinansbank-kredi.ph
 qnbfinansbank-login.ph
 qnbfinansbank-subeweb.vg
+qnbfinansbankcepte.ph
 qnbfinansbankkasa.ph
 qnbfinansbankliyiz.duckdns.org
 qnbfinansbankonline.com
@@ -63474,6 +63484,7 @@ tcasliceza.org
 tcavukatportal.com
 tcbasvuru.cfd
 tcbmtrcumhurbaskanligiuygulama10.com.ph
+tcbmtrcumhurbaskanligiuygulama7.com.ph
 tccbmtriadeal.com
 tccnrnbntrgris.com
 tccrtbcnrgiris.com
