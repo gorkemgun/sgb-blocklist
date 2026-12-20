@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 44181
-# Last change: 2026-12-20 06:29:28 UTC (sync mode: delta)
+# Records: 44218
+# Last change: 2026-12-20 13:28:24 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0000000333.duckdns.org
 000000044444.duckdns.org
@@ -4419,6 +4419,7 @@ avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
 avsgroupfilo.online
+avsgroupfilom.online
 avsgroupgo.online
 avsgroupkirala.com
 avsgrouprent.com
@@ -4462,6 +4463,7 @@ avsprimecar.com
 avsprimerotan.com
 avsrentacar.net
 avsrentacarfilo.com
+avsrentacartr.com
 avsrental.net
 avsrentalcar.net
 avsrentcar.net
@@ -4737,6 +4739,7 @@ barankinyserialxud.online
 barclaysmenkul.com.tr
 barefoots-api.com
 barekethayati.com
+barenbdatelas.duckdns.org
 barillastore.cfd
 barisinsesi.org
 barouzlastirma.com
@@ -5706,6 +5709,7 @@ bilgilendiriyorum.abrdns.com
 bilgilendirme-shop.online
 bilgilendirme-tr.online
 bilgilendirmebasvurus12343123.com
+bilgilendirmebasvurus125433.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmebasvurus43534334.sbs
@@ -8039,6 +8043,7 @@ cepdetep-com-tr.my-homeip.de
 cepfirsat.online
 cepindeki-indirim.online
 cepkanyon.com
+ceplesokyanlnda.com
 ceplte-sok.lol
 cepltesolkmalrktl.lol
 cepmobil-com.my-homeip.de
@@ -11705,6 +11710,7 @@ dijitalbilgilendirmeler.xyz
 dijitalborsa.online
 dijitalbuguneozel-kampanyasi.sbs
 dijitalekonomikdestekmobil.xyz
+dijitaletkinlik.online
 dijitalfast-hizal.duckdns.org
 dijitalfast-hizlikampanya.duckdns.org
 dijitalfast-kampanya.sbs
@@ -14332,6 +14338,7 @@ fftyot.click
 fgbewrbtwerntwerbq.click
 fgbvcdf676.shop
 fghjkoi.com
+fghtbfg.weebly.com
 fgtrhy.help
 fgynfgi.buzz
 fhdgfdgdfg.shop
@@ -14462,6 +14469,7 @@ filokocrental.net
 filoonlinemaulling.com
 filorent.net
 filorentkoc.net
+filoroom.com
 filroominfo.com
 filsgustnonli.duckdns.org
 filsindkcmgun.duckdns.org
@@ -16816,6 +16824,7 @@ guncelsikayetler-74.sbs
 guncelsikayetler-970.sbs
 guncelsikayetler-c13.sbs
 guncelsistemgirisiniz.abrdns.com
+guncelteklifimiz.abrdns.com
 gunceltrendyoladres.com
 gunceltrsikayetler-863.sbs
 guncelwep.forum
@@ -17877,6 +17886,7 @@ hemennotknaslnta.net
 hemenolsnn.xyz
 hemenotomobilkirala.com
 hemenotomotiv.com
+hemenotomotiv.com.tr
 hemenotomotivkirala.net
 hemenotorentacar.net
 hemenotorentacar.online
@@ -18587,6 +18597,7 @@ hizlionline.com
 hizlionlinekredibasvurusu.loseyourip.com
 hizliotoavs.com
 hizliotokirala.com
+hizliotomobil.com
 hizliotomotiv.com
 hizliotomotivfilo.com
 hizliotomotivkirala.net
@@ -19378,6 +19389,7 @@ ibigenymo.world
 ibis-styles-trier-checkin.com
 ibis-styles-trier-checkinn.com
 ibmquantify.com
+ibotatlisescigkofte1454nk.duckdns.org
 ibrahimtatlisesplak.duckdns.org
 ibrarali565758.site
 ibraz.email
@@ -21597,8 +21609,10 @@ kapilarinizagetirsn1o1.com
 kapinagelenfirsatidegerlendir.com
 kapinaggeelssn.xyz
 kapinda1o1firstlrtukenyr.shop
+kapinda2hemen.opik.net
 kapindasinirlisayistok.click
 kapindasongunindirimigeldi.sbs
+kapindateslimal.giize.com
 kapindazamani.sbs
 kapinicaldinisaseirmebenim.top
 kapinizagelenfirsat.click
@@ -22625,6 +22639,7 @@ kmraporum.com
 kmrehberi.web.app
 kmshizmetlerburda.web.app
 kmshmph.com
+kmsl-basv.duckdns.org
 kmsolhemenyap.shop
 kmsorglamahizmeti.web.app
 kmsorglamassiz.duckdns.org
@@ -22917,10 +22932,13 @@ kooperatifonline.vercel.app
 kooperatiftenhalka.sbs
 kooperatifweb.sbs
 kooperttarimd.dnsdojo.com
+koopguntkmey.duckdns.org
 koopmarket.sbs
 kooponline.vercel.app
 koopt.cyou
 koopt.tr
+kooptkabsntremy.duckdns.org
+kooptkgunmartin.duckdns.org
 kooptrmgunbin.giize.com
 kop-tan-al.duckdns.org
 koparmatifmarket.blogdns.com
@@ -22935,6 +22953,7 @@ koperatf-rekldmrleri.boldlygoingnowhere.org
 koperatflndmrlerid.blogdns.net
 koperatfrklamlariylamaho.est-le-patron.com
 koperatm-marked.blogdns.com
+koperatmdlerd.blogdns.com
 kopereretfnifmarked.dyndns-blog.com
 kopermatflndmrlrnde.cechire.com
 kopermatfreklamlari.does-it.net
@@ -23020,6 +23039,8 @@ kozlrmszbrdpylsyrz.xyz
 kozmiksessizlik.com
 kpermatifmarkt.blogdns.com
 kpgzdr.homes
+kpkratafirmrtarmarkekkvk.blogdns.com
+kpkratafirmrtarmmrarked.blogdns.com
 kpqemb.cc
 kprocurement.com
 kprtfreklmlndirmarid.blogdns.com
@@ -23439,6 +23460,7 @@ last-minute-book.com
 last-minute-rebook.com
 last-minute-reserve.com
 last-minute-reserving.com
+lastarackiralama.com
 lastikdunyam.com
 lastikkolik.com
 lastiksepet.com
@@ -25350,6 +25372,7 @@ mhbdbuealldnndeu.fun
 mhbdbuealldnndeu.website
 mhbksdfs.art
 mhburdagln.shop
+mhcanmhhzli.cfd
 mhcbsdfgs.art
 mhcese.netlify.app
 mhdeptrkos.cfd
@@ -25528,6 +25551,7 @@ mhrsgovvtr.net
 mhrsgovvtrr.cfd
 mhrsgovvtrr.lol
 mhrsgovvtrr.online
+mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
 mhrsgvtr.lol
@@ -33122,11 +33146,13 @@ samgazwebapp-test-cefpayawa5cdc9h3.westeurope-01.azurewebsites.net
 samolatori.cyou
 samolatori.icu
 samsosi.net
+samuraiayikrsnnnz.duckdns.org
 samuraiaykkolnnn.duckdns.org
 sana-ozeel-zrrat.cfd
 sanaguzel.abrdns.com
 sanaguzelteklif.abrdns.com
 sanakarsigorsmzzatenacikti.org
+sanal-coin.online
 sanal-market-gunun-firsatlari-bim.duckdns.org
 sanal-varlik.online
 sanalcilar.online
@@ -33320,6 +33346,7 @@ sdfsfgdfgdsfgds.webredirect.org
 sdfsruy.icu
 sdfvksdfvksdvfk.shop
 sdgdgdfs423.com
+sdhahshdhasd992sad.click
 sdhsahdhdhs4ducckkonline.com
 sdivex.cyou
 sdlkjfhsdfdskfds.duckdns.org
@@ -34448,6 +34475,7 @@ skmarlktlr.com
 skmarltkler.com
 skmlrketler.com
 skokcepuygulamasi.lat
+skolterna.one
 skopevalno.top
 skotallc.online
 skso255144771eknebsk.dpdns.org
@@ -36534,6 +36562,7 @@ tarimkopmarketonlayn.blogdns.com
 tarimkopmarketonline.blogdns.com
 tarimkopmarketonlinee.blogdns.com
 tarimkopmarketonlineee.blogdns.com
+tarimkopmrket.giize.com
 tarimkredikoop.vercel.app
 tarimkredimagazam.cfd
 tarimkredimarket.cfd
@@ -36551,6 +36580,7 @@ tarmikopmar.istmein.de
 tarmikopmarr.from-co.net
 tarmkoop-onlinemarket.blogdns.com
 tarmkoopacvc.writesthisblog.com
+tarmkoopacvckurtlarvadi.cechire.com
 tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
 tarmkoopmarhgh.blogdns.com
@@ -36616,6 +36646,7 @@ tarmkopsdsanaldaonlyn.is-certified.com
 tarmkopsdsanaldaonlynda.dyndns-office.com
 tarmkopsghkm.serveftp.org
 tarmkopsmar.duckdns.org
+tarmkopson.giize.com
 tarmkopsvcc.is-found.org
 tarmkosgmark.shacknet.biz
 tarmkpmarkonlin.blogdns.com
@@ -37662,6 +37693,7 @@ tkno-sa.info
 tkoiasngfsafs.cfd
 tkoop.com.tr
 tkoop.hizlifirsatim.com
+tkoop.net
 tkoop.tr
 tkooparatifmrked.gotdns.com
 tkoopgunmey.duckdns.org
@@ -42324,6 +42356,7 @@ www-cpte-ayricalik-tb.myonlineportal.ch
 www-cpte-mark-tbde.myonlineportal.ch
 www-cpte-tb-on.myonlineportal.ch
 www-cpttb-customer-web.myonlineportal.ch
+www-cptweby-vertizy-tptan.myonlineportal.ch
 www-ctbde-cepte-default.myonlineportal.ch
 www-customtb-extend-ayrica.myonlineportal.ch
 www-dailytb-cept-wepty.myonlineportal.ch
@@ -42413,10 +42446,12 @@ www-sayfatb-cepte-ayricalik.myonlineportal.ch
 www-seritbde-ayricalik-web.myonlineportal.ch
 www-sourcetb-weptan-ayrica.myonlineportal.ch
 www-spacetb-weptan-cpttb.myonlineportal.ch
+www-spydrwb-prtl-vptan1.myonlineportal.ch
 www-sube-cepteteb.my-homeip.de
 www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
 www-sync-ceptedir.myonlineportal.ch
+www-syncvb-forgettb-vptan1.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
 www-tamtb-cepte-screen.myonlineportal.ch
 www-tarimorman-gov-tr.translate.goog
@@ -42972,6 +43007,7 @@ yapikredimobilegiristr.vercel.app
 yapisalkonutlar.pics
 yapisubeekranim.duckdns.org
 yapkrdl40000-swkekwdskdks.com
+yapkrdl40000-swkekwdskdks.shop
 yaplkredlsubem.duckdns.org
 yapppi.duckdns.org
 yapppi.webredirect.org
@@ -43245,6 +43281,7 @@ yevotixx.com
 yevzori.cfd
 yeyoyesys.yyuyy.com
 yfful.com
+yfilekalsin.giize.com
 yfmd.online
 yfonlineyatirim.com
 yfportfoy.org
