@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 44178
-# Last change: 2026-12-19 22:15:12 UTC (sync mode: full)
+# Records: 44180
+# Last change: 2026-12-20 01:07:48 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0000000333.duckdns.org
 000000044444.duckdns.org
@@ -4860,6 +4860,7 @@ basvuru-formu-gov.ignorelist.com
 basvuru-kanalim-isube.za.com
 basvuru-sayfasi.duckdns.org
 basvuru-sistemleri.site
+basvuru-ssonuc.servehttp.com
 basvuru.avrupagundem.uk
 basvuru.cepteteb-online.com
 basvuru.merkezi.hizmetlerim.click
@@ -42482,6 +42483,7 @@ www-webactry-cptetbde.myonlineportal.ch
 www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-windowtb-weptan-ayrica.myonlineportal.ch
+www-wptecpte-vertizy-tptan.myonlineportal.ch
 www.5mp.eu
 www.basmart-projects.jp
 www.cagrimerkezidata.com
