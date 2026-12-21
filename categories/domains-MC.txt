@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42833
-# Last change: 2026-12-20 22:30:11 UTC (sync mode: full)
+# Records: 42889
+# Last change: 2026-12-21 19:07:34 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -231,6 +231,7 @@
 11c979baeb8bddc12e79ad4def0964e94.bulinouui.sbs
 11cyclesforest.com
 11l19secondpop.ddns.net
+11thparade.net
 12.wkm8.eu.org
 1204209173.hakold.ru
 1205862466.corolain.ru
@@ -633,6 +634,7 @@
 24hoursand7dayofferz.website
 24hrsservicepack.site
 24snake2angels.website
+250399.fornex.cloud
 2525.libya2020.com.ly
 2529yldlyz4w.fx01c.ru
 25344.mydown.xaskm.com
@@ -696,6 +698,7 @@
 29980505.corolain.ru
 29gjm.xyz
 29nbzs8h8.enernobst.ru
+29silvermaple.com
 2ac2a5c5a5a2.digital
 2adimyakinda.online
 2apiserver.com
@@ -1211,6 +1214,7 @@
 5888a12953d4.com
 588dc1efa2328aeb4fb48a417d456f81.xyz
 589665985.dfgqdsd.ru
+5933571-zj115051.twc1.net
 5937c7c6.top
 594mwu.fox40.ru
 5985x.rimeshow3.com
@@ -1493,6 +1497,7 @@
 79deploy.consentesto.ru
 79gf0ng7251cn85e.0bn9693.ru
 7a44d8095754.net
+7a96a90ba7c9.emanuals24.com
 7adiletasarim.com
 7am2pm.ru
 7ayatok.com
@@ -3452,6 +3457,7 @@ amazonshipping.duckdns.org
 ambccm.com
 ambcrrm.com
 ambeniyoniscengenes.site
+amber-5junction.pro
 ambercondesteksenden.net
 amberesdomeseshaliyikama.net
 ambiboss.ydns.eu
@@ -3870,6 +3876,8 @@ api-resource.youzicheng.net
 api-rssocks.youzicheng.net
 api-service.co
 api-web3-auth.vercel.app
+api.11thparade.net
+api.29silvermaple.com
 api.8fenyi.com
 api.alivenow.tv
 api.amorphis.uk
@@ -3927,6 +3935,7 @@ api.metrics-trustwallet.com
 api.microsofed.com
 api.microsoft-ns1.com
 api.microsoftlab.xyz
+api.mistrune4-6.net
 api.north-star.vip
 api.notely.fun
 api.nvalt-manager.com
@@ -3937,6 +3946,7 @@ api.pennyrecorder.com
 api.phmobi.net
 api.pophnbn.com
 api.private-chatting.com
+api.qorvex17.net
 api.qtss.cc
 api.quickkey.cc
 api.qusadqueszh.com
@@ -3951,6 +3961,7 @@ api.startservicefounds.com
 api.stream-amazon.com
 api.stream-google.com
 api.stuseamandesilt.org
+api.sunroom6collective.name
 api.telephoneip.net
 api.terdpo.com
 api.textbkspird.com
@@ -3974,6 +3985,7 @@ api.vvkdio.com
 api.wensente.xyz
 api.whitelrose.com
 api.wilbderreis.ru
+api.wild0-fern.name
 api.wordinfos.com
 api.wrdup.net
 api.xxdffvc.com
@@ -6146,6 +6158,7 @@ blackmirror127001.ddnsfree.com
 blackmuslims.duckdns.org
 blackname.ddns.net
 blacknight93.ddns.net
+blackon.rest
 blackrato.ga
 blackrockapp.eu
 blackrockfundmgt.z13.web.core.windows.net
@@ -6287,6 +6300,7 @@ blueridgebedracks.com
 blueriiver-eu.com
 bluescry.com
 bluetreewater.com
+bluevistaviewspa.com
 blueyesimane.ddns.net
 blush122.xyz
 blushinglroses.hair
@@ -6686,6 +6700,7 @@ brianssclub.cm
 brickcloth.info
 bricoluxury.com
 bridal-custody-private-bodies.trycloudflare.com
+bridetvstreaming.org
 bridge.tree-sock-rain.today
 bridgwaterplumbing.co.uk
 briefdeal.buzz
@@ -7684,6 +7699,7 @@ cdn.muincxoil.com
 cdn.myshopper.io
 cdn.netlfjs.com
 cdn.neukoo.top
+cdn.nuyhtiukmijvcjuhb.site
 cdn.ofo.ac
 cdn.papazz.xyz
 cdn.paybasket.shop
@@ -8886,6 +8902,7 @@ complaintsipzzx.shop
 complement-parliamentary-chairs-hc.trycloudflare.com
 completstep.com
 compliance-review.org
+compliantly.io
 complication2356.xyz
 compoteeee57.ddns.net
 compradigital.tech
@@ -11929,6 +11946,7 @@ e-gov.firstcloudit.com
 e-haber-destek.net
 e-katki-sorgulama.com
 e-kgd.kz
+e-manuals.net
 e-military.firstcloudit.com
 e-mod.firstcloudit.com
 e-paketkontrol.site
@@ -12062,7 +12080,9 @@ ec2-13-250-11-113.ap-southeast-1.compute.amazonaws.com
 ec2-18-140-227-82.ap-southeast-1.compute.amazonaws.com
 ec2-3-145-172-86.us-east-2.compute.amazonaws.com
 ec2-3-145-180-193.us-east-2.compute.amazonaws.com
+ec2-34-199-72-122.compute-1.amazonaws.com
 ec2-35-183-77-3.ca-central-1.compute.amazonaws.com
+ec2-44-241-173-56.us-west-2.compute.amazonaws.com
 ec2-54-191-168-81.us-west-2.compute.amazonaws.com
 ec311447.cyo
 ec311447.icu
@@ -12282,6 +12302,7 @@ eibqc.com
 eichler-service.hoeltar-brot.top
 eidnafa522.ddns.net
 eiesoft.com
+eight-pay.net
 eighteen.pirate
 eightjo18sr.top
 eightjo18vt.top
@@ -13483,6 +13504,11 @@ fafwatch.xyz
 fahd2010.ddns.net
 fahd2011.ddns.net
 fahreneightskywalk45.com
+fai-hsrs.com
+fai-hsrs.eu
+fai-hsrs.it
+fai-optracer.it
+fai-tracker.it
 failhostingpolp.ru
 failproxy.space
 failure782.xyz
@@ -13535,6 +13561,7 @@ faoiai68.xyz
 faprqtsd.com
 faprxyjlg.com
 faq-help-center.com
+farecosdc.help
 fareyesonhasereciler.site
 fareyesonhaserecilerkolaycanes.xyz
 fareyesonisthasereyeson.net
@@ -14043,6 +14070,7 @@ financialmarket.org
 financialmarketing.live
 finanscdn.website
 finanscdn.work
+finarius.net
 finasteridehair.com
 find-dentalimplants.com
 find152654.xyz
@@ -14064,6 +14092,7 @@ finger.linked4x.com
 fingerprint-veri.info
 finix.newsnewth365.com
 finixalg11.ddns.net
+fintexpayments.net
 fintur-a111a.appspot.com
 finxiio.com
 fionamcleod.net
@@ -14137,6 +14166,7 @@ fitnessfounder2021.com
 fitnessstyle.xyz
 fitolmakistermisin.com
 fitptfrmmm.com
+fitrecorscs.help
 fitroom.weebly.com
 fitrtefast.com
 fittrecall.top
@@ -14287,6 +14317,7 @@ flqaergwaard.com
 flqei.com
 flsaregursd.com
 fltaiy.com
+fltrecorscs.help
 flu.cc
 flu67r7.rdaj8.ru
 flubabapro.duckdns.org
@@ -16664,6 +16695,7 @@ hankklinkplumbing.com
 hanku.giize.com
 hanmails.net
 hanmha.com
+hannahsgpsapp.com
 hanpinfa.com
 hansdfps.com
 hansp123123123-37350.portmap.host
@@ -18108,6 +18140,7 @@ ignore4576.xyz
 igqkc.com
 igrdbzjuth.ddns.net
 igrwq.com
+igszb.icu
 igusfil.shop
 igvsdae.com
 ihack.one
@@ -19208,6 +19241,7 @@ iuirshriuisruruuf.ru
 iuirshriuisruruuf.su
 iujdhsndjfks.com
 iullmhhhhgfe.xyz
+iumab.club
 iumf8acak1.top
 iurigagarin.app
 iurist.icu
@@ -20589,6 +20623,7 @@ keyoksf.top
 keypmenu.info
 keytrxlink.xyz
 keywordsance.com
+keywordstatic.com
 keziaschool.com
 kf.2023kf1.top
 kf123.ddns.net
@@ -22093,6 +22128,7 @@ llll.fit
 lllyyy.adsoft.name
 llm-0014.com
 lloydsbank.update-now.org
+llr.experimental-tech.com
 llsihebhsbsksgmsb.xyz
 lltvmarkets.com
 llykeynbrgfipda.ru
@@ -22327,6 +22363,7 @@ loop.tanktvvip.com
 loop67.marginisbi.ru
 loop79.marginisbi.ru
 loop81.marginisbi.ru
+loopgame.mooo.com
 loopholehole.com
 loopkendiesinizibulun.xyz
 loose8365.xyz
@@ -24347,6 +24384,7 @@ missouri-itunes-recognize-adds.trycloudflare.com
 misstallion.com
 missy.lokrrclk.com
 mister-al.com
+mistrune4-6.net
 mitac.com.knick.tw
 mitmail.tech
 mito--cn.com
@@ -24742,6 +24780,7 @@ mostafalolxd12.ddns.net
 mostanycasted.one
 mostatus.net
 mostbet-casino-hindi.xyz
+moste.eight-pay.net
 mostnet.servegame.com
 motaro.ddns.net
 mother149.xyz
@@ -25882,6 +25921,7 @@ new.botellaflaske.com
 new.confreg.org
 new.jmcashback.com
 new.tesoji.com
+new.trucktechinfo.com
 new2019.mine.nu
 new8855.duckdns.org
 newabidgoods.com
@@ -26636,6 +26676,7 @@ nutspower.host
 nuttara20003.ddns.net
 nuttyshopr.biz
 nutukotixirijir.weebly.com
+nuyhtiukmijvcjuhb.site
 nvdnqxlo.org
 nvflash.ru
 nvfze.com
@@ -26814,6 +26855,7 @@ ocksdjahkdfjhsa32132.com
 ocljx.com
 oclulluass.com
 ocmtancmi2c4t.xyz
+oconlrol.help
 ocotoprinthugo.ddns.net
 ocqytl.com
 ocr-freespace.oss-cn-beijing.aliyuncs.com
@@ -27350,6 +27392,7 @@ op3f1libgh.biz
 opbafindi.com
 opbiouybrrojkok.su
 opblhdjsovpcwdgja.com
+opc.isoho.pro
 opcez.xyz
 opdbjtag.com
 opela.ru
@@ -29680,6 +29723,7 @@ pubggame1320hediyeuc.com
 publhxcf.com
 public.megadatacloud.com
 publication.garyjobeferguson.com
+publications-cat.com
 publicitttyps.shop
 publicsgroupe.net
 publicshare.link
@@ -29763,6 +29807,7 @@ puynwltmq.com
 puzxscp.com
 puzyguv.com
 puzzle.plackspato.com
+pv.porno-apk.com
 pvbjnkr.com
 pvbpuvfkudqvdqd.su
 pvcfsltqvvcffob.cn
@@ -30055,6 +30100,7 @@ qoefj.com
 qoipaboni.com
 qojxytl.com
 qopeeplollscwwc.ru
+qorvex17.net
 qoryesum.com
 qouatnrg.net
 qowmei.com
@@ -31330,6 +31376,7 @@ roadtosultan1.org
 roaein.xyz
 roar1ngduck.ddns.net
 roasoasmasa.com
+robbyxs.duckdns.org
 rober.clayfenrirhuy.top
 robert.clayfenrirhuy.top
 robertbelsan33.duckdns.org
@@ -31790,6 +31837,7 @@ s1.cxt20f.info
 s1.gh1uq1.info
 s1.milonic-jquery.top
 s101.secpert.com
+s1277447.smartape-vps.com
 s1aszxku4x7o2qe.icu
 s2.milonic-jquery.top
 s2.nh0t9e.info
@@ -32799,6 +32847,7 @@ seruvadessigen.3utilities.com
 servantadvice.xyz
 servblog475.cfd
 server-360.ddns.net
+server-37-27-241-248.da.direct
 server-dark-raptor.com
 server.b92dt.com
 server.freedom-market.com
@@ -34936,6 +34985,7 @@ sunnysoulsisters.com
 sunnysuns.xyz
 sunpasstollservices.com
 sunpnyvibes.tech
+sunroom6collective.name
 sunsetsailcruises.com
 sunsking.ddns.net
 sunspass.com
@@ -34958,6 +35008,7 @@ superapps.pm
 superb-rotation-gourmet-frequently.trycloudflare.com
 superbia.ddns.net
 superboler.com
+supercharming.com
 supercloudsaver.com
 superdadymster.ru
 superficial.ru
@@ -39488,6 +39539,7 @@ washyceehsu.lat
 wasogo.shantowd.com
 wassaup.ddns.net
 waste3456486.xyz
+watch-files.com
 watch-smcsvc.com
 watch-youtube.com
 watch253.xyz
@@ -39955,6 +40007,7 @@ wiki-text.xyz
 wikiegregor.top
 wikileaks.email
 wikipediaathome.net
+wild0-fern.name
 wildcard.damnserver.com
 wildpettykiwi.com
 wildpettykiwi.info
@@ -40758,6 +40811,7 @@ www.ppp.xxxatat456.com
 www.pqoyruw.ga
 www.prismlab.xyz
 www.profile-keybord.com
+www.pv.porno-apk.com
 www.pvrdn.ml
 www.qi-code.com
 www.qoloa.ml
@@ -40848,6 +40902,7 @@ www.vinoymas.ch
 www.vpewqz.tk
 www.wangzongfacai.com
 www.waploaded.xyz
+www.watch-files.com
 www.wdplf.ml
 www.webgplsolucoes.xyz
 www.wetnat049.xyz
@@ -41094,6 +41149,7 @@ xglzrqvnhc.oudiniscen.ru
 xgnajbfabc.ravelingdr.ru
 xgtpwscyvtgumvw.ru
 xguustavox.ddns.net
+xhab.grpc-test.me
 xhaxo.com
 xhbsexirmlbgdph.su
 xhcofyi.com

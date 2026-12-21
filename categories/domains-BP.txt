@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261392
-# Last change: 2026-12-21 09:10:09 UTC (sync mode: delta)
+# Records: 261398
+# Last change: 2026-12-21 19:07:34 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -5464,6 +5464,7 @@
 22213212254122455122455224593.xyz
 22213212254122455122455224594.xyz
 22213212254122455122455224596.xyz
+22213212254122455122455224598.xyz
 222152145212511.duckdns.org
 2221545225622.duckdns.org
 22221220223.cloud
@@ -93691,6 +93692,7 @@ fileguvenilirticaretmerkezimarket.cfd
 filelocker.locker
 filemensetres.com
 fileperakendealisverismerkezi.cyou
+fileyilbasi.cfd
 filibakacom.cfd
 filipot.ru.com
 filistinramazanbagisi.shop
@@ -150439,6 +150441,7 @@ kilometrsorgularbenzinc.web.app
 kilometrsorgularbenzinf.web.app
 kilometrsorgumetresi.web.app
 kilometsgorulari.xyz
+kilomettesorgum.web.app
 kilommetreshemnnpttgovavvm.duckdns.org
 kilomrslkfkl.duckdns.org
 kilomtrci.web.app
@@ -232639,6 +232642,7 @@ uyaponlinesorgula.com
 uyapportal.duckdns.org
 uyapportal.org
 uyapportalin.vercel.app
+uyapportalvatandas.org
 uyapsms.com
 uyapsonkontrol.vercel.app
 uyapsorgu.net
@@ -243752,6 +243756,7 @@ www-hepsizinlebirliktevakifbank2021girisim.com
 www-hepsizinlebirliktevakifbankgirisde2021.com
 www-hepsizinlebirliktevakifbankgirisim2021.com
 www-hepsizinlebirliktevakifbankgirisimde2021.com
+www-heretbw-takeentry-veptan.myonlineportal.ch
 www-hgs-bakiyeyukle.com
 www-hgs-pttavm-com-tr-bakiye-online.blogspot.com
 www-hgs.com
@@ -244722,6 +244727,7 @@ www-subesiz-vakifbankgiris2021.com
 www-subesiztebgiris-2021.com
 www-subesizvakifbank-giris2021.com
 www-subesizvakifbankgiris-2021.com
+www-sytbw-takeveptan1.myonlineportal.ch
 www-t-eknosa.com.tr
 www-tbprom-weby-advante.myonlineportal.ch
 www-tbstatus-cpteyiz.myonlineportal.ch

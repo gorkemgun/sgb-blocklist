@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66916
-# Last change: 2026-12-20 22:30:11 UTC (sync mode: full)
+# Records: 66917
+# Last change: 2026-12-21 19:07:34 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -31365,6 +31365,7 @@ ingdirectonline.biz
 ingdirectonline.info
 ingenicopads.kz
 ingenieriacyf.cl
+ingest.zki.lol
 ingexion.ddns.net
 ingiljuban.xyz
 ingoditrust.ddns.net

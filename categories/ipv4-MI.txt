@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - IPv4 address - Malware Distribution IP (MI)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=ip&desc=MI
-# Records: 4197
-# Last change: 2026-12-18 16:19:23 UTC (sync mode: delta)
+# Records: 4198
+# Last change: 2026-12-21 19:07:34 UTC (sync mode: delta)
 1.13.102.222
 1.232.156.19
 1.243.60.118
@@ -3477,6 +3477,7 @@
 185.239.242.182
 185.239.242.195
 185.241.208.243
+185.242.3.103
 185.242.104.98
 185.243.11.73
 185.243.43.197
