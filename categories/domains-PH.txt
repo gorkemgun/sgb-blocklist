@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114628
-# Last change: 2026-12-20 22:30:11 UTC (sync mode: full)
+# Records: 114629
+# Last change: 2026-12-21 02:15:05 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -6707,6 +6707,7 @@ akbabasoylu.net
 akbadonerd.click
 akbak-kampanya-online.preview-domain.com
 akbakplc.com
+akbalikticaret.com
 akbanfins.com
 akbank-4us.pages.dev.com
 akbank-aivisibility.lovable.app
