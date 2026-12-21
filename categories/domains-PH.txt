@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114629
-# Last change: 2026-12-21 02:15:05 UTC (sync mode: delta)
+# Records: 114650
+# Last change: 2026-12-21 09:10:09 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -1808,6 +1808,7 @@
 220.logomuado.live
 2207135660806080.com
 22213212254122455122455224595.xyz
+22213212254122455122455224597.xyz
 222135434.cloud
 2222210x0x022gh.duckdns.org
 22222111111.cloud
@@ -6767,6 +6768,7 @@ akbnk-firsatlarii.online
 akbnk-tr.com
 akbnk.digitalsayfa-basvuru.com
 akbnk.onlnebasvrumrkezi.com.tr
+akbnk.win
 akbnkfaizsizfirsatlar.xyz
 akbnkfirsbankamatik.org
 akbnkrklmhzrlk.com
@@ -7030,6 +7032,7 @@ aktuel-kurumsal-satisi.com
 aktuel-kurumsalsatis.com
 aktuel-market-satinal-101.online
 aktuel-sepet.net.tr
+aktuel-urunler-burada-tr.ccwu.cc
 aktuel-web.com
 aktuel-yuzbirmagaza.com.tr
 aktuel.agustfirsat.com
@@ -10160,6 +10163,7 @@ art-rhyme.click
 art-rol.myonlineportal.ch
 artafana.click
 artandamber.com
+artanticaret.com
 artardamhr-s.cfd
 artbook.sbs
 artcharge.top
@@ -29147,6 +29151,7 @@ dijiitaallbbvaa791102.top
 dijiitalbbvvaa23514.top
 dijiitallbbvvaa2351235.top
 dijiitallgarantibasvuru.com
+dijiitallgiris43241.sbs
 dijionline-kampanya.sbs
 dijionline-siparis.sbs
 dijionline-siparisim.sbs
@@ -35547,6 +35552,7 @@ evergift.gifts
 evergrovia.com
 everide.shop
 everitual.top
+evermaple.gifts
 evernixas.com
 everpasser-by.top
 everranch.top
@@ -37535,6 +37541,7 @@ filehingulsubes.sbs
 fileileonlineteslim.com
 filekapindayiz.gleeze.com
 filekonsonus.giize.com
+filekurumsalsatisplatformumarket.shop
 filemarketi.com.tr
 filemarketsiparis.sbs
 filemmarket.xyz
@@ -38248,6 +38255,7 @@ firsatlarsonbahar.online
 firsatlartemmuz-101.space
 firsatlarzamani101.shop
 firsatlarzpttr.shop
+firsatli-siparisler.com
 firsatli-urunler.cfd
 firsatli-urunler.com.tr
 firsatli-urunler.xyz
@@ -43625,6 +43633,7 @@ guleryuzler.fun
 gulfthrone.top
 gulgul.click
 gulizarcicek.com
+gulizarcicekcilik.com.tr
 gulkigieresedere.xyz
 gulkrgoroot.net
 gulluoglubaklavalari.com
@@ -43885,6 +43894,7 @@ gunlukkampanyalar.com
 gunlukotokiralama.online
 gunluktazelikmarketiniz.cfd
 gunlukyasamim.com
+gunlukyasamnotlari.net
 gunnpaketlemee.com
 gunrectification.top
 gunrehberi.online
@@ -48360,6 +48370,7 @@ hizlitaoplabasvurlar.sbs
 hizliteklfiklerbudsa.shop
 hizliteklifler.com.tr
 hizliteknolojihizmetler2023.online
+hizlitelslimat.loseyourip.com
 hizlitrafiksigortasi.com
 hizlitrbnnrcgirsleri.com
 hizliveguclu-9714bf88cabb.herokuapp.com
@@ -56843,6 +56854,7 @@ kapinda1o1firstlrtukenyr.shop
 kapinda2hemen.opik.net
 kapindafestivalbaslyrz.com
 kapindahafta.online
+kapindahizliteslim.ooguy.com
 kapindaindrimlerbeklee.com
 kapindaodeme.com
 kapindaonlinealisveris.info
@@ -67216,6 +67228,7 @@ mobilsepetlerin-alimlar-1.sbs
 mobilservis-34.sbs
 mobilservis-43.sbs
 mobilservis-44.sbs
+mobilservis-61.sbs
 mobilservis-87.sbs
 mobilservisi-4.com
 mobilservisin-10.sbs
@@ -75161,6 +75174,8 @@ panelcik.online
 panelcik.org
 panelcik.us
 panelcik.xyz
+panelciler-1.xyz
+panelciler.xyz
 panelconviction.top
 panelexponential.top
 panelhkn.duckdns.org
@@ -76300,6 +76315,7 @@ payjest.com
 paykinger.com
 paylahsg.today
 paylasimdurumum.com
+paylasimnoktasi.online
 paylist-push-ppc.com
 paylist-push-seo.com
 paylist-push-work.com
@@ -82790,6 +82806,7 @@ rentikom.com
 rentinay.net
 rentirent.com
 rentiva.net
+rentivafilo.com
 rentjet.click
 rentjet.cloud
 rentjet.icu
@@ -98442,6 +98459,7 @@ tl-yuklemeler.com
 tl3lqnm.xdk8ax.cn
 tlaknasan.net
 tlaknasma.net
+tlaltnlan.net
 tlbayim-yukl.co
 tlcep.net
 tlelga929.oss-cn-hongkong.aliyuncs.com
@@ -99222,6 +99240,7 @@ topmahjongs.com
 topnewsturkey24.com
 topnotifydata.com
 topobject.top
+topoz.online
 topp21lemain.top
 toppersaleclub.shop
 topplebureaucracy.top
@@ -112668,6 +112687,7 @@ yeniucuzulukka.xyz
 yeniumutvakfi.com
 yeniurunkapinda.online
 yenivizyonalani.com
+yenivra.com
 yenivtndsiadeduyurusu.com
 yenix-ayn-xndirimleri-burada.com
 yeniy1.info
@@ -114193,6 +114213,7 @@ zir-bankasi-financial.top
 zir-dijitalbasvuru.sbs
 zir-dijitalbasvurular.sbs
 zir-dijitalinternetbasvuru.sbs
+zir360.com
 zir360finans.com
 zira-atbank.com
 zira-trade.icu
