@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42889
-# Last change: 2026-12-21 19:07:34 UTC (sync mode: delta)
+# Records: 42913
+# Last change: 2026-12-22 16:54:08 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -103,6 +103,7 @@
 0standavalue0.xyz
 0storageatools0.xyz
 0tuiwp.mariomanagement.biz.id
+0tx.bar
 0tyo1us8p0l.hopto.org
 0utlook-mail365.com
 0v7q1.mattersufaces.com
@@ -1412,6 +1413,7 @@
 6treesmangle.com
 6uxnsa.info
 6wfz62n59rgclkrrvtque4hvhsrf8yd4l.com
+6x84i3ykw8tmzok7oa2h30.store
 6yet8r.info
 6z4b.ddns.net
 6z5yegpuwg2j4len.tor2web.su
@@ -2715,6 +2717,7 @@ afilez.ru
 afinds.com
 afiocksignoned.com
 afipugw.com
+afjfga.cfd
 afjrksttrmhxxum.ru
 afkjfkjq1441kl.xyz
 afmxnvuh.com
@@ -7482,6 +7485,7 @@ carrchapman583.xyz
 carreirapowerbi.com
 carriage.nimalcodek.com
 carriage458.xyz
+carrieronboardpack.com
 carrolc.com
 carrtychaintnyw.shop
 carry-fight-dog.com
@@ -8576,6 +8580,7 @@ cloudflare.report
 cloudflareaddons.com
 cloudflarecdn.com
 cloudfront-021.s3.us-west-2.amazonaws.com
+cloudfront-usgbmx-cluster145.aw-res-pool9.com
 cloudharbor-app239.vercel.app
 cloudharbor-ext664.vercel.app
 cloudimages.net
@@ -13759,6 +13764,7 @@ feedback.feedx-ray.top
 feedback556.xyz
 feedbackgive.com
 feedbackharvest.com
+feedbuzzly.com
 feedmee.ddns.net
 feefreepool.net
 feel-passport.at.ply.gg
@@ -18155,6 +18161,7 @@ ihlbnx.com
 ihlpbxfwsdikfnc.cn
 ihmemurgeli.surf
 ihmxbu.com
+ihodoo.com
 ihojwy.com
 ihpwucmeb.com
 ihtquajm.com
@@ -20163,6 +20170,7 @@ k6ue95v1ca2r.online
 k7tgu.com
 k8ccyn.com
 k8cf0j5u.cf
+k8n8.shop
 k8worldcup94.com
 k92191ty.beget.tech
 k93ke2sb.ilescuro.ru
@@ -20302,6 +20310,7 @@ kalyppo.ddns.net
 kalyppo2.ddns.net
 kamboneysos.site
 kamborus.com
+kamexon.com
 kamfordsair.com
 kamir.duckdns.org
 kamitac.shop
@@ -23876,6 +23885,7 @@ memunlock.ddns.net
 mencistiryunaytid.surf
 menendi.com
 mengather.com
+mengnan2024.icu
 menisci34.xyz
 menjitghyukl.myfirewall.org
 mennyudosirso.shop
@@ -24469,6 +24479,7 @@ mltbaz.click
 mlzqto.com
 mm-ueexf.run-eu-central1.goorm.io
 mm.superbrightflashlight.xyz
+mm8lq9jhow1y3o4l.lol
 mmadlan.duckdns.org
 mmaummuna.xyz
 mmbcddosbmxd.pw
@@ -25637,6 +25648,7 @@ nayscream.xyz
 nazliokuyucu.com
 nb-download.com
 nba.goldysat.com
+nbceg.cc
 nbcsfar.xyz
 nbdownload.space
 nbfogxqt.com
@@ -26052,6 +26064,7 @@ nfcvjyak.com
 nfe-bucketapk.s3.ap-southeast-1.amazonaws.com
 nfernushosting.net
 nfhbpyr.com
+nfhz6f2pl1izzr6.icu
 nfiru.buzz
 nfiru.monster
 nfiru.site
@@ -26175,6 +26188,7 @@ nilemixitupd.biz.pl
 nilmari.com
 nimassloggs.ir
 nimeklroboti.info
+nimire.com
 nims.gleeze.com
 nine9manforest.com
 ninepicchf.bet
@@ -28313,6 +28327,7 @@ pcvvf.xyz
 pcxrl.com
 pcygd.com
 pdaustpty.store
+pdcore01.com
 pddbj.xyz
 pdddj.xyz
 pdddk.xyz
@@ -28370,6 +28385,7 @@ pdfviewer2024.b-cdn.net
 pdfworker.com
 pdgagehohfwpike.ru
 pdj.gruposhac.lat
+pdj81tawqu0qxrw.icu
 pdjucts.com
 pdjwebrfgdyzljmwtxcoyomapxtzchvn.com
 pdmjfrecrbbykim.ru
@@ -28640,6 +28656,7 @@ phsujibusy4ubad.top
 phtjdvgqf.com
 phtxvai.com
 phuyufact.com
+phyan31ug63ubce.icu
 phygcsforum.life
 physical756.xyz
 physiciansofficenews.com
@@ -30674,6 +30691,7 @@ rdxgsk.com
 re.0lb7ib.info
 re32ff5game.com
 reach457.xyz
+reachly.sbs
 reactcdn.windowserrorapis.com
 reactivate-disabled-accuonts.000webhostapp.com
 reactivephysiorehab.com
@@ -33213,6 +33231,7 @@ sheltercapsicum-old.com
 shelternode18.com
 shengming.uqauv.cn
 shenhua.in
+shenma.my
 shepherdlyopzc.shop
 shepinspect.com
 shepzyafv.com
@@ -34040,6 +34059,7 @@ solesmo.hopto.org
 soletrobuse.ru
 solevux.com
 solfrio.tech
+solidgatedomain.com
 solidrockknox.com
 solidworking.top
 solis73.xyz
@@ -38098,6 +38118,7 @@ usdailypost.com
 usdailypost.net
 usdousigninc.com
 usdp.news
+usdtsacas.my
 use-courses.at.ply.gg
 use7354537.xyz
 useproof.cc
@@ -38548,6 +38569,7 @@ vedarcads.top
 vedatbocekilaclamafirmasisem.net
 vedldeno.store
 veeamstorage.com
+veedle.click
 vega.mh-tec.jp
 vegan123-62820.portmap.host
 vegapdf.com
@@ -39937,6 +39959,7 @@ whatthebossbro.xyz
 whatthebossbro3152.xyz
 whatthebossbro3535.xyz
 whatyouroncologistmissed.com
+whcltjkyl.com
 whcms.greendreamcannabis.com
 wheel359585.xyz
 whereismymindy.net
@@ -41906,6 +41929,7 @@ yhnmju18.pw
 yho234yhrtb43ac.com
 yhqqc.biz
 yhwkeb.com
+yhydfdcd.com
 yi7qlaice.cf
 yibncwaixwewai.top
 yicivxogwclvbbip.com

@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261401
-# Last change: 2026-12-22 09:02:53 UTC (sync mode: delta)
+# Records: 261413
+# Last change: 2026-12-22 16:54:08 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -5465,6 +5465,7 @@
 22213212254122455122455224594.xyz
 22213212254122455122455224596.xyz
 22213212254122455122455224598.xyz
+22213212254122455122455224599.xyz
 222152145212511.duckdns.org
 2221545225622.duckdns.org
 22221220223.cloud
@@ -6762,6 +6763,7 @@
 321981651985616532.net
 321l231ll212323219.shop
 321x232321.duckdns.org
+32213212254122455122455224590.xyz
 32221x3de332.duckdns.org
 322323232.duckdns.org
 32257657358356133.com
@@ -86642,6 +86644,8 @@ enabizgovtr.website
 enabizgovtr.xyz
 enabizgovtrpcrtest.com
 enabizgovtrt.com
+enabizimmhrsandevu.lol
+enabizmhrsrandevun.lol
 enabiztr.com
 enabiztr.org
 enabzgovtraccount.itsoly.com
@@ -117409,7 +117413,9 @@ hemenetkilim.gq
 hemenev2025.com
 hemenevimbasvuru.com
 hemenevlilikdestek.pw
+hemenfilokirala.com.tr
 hemenfilokirala.net
+hemenfilokiralama.com.tr
 hemenfilokiralama.net
 hemenfilorentacar.net
 hemenfilorentacar.online
@@ -141964,6 +141970,7 @@ jet-urun.com.tr
 jetanabayi.blogspot.com
 jetanaortakbayi.net
 jetanaortakbayim.net
+jetarackirala.com.tr
 jetcepte.com
 jetcepte.online
 jetcozum.name.tr
@@ -168644,6 +168651,7 @@ nafasmafsmn.net
 nafhuwoghs.net
 nafisalkaseles.net
 nafizeevdepaketleme.ml
+naftaninyildizlari.click
 nagikomes.xyz
 nagios.evsahibibasvuru.com
 nahjslaqa.com
@@ -169732,6 +169740,7 @@ newonlinealbarka.ml
 newpinkhoodie.online
 newprimogeteco.site
 newprofesorhomes.com
+newpromosyon-cepteteb.my-homeip.de
 newqkjsann.blogspot.com
 newquickbegin.online
 news-aractakib.blogspot.com
@@ -197651,6 +197660,7 @@ saglamkredinbumevsimkuvuuyyt.net
 saglamrandavu.net
 saglamsorgupaneli.xyz
 saglamtakipci.com
+sagldmm.duckdns.org
 saglik-bakan-ligi-covid-destek-paket.tk
 saglik-bakan-ligi-pan-de-mi-odemeleri-gov-tr.tk
 saglik-bakan-ligin-dan-destek-pan-de-mi-paketi.tk
@@ -199489,6 +199499,7 @@ sahibinden.guvencesinde.com
 sahibinden.guvende-al.xyz
 sahibinden.guvende-ilan.com
 sahibinden.guvende-ilanim.ru.com
+sahibinden.guvende-ilans-get.xyz
 sahibinden.guvende-online.ru.com
 sahibinden.guvende-satis.ru.com
 sahibinden.guvende-servis-tr.com
@@ -244184,6 +244195,7 @@ www-kuveytturk.tk
 www-kuveyturk.ml
 www-kuvveyt-musteri.name.tr
 www-l55polisi.online
+www-launch-monitiza-cptn.myonlineportal.ch
 www-letgo.com
 www-lnst-ram.com
 www-lnstagram-copyright.cf

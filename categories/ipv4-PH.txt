@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - IPv4 address - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=ip&desc=PH
-# Records: 634
-# Last change: 2026-12-21 19:07:34 UTC (sync mode: delta)
+# Records: 635
+# Last change: 2026-12-22 16:54:08 UTC (sync mode: delta)
 1.32.249.20
 1.32.249.143
 1.32.253.30
@@ -262,6 +262,7 @@
 88.99.127.140
 89.111.155.59
 89.249.73.40
+91.92.47.94
 91.92.136.134
 91.92.249.117
 91.92.255.14

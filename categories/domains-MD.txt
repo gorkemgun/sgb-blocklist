@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66919
-# Last change: 2026-12-22 09:02:53 UTC (sync mode: delta)
+# Records: 66948
+# Last change: 2026-12-22 16:54:08 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -2992,6 +2992,7 @@
 35yqo5c1.duckdns.org
 35yxzn1te.duckdns.org
 360float.com
+360gq.com
 360mediashare.com
 360nd3drg.duckdns.org
 36123623672437247.zapto.org
@@ -3175,6 +3176,7 @@
 3dark6969.zapto.org
 3dcldm.duckdns.org
 3dd4b7f9d3995d7461f6e4c9d1565711.com
+3dforce.aiv.com.tw
 3dgv10unen34i4adi85.ddns.net
 3dh8894.duckdns.org
 3din5sy.duckdns.org
@@ -5858,6 +5860,7 @@
 795iiuxrx48k9rw.duckdns.org
 7972f2.duckdns.org
 799.cors5.vip
+799g.net.br
 79d339b8ec11h.net
 79h2fnnl9.duckdns.org
 79nifj16c.duckdns.org
@@ -6676,6 +6679,7 @@
 8h3k90so.duckdns.org
 8h5mkvco.duckdns.org
 8h7iatf.duckdns.org
+8h7k482tcsooqc8o9hvoy2ye.icu
 8h8oejg2u.duckdns.org
 8hcwiaqa.duckdns.org
 8hdbrsi.duckdns.org
@@ -9209,6 +9213,7 @@ aitchticket.hopto.org
 aitechgear.in
 aiv3wgz.duckdns.org
 aiwejrpoqt.zapto.org
+aiwuuw.com
 aixocwunoy.duckdns.org
 aizcrgw.duckdns.org
 aizefabdzizezezezrg.com
@@ -12112,6 +12117,7 @@ b4q86ei.duckdns.org
 b4yu7n.duckdns.org
 b5008b9324d4.com
 b50rqkf.duckdns.org
+b52vn.fun
 b53pvqa3.duckdns.org
 b54ch0.duckdns.org
 b55dvn6.duckdns.org
@@ -14201,6 +14207,7 @@ bot6ba3h.ddns.net
 botdiscord.ddns.net
 botduke.ug
 botduke1.ug
+botijaeventos.com.br
 botil.zapto.org
 botlesscucks.st
 botne.zapto.org
@@ -20359,6 +20366,7 @@ dialogosdospovos.org
 dialogteams.com
 diamond-gratis-76.duckdns.org
 dianganadores.duckdns.org
+diaochaxxxx.top
 diaopshdjgoiwye-xcpovu8927urjfsd.duckdns.org
 diarysuitepause.com
 diaspora-news.com
@@ -26548,6 +26556,7 @@ gflomz.org
 gfm7p0p.duckdns.org
 gfmffcahwz.duckdns.org
 gfmxsrqpbwbc.com
+gfojh7pxbv33e3egmjzq.info
 gfpkwvnahs.duckdns.org
 gfraamm.duckdns.org
 gfruhioplitmain.bounceme.net
@@ -30260,6 +30269,7 @@ i-lovepdf.net
 i-taunbt.ddns.net
 i-tautgy.ddns.net
 i-vip.zapto.org
+i.189190.cfd
 i.265431knmslo123.pw
 i.3df3sf1ssdges6g.pw
 i.89zs3g4kio46q3x.pw
@@ -30719,6 +30729,7 @@ iejnduxzij.duckdns.org
 ieoh9ad4r.duckdns.org
 ierasios.xyz
 ierdqmsqlj.duckdns.org
+iescamp.com.br
 iesconsulting.org
 ietka4r.duckdns.org
 ieuiajeo.duckdns.org
@@ -30802,6 +30813,7 @@ ignklb.duckdns.org
 ignotoolz.zapto.org
 igor32.herbalbrasil.com.br
 igora.hopto.org
+igorrehbein.com.br
 igotbots.zapto.org
 igotyoubaby.zapto.org
 igotyoubaby91.zapto.org
@@ -31670,6 +31682,7 @@ ioqacademy.com
 ios-apps.store
 ios-certificate-update.com
 ios-update-whatsapp.com
+ios.yunmeng999.store
 iosgrdijrl.duckdns.org
 iosmainstreamvolt.com
 iosmnbg.com
@@ -35068,6 +35081,7 @@ ks4ahw6.duckdns.org
 ks5ywu6br.duckdns.org
 ks7br7.3q03on.com
 ks8arxxyz.duckdns.org
+ksaco.com.br
 ksarg.hopto.org
 ksat20.000webhostapp.com
 ksdeui.com
@@ -36623,6 +36637,7 @@ londontea.net
 lonelymanshadow.ddns.net
 long-an.com.tw
 longegamaurizio.it
+longlake.com.au
 longlivefreedom.ddns.net
 longstop.club
 longterm-short.ddns.net
@@ -36671,6 +36686,7 @@ lotlcihaondvlwvpl.org
 lotmoji.com
 lotus.wmiprvse.com
 lotusnudes.org
+loucosporculturapop.com.br
 louehs.duckdns.org
 louisawong.net
 louisdomah.ddns.net
@@ -40248,6 +40264,7 @@ mumbai-m.site
 mumbai1.zapto.org
 mummy111.duckdns.org
 mundialseguro.duckdns.org
+mundodafisica.com.br
 munxpkwnetghb.ddns.net
 muoadh.ddns.net
 muothfbgim.duckdns.org
@@ -47472,6 +47489,7 @@ qhvtrovyn.org
 qhxofmhijbev.xyz
 qhzn967h1.duckdns.org
 qhztmp4h6q816uk8.com
+qi.jisuyun.ca
 qi2yn90.duckdns.org
 qi3dtvp.duckdns.org
 qi4yss.duckdns.org
@@ -47616,6 +47634,7 @@ qnrp40wek.duckdns.org
 qnrr6k.duckdns.org
 qnsxsrcfkb5xyp3tw0onyfe.ddns.net
 qnvdptyssb.duckdns.org
+qnvid.icu
 qnvvnjz.duckdns.org
 qnwedf4.duckdns.org
 qnwm3xr.duckdns.org
@@ -47916,6 +47935,7 @@ qvruunyyn.duckdns.org
 qvu9a1dpp.duckdns.org
 qvvaoz.com
 qvvmgn6vg.duckdns.org
+qvwkg.shop
 qvy6ifcxulqlijs.ddns.net
 qw-zk.top
 qw.balanarr.com
@@ -50262,6 +50282,7 @@ s5v6k.com
 s5yo2xf.duckdns.org
 s63hsl5vuvurohs6325.ddns.net
 s652lf3o.duckdns.org
+s666dt.com
 s66yupvs9.duckdns.org
 s682ymg.duckdns.org
 s69wi4km9.duckdns.org
@@ -51837,6 +51858,7 @@ secureservernf9869.hopto.org
 secureservice.ddns.net
 secureservis.in
 secureshoprefundppl.ddns.net
+securesoftkeys.com
 securesparkasse.info
 securesprasees.ddns.net
 securetalk.cwsurf.de
@@ -54116,6 +54138,7 @@ sq83i1.duckdns.org
 sq9qmr46.duckdns.org
 sqdlz05pp.duckdns.org
 sqgndqkjvcleak.com
+sqhd1kytsqd32h735vu02.site
 sqhdcywtrg.duckdns.org
 sqherpsrra.biz
 sqhmmwphen.biz
@@ -55396,6 +55419,7 @@ t4tr1s.gdn
 t50rcdc.duckdns.org
 t514ea.duckdns.org
 t516b3k.duckdns.org
+t52j093vfcgq3gi4fgi1iu.site
 t55343zm.duckdns.org
 t58va.com
 t5bp5ej.duckdns.org
@@ -60297,6 +60321,7 @@ vi9ppc1w.duckdns.org
 vialivolpe.zapto.org
 vibaavaacademy.com
 vibestglobal.com
+viccp.top
 vicenpro.zapto.org
 vicgo.hopto.org
 vickki.duckdns.org
@@ -60475,6 +60500,7 @@ vital-security-certification.xyz
 vitale-sante.ddns.net
 vitalis.zapto.org
 vitalmob.pics
+vitalvitamins.com.br
 vitclo.duckdns.org
 viterkato.top
 vithos.de
@@ -61670,6 +61696,7 @@ webblog-diyafontrirtibat.com
 webcamcheck.online
 webcast-lou-operating-fellowship.trycloudflare.com
 webcodenest.co
+webconnectdigital.com.br
 webdata-mijnalerts.duckdns.org
 webdata.ddns.net
 webdatatrace.com
@@ -63923,6 +63950,7 @@ xicpjntthr.duckdns.org
 xiewai.duckdns.org
 xif7nylsfw8s.ddns.net
 xifonafu.ddns.net
+xifununozerarepine.online
 xigaofirtuinf.ddns.net
 xigkxc.xyz
 xigncodeservice.com
@@ -64998,6 +65026,7 @@ ydqriusovdajqcdwoicdl.pw
 ydqt54wl16spe2k4ef56kp3.ddns.net
 yds8cvcdofyp3xatmj5ni03.ddns.net
 ydshghulk47hmt3.ddns.net
+ydsysm.com
 ydtqdwgypm.duckdns.org
 yduxb3.duckdns.org
 ydvetiyezj.duckdns.org
