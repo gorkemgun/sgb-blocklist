@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114965
-# Last change: 2026-12-22 16:54:08 UTC (sync mode: delta)
+# Records: 114994
+# Last change: 2026-12-22 22:05:26 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -5449,6 +5449,7 @@ acikdijitaldenizmobilkredim.org.tr
 acikdkeniizbasvuruonayek.fun
 acikdnzbannkv24.net
 acikdnzv2-v115dnizbnk.tk
+acikekran.abrdns.com
 acikfirsat-denizdehayatmobildeniz.com
 acikfirsat2022.buzz
 acikfirsat2023.buzz
@@ -6815,6 +6816,7 @@ akgntsknn3.click
 akgunlerticaret.online
 akilbileet.net
 akilgehcesi.online
+akilli-coin.online
 akilli-kobi.com
 akilliadim.online
 akillicepmarket.com
@@ -8679,6 +8681,7 @@ anotherrpq.com
 anpagros.com
 anpagross.it.com
 anpagross.online
+anpagross.website
 anpagross.xyz
 anpagrossla.cfd
 anpayilbasi.com
@@ -18288,6 +18291,7 @@ btcturk-ltc.com
 btcturk-mobil.com
 btcturk-platform.com
 btcturk-promobile.com
+btcturk-sahibi.pages.dev
 btcturk-togg.com
 btcturk.cab
 btcturk.digital
@@ -29206,6 +29210,7 @@ dijiitaalbbvvaa456.top
 dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvvaa23514.top
+dijiitalkanal452344234.sbs
 dijiitalkanal4563231.sbs
 dijiitallbbvvaa2351235.top
 dijiitallbbvvaa78945.top
@@ -29266,6 +29271,7 @@ dijital-turkiye.com
 dijital-varlik.online
 dijital-vkf.com
 dijital-webden.net
+dijital-yatirim.online
 dijital.emlakasdqwe.com
 dijital.zuvin.workers.dev
 dijitalacentasorgulama.org
@@ -38370,6 +38376,7 @@ firsatramazan.cfd
 firsatrentkiralamaaraba.com.tr
 firsatrrlasoraes.sbs
 firsatsa0sahdhahsda.click
+firsatsa2027desenklsad.online
 firsatsa2027pltfrmyrln.online
 firsatsaatibance.tech
 firsatsendgelkuv.chickenkiller.com
@@ -45599,6 +45606,7 @@ harassmentheave.top
 harberdarolsendeherseydengelbasr.biz
 harberza.blog
 harbidenyesbibies.dpdns.org
+harbimisxkampnya.online
 harbiodeme.net
 harbormain.top
 harbornight.top
@@ -59835,6 +59843,7 @@ kriakeen-logeon.webflow.io
 krileson.net
 krilya-sovetov.com
 kriminal-online.sbs
+kripto-alani.online
 kripto-borsa.online
 kripto-btcturk.com
 kripto-btcturkpro.com
@@ -60091,6 +60100,7 @@ kurumadalet.org
 kurumadli.org
 kurumadliye.org
 kurumaktif.org
+kurumbildiri.org
 kurumgecisodeavodesi.xyz
 kurumhukuk.org
 kurumiadeportaliniz.com
@@ -61806,6 +61816,7 @@ lkfa.top
 lkjhgfdsazxcvbnmqwertyu.store
 lkklaooapaaa.shop
 lklentodemen.net
+lklkopratafmarleldl.groks-the.info
 lkllkllkllkllklkllkk.net
 lkmanjslaqa.com
 lkmanjslaqa.mermerfatihlerimde.com
@@ -84972,6 +84983,8 @@ sadecevuersd.us
 sadeceyonlnyeozelfirsatlar.duckdns.org
 sadecgfirsatlarionlinezsade.blogspot.com
 sadeconfitlartrsdv1o1.blogdns.com
+sadeconlfsitozelfirsatlardabrdarti.blogspot.com
+sadeconlfsitozelfirsatlardabudaartik.blogspot.com
 sadecoslfighrsatlrfbgh.blogspot.com
 sadecoslfighrsatlrfbghkl.blogspot.com
 sadecsizddegellin.com.tr
@@ -86211,6 +86224,7 @@ sahibindenget.com.co
 sahibindenget.com.de
 sahibindenget.epizy.com
 sahibindenget.guvenlialisverisiniz.com.tr
+sahibindenget.ilan-siparishizmetleri.shop
 sahibindenget.ru.com
 sahibindenget.secureodemesi.com.tr
 sahibindenget.tk
@@ -87319,6 +87333,7 @@ searchhotelpricesdatainc.com
 searchhotelpricesdosgp.com
 searchlegitimate.top
 searchofficespacedc.com
+searchora.gifts
 searchtechmodern.online
 searchtechstep.online
 searss.top
@@ -93076,6 +93091,7 @@ stackmother.top
 stackpatriotic.top
 stackreconciliatory.top
 stackseduce.top
+stackway.gifts
 stadiumarrogance.top
 stadiumarrow.top
 stadiumarticulate.top
@@ -96003,6 +96019,7 @@ taptrndshvshzmet.store
 taptrsdrsndabursds.store
 tapu-islemleri.org
 tapu-kadastr0.online
+tapu-randevu.help
 tapu-randevu.net
 tapu-randevum.lat
 tapu-randevumsu-tkgm-e-devlet.vercel.app
@@ -96081,6 +96098,7 @@ tarihsizvalibaba.duckdns.org
 tarim-tr.info
 tarimarketcep.cfd
 tarimbirlikmarket.com
+tarimko.duckdns.org
 tarimkoop.app
 tarimkoop.com
 tarimkoopalisveris1.online
@@ -96102,6 +96120,7 @@ tarimkopmarketonline.blogdns.com
 tarimkopmarketonlinee.blogdns.com
 tarimkopmarketonlineee.blogdns.com
 tarimkopmrket.giize.com
+tarimkredii.duckdns.org
 tarimkredikoop.vercel.app
 tarimkredikooperatifmarket.sondonemkmpnyalari.com
 tarimkredimagazam.cfd
@@ -96171,7 +96190,9 @@ tarmkoopmsd.blogspot.com
 tarmkoopmslggc.blogspot.com
 tarmkooponlnvcn.blogdns.com
 tarmkooponlnvcntr.blogdns.com
+tarmkooponlnvcntraikato.cechire.com
 tarmkooponlnvcntrcanik.blogdns.com
+tarmkooponlnvcntrcanikz.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -96201,6 +96222,7 @@ tarmkopsdsanaldaonlyn.is-certified.com
 tarmkopsdsanaldaonlynda.dyndns-office.com
 tarmkopsghkm.serveftp.org
 tarmkopsmar.duckdns.org
+tarmkopsmarkt.blogdns.com
 tarmkopson.giize.com
 tarmkopsvcc.is-found.org
 tarmkosgmark.shacknet.biz
@@ -96212,6 +96234,7 @@ tarmkpmarkonlinsggq.dyndns-remote.com
 tarmkposdg.is-found.org
 tarmkposdgagakto.hobby-site.com
 tarmksdonlnsddgf.dontexist.com
+tarmkspofsg.sells-for-u.com
 tarmlkbayi.net
 tarmlkbayim.net
 tarmonlnsdfg.from-fl.com
@@ -98657,6 +98680,7 @@ tkkg-edvtapkonv.online
 tkkkiibasvrr.net
 tkkkoop.sbs
 tkkoop-online.app
+tkkoop.duckdns.org
 tkkoop.vercel.app
 tkkoopalisveris.app
 tkkoopindirimson.duckdns.org
@@ -98685,8 +98709,10 @@ tkoop.tr
 tkooparatifmrked.gotdns.com
 tkoopgunmey.duckdns.org
 tkoopjet.sbs
+tkoopkrdmey.duckdns.org
 tkoopmarket.app
 tkoopmeygun.duckdns.org
+tkoopmrkmartn.duckdns.org
 tkoopngo.com.tr
 tkoopt.duckdns.org
 tkopgunlermey.duckdns.org
@@ -99361,6 +99387,7 @@ toonie-bot.com
 toook-i.click
 tooourhow.shop
 toooxkkkikontbasxvurunnn.online
+toopmarkt.duckdns.org
 toorz.online
 toostatic.top
 toothingduel.pro
@@ -101811,6 +101838,7 @@ ttiyigunleriyiseneler.site
 ttkasimaralik2026.site
 ttkkmmmevmmynn.org
 ttkktktktkkt.site
+ttkoop.duckdns.org
 ttkpqa.buzz
 ttktktktkkvkvksl.net
 ttktlasfs.online
@@ -112732,6 +112760,7 @@ yeni-mobildenizcekilisbasvuru.com
 yeni-onlnesrgula-ekrani.sbs
 yeni-parti.uk
 yeni-randevu-190ac7583b5c.herokuapp.com
+yeni-token.online
 yeni-ucuzluklxr-icin-gel.com
 yeni-yil-ozel-indirimler.online
 yeni-yilda-a-1o1-frsatlari.blogspot.com
