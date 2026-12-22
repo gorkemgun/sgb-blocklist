@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114849
-# Last change: 2026-12-21 19:07:34 UTC (sync mode: delta)
+# Records: 114854
+# Last change: 2026-12-22 01:32:25 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -29185,6 +29185,7 @@ dijiitaalbbvvaa456.top
 dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvvaa23514.top
+dijiitalkanal4563231.sbs
 dijiitallbbvvaa2351235.top
 dijiitallgarantibasvuru.com
 dijiitallgiris43241.sbs
@@ -31143,6 +31144,7 @@ dunsfilesgun.giize.com
 dunya-hediyemobildeniz.com
 dunyahaber365.sbs
 dunyainsanvakfi.com
+dunyakatilim.tuvimer.com
 dunyakatilimsigorta.net
 dunyamportfoy.com
 dunyapaketleme.com
@@ -38864,6 +38866,7 @@ flycarkiralama.com
 flycars.online
 flycarsrent.com
 flycoconut.top
+flyer-grades-slight-policies.trycloudflare.com
 flyinglife.online
 flyngisporuseel.xyz
 flyngisporusel.xyz
@@ -57440,6 +57443,7 @@ kayit-oi.live
 kayitadiminitamamlayiniz66.urlhedge.website
 kayitalsorgula.com
 kayitckls.com.tr
+kayitdyb.com
 kayitekrani2025.sbs
 kayitfirsati724.com
 kayitislemleri.net
@@ -96076,6 +96080,7 @@ tarmkoopmsd.blogspot.com
 tarmkoopmslggc.blogspot.com
 tarmkooponlnvcn.blogdns.com
 tarmkooponlnvcntr.blogdns.com
+tarmkooponlnvcntrcanik.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
