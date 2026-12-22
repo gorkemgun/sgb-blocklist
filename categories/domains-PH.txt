@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114854
-# Last change: 2026-12-22 01:32:25 UTC (sync mode: full)
+# Records: 114862
+# Last change: 2026-12-22 09:02:53 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -11816,6 +11816,7 @@ avscarfilom.com
 avscarrent.genel-merkez.com.tr
 avscarrental.net
 avscarsfilo.com
+avscarturkey.com
 avscarturkey.net
 avscehwvsvanasb.org
 avscomtr.com
@@ -11850,6 +11851,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupkirala.com
+avsgroupkirala.online
 avsgrouprent.com
 avsgrouprentcar.com
 avsgrouprentcar.net
@@ -30657,6 +30659,7 @@ dosyanizisorgulayalim.com
 dosyanizsorgu.com
 dosyaportaluzlasma.com
 dosyasorgugib.com
+dosyasorgula.info
 dosyasorgula.org
 dosyasorgulama.org
 dosyasorgulat.com
@@ -32603,6 +32606,7 @@ editripple.top
 edltsosyalyardm.fun
 edlvllrlere-govturkiye.com
 edlvtkardaidatlariniziabiba.xyz
+edm.dievplc.com
 edobimcell.com
 edocusign.cepoffices.com
 edogrulama.online
@@ -43217,6 +43221,7 @@ greenteatr.ru
 greentechdaily.org
 greenvista.bond
 greenvista.sbs
+greerentacar.online
 greetingmolecule.top
 gregmounsey.com
 gregordrenis.com
@@ -60572,6 +60577,7 @@ lastlyanonymity.top
 lastlymonotony.top
 lastoar.top
 lastochkaclub.com
+lastpasscompliance.com
 lastpassrecovery.com
 lastracheck.xyz
 lastseptemberdealsarewithyouboonus.cloud
@@ -68694,6 +68700,7 @@ my-travel.top
 my-webtr-landing1.za.com
 my.ebox.help
 my.kocfilo.xyz
+my.lastpass.co.com
 my.phostegro.com
 my1pasword.com
 myaccount-hbspot.com
@@ -102782,6 +102789,7 @@ tvrtruk.b-cdn.net
 tvrturkrandvu.com
 tvs-randvenuz.com
 tvs-randvenuz.net
+tvs-randvenuz.online
 tvs-randvenuz.site
 tvsnsv.net
 tvtdshlse.net

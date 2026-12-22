@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 66917
-# Last change: 2026-12-21 19:07:34 UTC (sync mode: delta)
+# Records: 66919
+# Last change: 2026-12-22 09:02:53 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -20096,6 +20096,7 @@ deutsche-info.ddns.net
 deutsche-post.duckdns.org
 deutschland-zahlung.eu
 deutschland-zahlung.net
+deutz-diagnose.de
 dev-point.zapto.org
 dev.androidadbserver.com
 dev.lowndespartnership.co.uk
@@ -33593,6 +33594,7 @@ justiceua.org
 justifycanddidatewd.shop
 justnolose1337.ddns.net
 justnormalsite.ddns.net
+justsendtext.xyz
 jutebags.tk
 jutehakcaj.duckdns.org
 jutrack.dp.ua
