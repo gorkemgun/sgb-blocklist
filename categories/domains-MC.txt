@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42913
-# Last change: 2026-12-22 16:54:08 UTC (sync mode: delta)
+# Records: 42929
+# Last change: 2026-12-23 10:17:52 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -3521,6 +3521,7 @@ amogohuigotuli.at
 amoguscum.ddns.net
 amok-stuff.000webhostapp.com
 amomyne.ddns.net
+amoneg.com
 among-tx.at.ply.gg
 amonosdeviaje.com
 amorphis.uk
@@ -3783,6 +3784,7 @@ anter.roboticseldomfutures.info
 antersen.com
 antetokumpo.ddns.net
 anthonyrr55.ddns.net
+anthorpic.workers.dev
 antichrist.or.kr
 antidomen.by
 antigutation.info
@@ -5918,6 +5920,7 @@ bigbagmobi.ru
 bigblackmen.ddns.net
 bigboiuknoxd.duckdns.org
 bigboytoystorage.com
+bigbullmarketing.com
 bigdata-habn.firebaseio.com
 bigdata2-habn.firebaseio.com
 bigdata3-habn.firebaseio.com
@@ -10994,6 +10997,7 @@ dkyafowrx.com
 dl.kasperskyupdates.com
 dl.micbig.top
 dl.nmcyclingexperience.com
+dl.quorvim.com
 dl.sogouzhuyin.com
 dl.wel1.ru
 dl1.sync-share.com
@@ -14228,6 +14232,7 @@ fknswf.info
 fkpsm.com
 fkrudyet.com
 fl1r.com
+fl4vour.onl
 flacergurad.com
 flaegrudad.com
 flaezguerad.com
@@ -14754,6 +14759,7 @@ frsg9498da.portmap.io
 frttload05.top
 fruciand.com
 fruhusynwmhhfxr.ru
+fruit9.wiki
 fruitroot.xyz
 frulinzol.grupobonfim.org
 fruujwytgt.in
@@ -15490,6 +15496,7 @@ gfeqrb.com
 gfhaodrq.com
 gfhh.space
 gfhhjgh.duckdns.org
+gfhiko.xyz
 gfjut.icu
 gfna9q21n.anondns.net
 gfslwxtqj.com
@@ -16093,6 +16100,7 @@ gooogletagmanager.online
 gootoy.weebly.com
 goougekiut.com
 goovin.ddns.net
+gop4y.xyz
 goplygolf.com
 goponl.online
 gopremium.mooo.com
@@ -17199,6 +17207,7 @@ hghgfaaa.ddns.net
 hghhsdkyvwrz7.com
 hghqjwfk.com
 hgloux.com
+hgnklghtu.top
 hgokfl.com
 hgsgbank.com.nexcreditunion.com
 hgwwnyelleiwxyi.su
@@ -21285,6 +21294,7 @@ kundenaktualisierungen.cc
 kunduhotelleri.ml
 kuneujomopqxnvv.ru
 kungfoodsbranch.asia
+kunlun999.cc
 kunststoffrecycling.space
 kunu-kunu.com
 kunyegrabsads.top
@@ -21872,6 +21882,7 @@ libcdn.org
 liberalis.duckdns.org
 liberaltraveller.blogspot.com
 liberfachista.duckdns.org
+libgyjka.top
 library-store.camdvr.org
 library-update.com
 libudi.oreversa.com
@@ -22052,6 +22063,7 @@ live.airemoteplant.workers.dev
 live.easyboxsync.com
 live.musicweb.xyz
 livecarnal.com
+liveghotbfg.top
 livehealths.com
 liveksz.top
 liveleak.cam
@@ -22753,6 +22765,7 @@ m185w.ylogi.ru
 m1lgr4u.ddns.net
 m1ngs1.ddns.net
 m1tis-apicookies.com
+m1xed.onl
 m23kemal1923.com
 m283xs7rz.mloteprac.ru
 m2d4berdzej8x1o.info
@@ -26446,6 +26459,7 @@ norpedf.xyz
 norpor.shop
 north-area.bbsindex.com
 north-star.vip
+northbridgeads.com
 northewsd.site
 northice.xyz
 northogden572.xyz
@@ -32703,6 +32717,7 @@ selltix.org
 selobaba31526982.com
 selonufiremul.online
 seltyrat.ddns.net
+selusogrowh.com
 selversink4.site
 semapisus.xyz
 semebit.online
@@ -32813,6 +32828,7 @@ sentel8ju67.com
 sentinelservices.net
 sentinelxdr.us
 sentineones.com
+sentry-34c.workers.dev
 sentry2.lx.netease.com
 senxqkrjyaupygj.ru
 senyoksanbenyokum.xyz
