@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115062
-# Last change: 2026-12-23 17:55:50 UTC (sync mode: delta)
+# Records: 115079
+# Last change: 2026-12-23 23:08:04 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -2188,6 +2188,8 @@
 321adedc.bdshe764d.shop
 321xz123123.duckdns.org
 32213212254122455122455224592.xyz
+32213212254122455122455224594.xyz
+32213212254122455122455224595.xyz
 323126332443620.com
 32323232.cloud
 323236464888481818.blogspot.com
@@ -9913,6 +9915,7 @@ arclrizimuyaneservisi.net
 arcmamsak.net
 arcmarcmyasdnamsx.net
 arcmrysunrshckcs.store
+arcmsyenedanismanlik.blogspot.com
 arcmtrmmsae.com
 arcmtynerndevumrksrv.net
 arcmuaynerrandevudcs.com
@@ -10300,6 +10303,7 @@ arzumindirimsiznle.store
 arzumindirimww.duckdns.org
 arzumindrimszznlex.com
 arzummaknneindrm.com
+arzumnasttw.com
 arzumndrtwtma.com
 arzumnstwneinle.com
 arzumnwtwinddr.com
@@ -27072,6 +27076,7 @@ datalogy.sa.com
 datanode.buzz
 dataoar.top
 datapush.shop
+dataquest.gifts
 datario.digital
 datarioks.com
 dataroid.auth-service.info
@@ -29228,6 +29233,7 @@ dijiitaalbbvvaa456.top
 dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvvaa23514.top
+dijiitalkanal23465744234.sbs
 dijiitalkanal452344234.sbs
 dijiitalkanal4563231.sbs
 dijiitallbbvvaa2351235.top
@@ -61780,6 +61786,7 @@ liveone-ppc.com
 liveonemusicalbumsppc.com
 liveoneonlinemusicservice.com
 liveplatform-tr.com
+liveplayzr.forum
 liveqz-post.com
 liverail.top
 liverpool-order.com
@@ -66169,6 +66176,7 @@ mhigcb.com
 mhilehrzmnrndvu.cfd
 mhilernduhlzi.cfd
 mhilernvduicnbrdamh.cfd
+mhilrndvulrim.cfd
 mhilrndvuzmni.cfd
 mhjr-s.com
 mhkasdmk34734awdzg.com
@@ -69856,6 +69864,7 @@ netkoruma-garanti.com
 netkoruma-kredibasvur.cfd
 netlabs.site
 netlurex.com
+netmotive.pro
 netmtvode.online
 netnokta1o1.org
 netplatform.com.tr
@@ -74907,6 +74916,7 @@ ozelbiralanaldim.com
 ozelbuguneozelbasvuru-binnce.tech
 ozelbutceonline.com
 ozelbyramkmpnyasibasvuru.net
+ozelekran9.abrdns.com
 ozelesatisagustoskazanci.online
 ozeletkinliklerisorgula.net
 ozelevent-devarackampanyasibasvuru.com
@@ -78556,6 +78566,7 @@ ppc-venture.com
 ppcchart-metric.com
 ppifra.top
 pplardandandan.sbs
+ppoop.duckdns.org
 ppowwerfulcourse.site
 ppp00oo3o0ooopp.duckdns.org
 pppprrdannnn.duckdns.org
@@ -81411,6 +81422,7 @@ query.company
 query.jackalapp.online
 query.twisstersystems.cloud
 querycommend.top
+querylab.space
 querynetwork.net
 questcannon.top
 questimprison.top
@@ -94371,6 +94383,7 @@ sulihamusic.com
 sulnaro.gifts
 sulphureclipse.top
 sultancicek.com
+sultnkoptkmartin.duckdns.org
 sultnz.com
 sultonahyouoaid8373.lt.emlnk.com
 sulufm.top
@@ -102978,6 +102991,7 @@ tvs-randvenuz.net
 tvs-randvenuz.online
 tvs-randvenuz.site
 tvs-randvenuzs.com
+tvs-randvenuzs.site
 tvsnsv.net
 tvtdshlse.net
 tvtdslasskerss.net
@@ -104973,6 +104987,7 @@ vakif.typeform.com
 vakif.urun-ilan.com.tr
 vakif2-bmwx3.com
 vakifaktivasyonmobil.gq
+vakifbanglar.xyz
 vakifbank-co.pages.dev
 vakifbank-com-tr.erkayinsaat.com
 vakifbank-hizlikredi.ga
@@ -110695,6 +110710,7 @@ www-profilime-bakanlar-kimler-com.tk
 www-profilimekimler-bakmis-com.tk
 www-quicktb-cepte-ayricaweb.myonlineportal.ch
 www-ran-d-vu.blogspot.com
+www-remaintb-vp22-nt1ry0.myonlineportal.ch
 www-requestwb-tb-cpt.myonlineportal.ch
 www-reviewweb-ayrica-cpttb.myonlineportal.ch
 www-robinhood.cweegpsnko.net
@@ -112082,6 +112098,7 @@ xn--yeniylaozelkampanyakatilim-online-d6e.live
 xn--yildizli-rnler-osbb.com.tr
 xn--yilmaz-ticaret-ile-rn-detayi-k7cb.com
 xn--yklememerkezinn-zvb.net
+xn--ylsonukampanyalar-cvc.xyz
 xn--yucuslar-skbb.shop
 xn--yucuslar182-yzbb.shop
 xn--yukseldoedvp-7mc.app
