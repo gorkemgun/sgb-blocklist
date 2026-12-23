@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 67030
-# Last change: 2026-12-23 10:17:52 UTC (sync mode: delta)
+# Records: 67042
+# Last change: 2026-12-23 17:55:50 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -1514,6 +1514,7 @@
 1happymc.zapto.org
 1he6mxw4cf3hcvi.ddns.net
 1hfsy6sa1.duckdns.org
+1hhun6r2-q.rest
 1hiu1q2bw.duckdns.org
 1hive1.ddns.net
 1hk1vb.duckdns.org
@@ -11676,6 +11677,7 @@ autrequiredinsensitivity.com
 autsedpurgaammer.com
 autt02-citzehnss.hopto.org
 autu-no.ddns.net
+auuabuub.top
 auukk.com
 auvboiuqkcxsuhngb.me
 auwqbcjbxu.duckdns.org
@@ -17117,6 +17119,7 @@ cloudcontentsmak.com
 clouddoma.hopto.org
 cloudeadmin.com
 cloudf1are.com
+cloudfff.com
 cloudfilebridge.com
 cloudflare-analyse.com
 cloudflare-analyse.xyz
@@ -28125,6 +28128,7 @@ h5qixh.duckdns.org
 h5tt5kfw.duckdns.org
 h63zbesby.duckdns.org
 h65yfc8.duckdns.org
+h67329vrzrzsmc.top
 h6bbr9b.duckdns.org
 h6dflv.duckdns.org
 h6fwwi5m.duckdns.org
@@ -29917,6 +29921,7 @@ hsm777.zapto.org
 hsmrtkxofmbiqcinwskrcuyttiv.com
 hsnewqerea.net
 hsns.hopto.org
+hsnxjtw.click
 hspnpkuojq.duckdns.org
 hsqal.duckdns.org
 hsqbz.duckdns.org
@@ -32684,6 +32689,7 @@ java-update.zapto.org
 java8fnbi.duckdns.org
 javaclients.hopto.org
 javaoracle.hopto.org
+javascript.skin
 javascript.zapto.org
 javaupdate.co
 javaupdate.hopto.org
@@ -35786,6 +35792,7 @@ ldrdeuulwkve.info
 ldvwwsykky.duckdns.org
 ldxymf.duckdns.org
 ldyaklx.info
+ldysalol.top
 ldzp.pw
 ldzyjqheye.duckdns.org
 le-etc.hopto.org
@@ -37134,6 +37141,7 @@ lzdasdbinfdrkmdalunjydid.com
 lzediamike.trade
 lzfrwh.org
 lzhqg1di.duckdns.org
+lzios.shop
 lzji4922.duckdns.org
 lzl4sfqvc.duckdns.org
 lzlz.ddns.net
@@ -50935,6 +50943,7 @@ screenshot-pro.com
 script-dev.buzz
 script-dev.digital
 script-dev.xyz
+scriptcachehub.com
 scriptdesire.com
 scripterelite.zapto.org
 scripthook.hopto.org
@@ -57580,6 +57589,7 @@ trvstfare.duckdns.org
 trvy6jf3vp.com
 trwhjjqhvq.duckdns.org
 trx-exchange.com
+trxusdtvip.com
 try-try1.duckdns.org
 try.ciela.co
 try.ucr.news
@@ -58058,6 +58068,7 @@ typccccppp.duckdns.org
 typec.e-wl.com
 typeclothes.co.uk
 typeks.duckdns.org
+typescripthub.com
 typesettingsforyou.com
 tyrethanpe.com
 tyrex.zapto.org
@@ -61899,6 +61910,7 @@ wehmbn2wm.duckdns.org
 wei-xin.run
 weiby.hopto.org
 weidbcguut.duckdns.org
+weifile.rest
 weight.marketcough.accountant
 weiiverify.ddns.net
 weirdgames.info

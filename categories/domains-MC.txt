@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42929
-# Last change: 2026-12-23 10:17:52 UTC (sync mode: delta)
+# Records: 42933
+# Last change: 2026-12-23 17:55:50 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -1056,6 +1056,7 @@
 44e645b3.top
 44lwr.uqauv.cn
 44tn3.ibater.ru
+45.145.12.163.sslip.io
 451sdz65vg4ds561v56sad1vsdf15sd156.site
 4545544m.com
 455008532.corolain.ru
@@ -1626,6 +1627,7 @@
 8970.ddns.net
 897midasgold.ddns.me
 89d65.naderiata0.com
+89fj.com
 8a7186awkjsdf.site
 8a77d.uqauv.cn
 8adiletasarim.com
@@ -24499,6 +24501,7 @@ mmbcddosbmxd.pw
 mmc.publicvm.com
 mmchj2.telorg.net
 mmdkif2qhgirix1.icu
+mmdsgn.com
 mmegi.co
 mmekl53412.com
 mmem5435.com
@@ -39452,6 +39455,7 @@ w4yn3st0ne.xyz
 w51w.worldassitencia.com
 w549c.rewhe.ru
 w7ywfw.info
+w809.com
 w839d9.l576yu.ru
 w85x7.eerabo.com
 w8818.vip
