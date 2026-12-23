@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 114994
-# Last change: 2026-12-22 22:05:26 UTC (sync mode: delta)
+# Records: 114997
+# Last change: 2026-12-23 02:30:09 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -5080,6 +5080,7 @@ acik-web-gir.casa
 acik.denizdenharikalarfirsatlari.online
 acik.my-homeip.net
 acikakinislemleri-kasimin.shop
+acikaktifekran.abrdns.com
 acikbasvrdenzbrysldnz.click
 acikbasvuru-agustosdenizdehayat.com
 acikbasvuru.online
@@ -15834,7 +15835,6 @@ bismillahkaliteyehosgeldiniz.duckdns.org
 bisopinulgen.top
 bisse.live
 bissell-turkiye.com
-bist.youthside.co
 bistbobette.site
 bistress.sbs
 bisulfid.com
@@ -42875,6 +42875,7 @@ govbrs.com
 govcia.ru
 govct.tr
 govcza.homes
+govee-turkiye.com
 govegm.my.id
 goverbarrier.top
 govermentsecintro.com
@@ -69758,6 +69759,7 @@ netabonelikbasvurusu.net
 netbakis.digital
 netbasvurumerkezi.com
 netbasvurunokta.com
+netcraft.gifts
 netcraftio.com
 netdigitalturk.com
 netdocusign.kecifang.net
@@ -96531,6 +96533,7 @@ tcbmtrtr887.com
 tcbmtruygulama6.com
 tcbmuygulamapandemigirisiniz78.com
 tcbrtm5.com
+tcbsvr.com
 tcbtk.com
 tcbtk.org
 tccbmctrhazinegovtrc8262.com
@@ -113293,6 +113296,7 @@ yilbasikapinakadarkampanyalar.com.tr
 yilbasikapinakadarkampanyalar.online
 yilbasikatilim-kampanyasifirsatindasimdi.tech
 yilbasikis2024kis.online
+yilbasikuruyemiscisi.com
 yilbasikutlamalar.com
 yilbasinaozel-carkcevir2024.cloud
 yilbasinaozel.com
@@ -113796,7 +113800,6 @@ youtharbitrate.top
 youthfulrotten.top
 youthfultopple.top
 youthpraise.click
-youthside.co
 youthsyndicate.top
 youtube-vision.com
 youtube-vision.world
