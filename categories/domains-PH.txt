@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115079
-# Last change: 2026-12-23 23:08:04 UTC (sync mode: delta)
+# Records: 115083
+# Last change: 2026-12-24 03:23:13 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -11692,6 +11692,7 @@ aviskiralamalar724.site
 aviskiralikaraba.com
 aviskiralikaracfilosu.online
 aviskiraoto.online
+aviskocotomotiv.com
 aviskocrentacar.com
 aviskocturkiye.com
 aviskurumsalotokoc.com
@@ -46026,6 +46027,7 @@ hayatsizcheck.xyz
 hayattaiyilikler.com
 hayattmucadele.org
 hayatustasi.com
+hayatvegundemakisi.live
 hayatverir.com
 hayatveyasamportali.online
 hayatyasamakicindegerr2025.com
@@ -74916,6 +74918,7 @@ ozelbiralanaldim.com
 ozelbuguneozelbasvuru-binnce.tech
 ozelbutceonline.com
 ozelbyramkmpnyasibasvuru.net
+ozelekran4.abrdns.com
 ozelekran9.abrdns.com
 ozelesatisagustoskazanci.online
 ozeletkinliklerisorgula.net
@@ -96267,6 +96270,7 @@ tarmkooponlnvcntr.blogdns.com
 tarmkooponlnvcntraikato.cechire.com
 tarmkooponlnvcntrcanik.blogdns.com
 tarmkooponlnvcntrcanikz.blogdns.com
+tarmkooponlnvctranikzli.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
