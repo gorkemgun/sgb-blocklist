@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115190
-# Last change: 2026-12-24 18:51:25 UTC (sync mode: delta)
+# Records: 115204
+# Last change: 2026-12-24 23:31:30 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -2485,6 +2485,7 @@
 421482142131.sbs
 42213212254122455122455224590.xyz
 42213212254122455122455224592.xyz
+42213212254122455122455224594.xyz
 4226541e-3.b-cdn.net
 4232195182321.cloud
 42323322.cloud
@@ -8700,6 +8701,7 @@ anonymouscomet.top
 anotherepidemic.top
 anotherrpq.com
 anpagros.com
+anpagross-online.dns.army
 anpagross.it.com
 anpagross.online
 anpagross.website
@@ -10484,6 +10486,7 @@ asdvdssdgagergea.shop
 asdzxbqykle.net
 asedaslilosokuhu.lol
 aseftanri.store
+aselaolaka.432422343242.sbs
 aselaolaka.7875653454356.sbs
 aselcicekcilik.com
 aselsan-ai.sbs
@@ -14082,6 +14085,7 @@ beamusdt.top
 beamversatile.cn
 beanappeasement.top
 beanrabbit.top
+bearbacv.giize.com
 bearbrandservice.com
 beardpremise.top
 beardtenure.top
@@ -21540,6 +21544,7 @@ chseplastics.com
 chteng.workers.dev
 chuangshijia.com.cn
 chujianduimaquanhuigongchangmogu.top
+chulisuelta.com
 chunkmortality.top
 chunzaller.net
 churchintrigue.top
@@ -59483,6 +59488,7 @@ koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
 koopremygunlr.duckdns.org
 kooprmarktctvbv.blogdns.org
+kooprmarktrk.blogdns.org
 koopt.cyou
 koopt.tr
 kooptkabsntremy.duckdns.org
@@ -63297,6 +63303,7 @@ macriftan.rf.gd
 macromaxi.xyz
 macrotech.space
 mactation.com
+macvbdber.giize.com
 madaffirm.top
 madalyalarim.com
 madamderegulation.top
@@ -70154,6 +70161,7 @@ newsdeladanete.duckdns.org
 newsdelta.org
 newsdelta.world
 newsdigestdesk.com
+newsdranedelarte.duckdns.org
 newseasonteam.com
 newsenrsdxc.net
 newsersvsdwe.net
@@ -73387,6 +73395,7 @@ online-sozlesme.odeme-birimi-15.sbs
 online-sozlesme.r-onayllservishizmeti.com
 online-t-o-k-i-bsrv.com
 online-takip-yurticikargo.com
+online-teb-bsvr.my-homeip.de
 online-teb-promosyon.my-homeip.de
 online-teb.my-homeip.de
 online-teknossa.com
@@ -96339,6 +96348,7 @@ tarmkoopmarkltcv.blogdns.org
 tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
+tarmkoopmarksgv.blogdns.org
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com
@@ -96370,6 +96380,7 @@ tarmkooponlnvcntrcanik.blogdns.com
 tarmkooponlnvcntrcanikz.blogdns.com
 tarmkooponlnvctranikzli.blogdns.com
 tarmkooponlnvctrankzlikq.blogdns.com
+tarmkooponlnvctrnzlciyk.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -96381,6 +96392,7 @@ tarmkopermarket.blogdns.com
 tarmkopmafrketonl.blogdns.com
 tarmkopmarkvcc.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
+tarmkopmsrkdf.is-a-llama.com
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
 tarmkoppmarkonlsitecuk.blogdns.com
@@ -110681,6 +110693,7 @@ www-denizbank-at.translate.goog
 www-denizgov-banka-online.ml
 www-deployteb-ayricalikli-dunya.myonlineportal.ch
 www-detail-cptb-ayrica.myonlineportal.ch
+www-detailog-cpt0-ay2r0calk.myonlineportal.ch
 www-detailtb-seeweb-cepte.myonlineportal.ch
 www-detaycepte-ayrica.myonlineportal.ch
 www-detaytb-cepte-gir.myonlineportal.ch
@@ -110827,6 +110840,7 @@ www-reviewweb-ayrica-cpttb.myonlineportal.ch
 www-robinhood.cweegpsnko.net
 www-robinhood.fflroyalty.com
 www-robinhood.taensa.com
+www-safetyntb-cptwpt1-ayrc.myonlineportal.ch
 www-saglikbakanligi.hediyeli-datapaketim.online
 www-sahibinden-tr.com.tr
 www-sahibinden-w.com.tr
