@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 67044
-# Last change: 2026-12-24 11:37:26 UTC (sync mode: delta)
+# Records: 67048
+# Last change: 2026-12-24 18:51:25 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -31552,6 +31552,7 @@ integratedsso.com
 intel-api.com
 intelchip.org
 intelglobe.hopto.org
+intelij.cv
 intellectproactive.com
 intelsat.ddns.net
 intemet.work
@@ -39672,6 +39673,7 @@ mooxx.ddns.net
 mopg.top
 mopjhemonh.duckdns.org
 mopo3.net
+mops.to
 moputavsrdfrxnopyr.ddns.net
 mopyutr.ddns.net
 morakosata.top
@@ -39967,6 +39969,7 @@ msgahost.net
 msgbox.zapto.org
 msharedoc.ddns.net
 msharedocs.ddns.net
+msicenterservice.com
 msif7xmma.duckdns.org
 msiohagtakok.duckdns.org
 msissey.duckdns.org
@@ -64024,6 +64027,7 @@ xhq9g2h7.duckdns.org
 xhqd.pw
 xhshufshmnih.org
 xhudmoatur.duckdns.org
+xhwlkj.icu
 xhxekeyncfby.info
 xhy716b.duckdns.org
 xhylukxrs.asia

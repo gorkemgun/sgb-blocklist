@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 42933
-# Last change: 2026-12-23 17:55:50 UTC (sync mode: delta)
+# Records: 42985
+# Last change: 2026-12-24 18:51:25 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -300,6 +300,8 @@
 12jyyu06.com
 12lolilop12.ddns.net
 12mh.ddns.net
+12shu20.oss-cn-hongkong.aliyuncs.com
+130-94-15-198.sslip.io
 1303798796.corolain.ru
 1309463087.corolain.ru
 1316630652.dfgqdsd.ru
@@ -363,6 +365,7 @@
 16-254willisstreet.com
 1604.ddns.net
 1641177891.dfgqdsd.ru
+166bank.com
 168-gov.info
 1681683130.website
 16868138130.space
@@ -391,6 +394,7 @@
 17kp.xyz
 18-22-59.com
 18.hhpp666.xyz
+18.sandsm1v5.club
 18.ushop168.cc
 180.ip.ply.gg
 1818269521.corolain.ru
@@ -1677,6 +1681,7 @@
 8yz14ajtw7rg9gqv4d14x0mee1zx9sqg35.click
 900xw.candid1.com
 909nu3dx3rgk13.com.de
+90f710ea.asdad34ds.top
 90mil.duckdns.org
 914229338.dfgqdsd.ru
 918tj.ndshomei4.com
@@ -1950,6 +1955,7 @@ a1k8h2xendd.info
 a1t9y1xendd.info
 a1x9olmp3gh9jox6.k414e.ru
 a1z1h2xendd.biz
+a2.liaotiang.cn
 a2.pc6.com
 a2.xlopz.cn
 a24z88xiqo8m3d3lo.33x4k.ru
@@ -2337,6 +2343,8 @@ ad-guardian.world
 ad-scope.world
 ad.mobnv.com
 ad.scgawj.com
+ad1.trxenergy-receive.com
+ad17.icu
 ad1a6d1a6da.digital
 ad1x7.mea5ms.com
 ad3g.com
@@ -2432,6 +2440,7 @@ admi2fib4exit.com
 admicrosoft.com
 admin-desk.in
 admin.168.bot
+admin.akak.uk
 admin.benefitsnotebook.com
 admin.catcoinglobal.top
 admin.chunhuating.best
@@ -2440,6 +2449,7 @@ admin.fjbjwgyuyftg.qpon
 admin.hbwney.com
 admin.niaotong2.top
 admin.rathat.live
+admin.rkios.3372.one
 admin.xiongmaocs.help
 admin.xiongmaocs.mom
 admin.xiongmaocs.pics
@@ -4133,6 +4143,7 @@ appleking.top
 applemacios.com
 appler.kozow.com
 applevelocity.xyz
+applewallet.ddnss.de
 appliancehorses.info
 application-api.xyz
 application-review.org
@@ -5358,6 +5369,7 @@ banzinc.xyz
 bao-universe.com
 baolehome.com
 baomoi.vnptnet.info
+baopoapi.icu
 baoxis.cc
 baoyuw2s.s3.ap-southeast-1.amazonaws.com
 bapwykmtq.com
@@ -6317,6 +6329,7 @@ blwcd.com
 blxlmexcfkqtfbf.cn
 blyatbitch.redirectme.net
 blzmuoi.com
+bm2kaq1aqt5thfl.icu
 bmap.top
 bmapps.org
 bmhha.ddns.net
@@ -7170,13 +7183,17 @@ c1t1rc595.xyz
 c1v9j2pahfi8w1f.biz
 c1v9l8s6yei8w1f.info
 c2-51-20-36-117.eu-north-1.compute.amazonaws.com
+c2.baobeihuijia.cyou
 c2.installscenter.com
 c2.ios.catcoinglobal.top
+c2.ios8get.com
 c2.saintpetersburgresident.ru
 c2.shopreviewt.top
+c2.sould.me
 c2.tralalarkefe.com
 c233o.mylogin365.com
 c23nu.uqauv.cn
+c288888.vip
 c2eea1xybf0l2jlv8sn.com
 c3d189430.com
 c3p0solutions.com
@@ -7902,6 +7919,7 @@ certralldspatch.top
 cerygjpmfyrtcrv.cn
 ces2lase2.site
 ceshi.mejsc4.com
+ceshi.xyxy.shop
 ceshi666.xkun.cc
 ceskkpoostaa.beauty
 ceskkpoostaa.monster
@@ -11360,6 +11378,7 @@ doorbehindentirerelationship.com
 doordash-support.com
 doortodelivery.com
 doorvpn.com
+doosss.com
 dopetrip.top
 dopolijakom.weebly.com
 dopworld.weebly.com
@@ -11677,6 +11696,7 @@ ds-aksb-a.likescandy.com
 ds.hxdgcx.online
 ds.vdcvn.com
 ds.xrayccc.top
+ds1.1658.top
 ds12.ng
 ds51f5ds1f.digital
 ds847f.tcgwl.ru
@@ -15981,6 +16001,7 @@ good2-led.com
 goodapps.top
 goodbadgood.ddns.net
 goodclassic.weebly.com
+gooddowning.com
 goodenhancerblocker.site
 goodfreightthailand.com
 goodgrace101.chickenkiller.com
@@ -17939,6 +17960,7 @@ i-like-dicks.pirate
 i.binaner.com
 i.hiyo19tv.com
 i.homelove19.com
+i.kuaipan.my
 i.lovehome19.com
 i.loves19.com
 i.mloves19.com
@@ -18987,9 +19009,12 @@ iolio.top
 iomsape.com
 ionoslaba.com
 iontiltyro.baroxylkin.ru
+iooss.cfd
 iopfrmffsfomyxk.cn
 iorestore.com
 ios-hack.icu
+ios.1cvz2jmnbfnhnax.icu
+ios.jiedian.cfd
 ios.msg
 ios.teegrom.top
 ios.test
@@ -18999,6 +19024,7 @@ ios33.crowdsec.site
 ios99.crowdsec.site
 iosadmin.wanyebao.cn
 iosapi.uutv.fun
+iosc2.aimafu.cn
 ioscx.wanyebao.cn
 iosfc.com
 iosxq.top
@@ -20342,6 +20368,7 @@ kannabisthailand.com
 kannat.ns01.us
 kapalikes.com
 kapata-arkeologi.kemdikbud.go.id
+kapi.lvk80.xyz
 kapindabirkoleeee.cyou
 kapital-news.com
 kapkarabirseyvarburda1.com
@@ -21520,9 +21547,11 @@ lanadelrey.top
 lancasternh.com
 lancesaa33.xyz
 lancheck.net
+land.195yum1kwg50a2vslav.org
 land.777bingos.xyz
 land.77bingos.com
 land.bingo777.now
+land21.fvbonk.buzz
 landogolds532.xyz
 landoncervantes123.top
 landonlive.com
@@ -21666,6 +21695,7 @@ lcyaolu.com
 lczkgnydf.com
 lczoht.com
 ld-me.cfd
+ld.reeow.com
 ldcyr.com
 ldfidfa.pw
 ldhqi4.fun
@@ -22424,6 +22454,8 @@ lotipoti.xyz
 lottostuff.net
 loturam.ru
 lotussed.2waky.com
+lou2.azzzz8.com
+lou3.azzzz8.com
 loud2135.xyz
 louispasteur.app
 loukpin.xyz
@@ -26363,6 +26395,7 @@ nobleman123.ddns.net
 noblico.net
 nobrains.localto.net
 noc-service-streamer.com
+nockix.com
 nocturn.fi
 nodab.ddns.net
 node-js.prentiva99.info
@@ -27922,6 +27955,7 @@ p6nkq.ga
 p6nkq.ml
 p6nkq.tk
 p7ersonbro.com
+p8m3ykwn5jqrxz4.icu
 p8tebfel.getenjoyment.net
 p9n89.onsens13.com
 pa-crtdomain.info
@@ -28064,6 +28098,7 @@ panel-redirect.online
 panel-sms.top
 panel-spectrum.net
 panel.allthe.site
+panel.goicu.top
 panel.newoneok.top
 panel.rasaanah-iiis.org
 panel.sancakcheck.com
@@ -28806,6 +28841,7 @@ pjflgk.com
 pjirpntioqogriq.ru
 pjmlwa.com
 pjnbadfjandkadm3kd.com
+pjniosdaou.com
 pjoao1578pro2.site
 pjohconstruccionescpaz.com
 pjonng7a.j10sd.com
@@ -29913,6 +29949,7 @@ pzsgnxfry.com
 pzuoqw.com
 pzvfc.com
 pzxyhbdlm.com
+q.znnk.shop
 q0.wf
 q1ls1ho9x7wsxlu.icu
 q43n4.4k01.com
@@ -30363,6 +30400,7 @@ qwwqqwqwqwqwptyftyrananc.xyz
 qwwqqwqwqwqwptyftyrbkalas.xyz
 qwwqqwqwqwqwptyftyrtatasda.xyz
 qwwrffhmthhkryu.ru
+qwwweeeqq.oss-ap-southeast-3.aliyuncs.com
 qwxniwspl.io
 qxagkkjpphdreyw.ru
 qxnkrtp.com
@@ -30639,6 +30677,7 @@ rawinzinbil66.clienteascindig.world
 rawnotepad.com
 rawtext.host
 raxelpak.com
+ray456.top
 rayhaanwilks1.site
 raysilkman.com
 rayslogs.ml
@@ -30747,6 +30786,7 @@ realmengame.com
 realmoreupload.com
 realsimple.sbs
 realtek31.ddns.net
+realtime.ngeeann.zip
 realtradebot.icu
 realty.yourpgcountyliving.com
 realyogawear.store
@@ -32263,6 +32303,7 @@ savorfullpoints.com
 savrulmazsokak44.com
 savvytree583.weebly.com
 sawaaa.zapto.org
+sawadica.cc
 sawip.ddns.net
 sawitupnew.expackplc.club
 sawqv.com
@@ -35327,6 +35368,7 @@ sys-tools.cfd
 sys-update-check.top
 sys.688.org
 sys.traceroute.vip
+sys.usdtoerc20.com
 sysbinder.xyz
 sysbreaker.duckdns.org
 syscom.com.skies.tw
@@ -40067,6 +40109,7 @@ willmam.com
 wilyam30.ddns.net
 win-apu.ddns.net
 win-wingift.com
+win.0ciikq82ilheqh3-no7ta1b.cfd
 win01.xyz
 win03.xyz
 win08.zapto.org
@@ -40471,6 +40514,7 @@ wps-cn.com
 wps.wpsonline.co
 wpseed.com
 wpsock.com
+wpsw666a.com
 wptium.com
 wpurgqedb.com
 wpvsncqzsi.lancegravityg.ru
@@ -40919,6 +40963,7 @@ www.testeu777.top
 www.tgmml.ml
 www.theathleticcos.com
 www.three-login.xyz
+www.tianxianbaobao007.vip
 www.tivi2.com
 www.topinoxsenegal.com
 www.transip.pw
@@ -40927,6 +40972,7 @@ www.trumc.xyz
 www.txherz.icu
 www.tzsafe.com
 www.urdnz.cf
+www.usto2.icu
 www.v4shelp.top
 www.valex-dz.com
 www.vanillacard.one
@@ -40968,6 +41014,7 @@ www.yomka.ml
 www.youpilot.org
 www.yuktu.ml
 www.yx52.pw
+www.zhaocaojinbao.com
 www.zhwanjie.com
 www.zvdeasa.icu
 www1.gggatat456.com
@@ -41021,6 +41068,7 @@ x-homevideo2401.cf
 x-sso.com
 x-vpn.ug
 x-ya.ru
+x.appleios.icu
 x.eredirected.xyz
 x.eredirected.xyz.ph
 x.ofo.ac
@@ -41329,6 +41377,7 @@ xlxl.f3322.org
 xlxlaopqyxcfjew.ru
 xlxle.ddns.net
 xlxxy.com
+xlysapp.com
 xlysomz.com
 xlzs.cc
 xm65lwf0pr2e.workers.dev
@@ -41569,6 +41618,7 @@ xxinc-media.oss-cn-shenzhen.aliyuncs.com
 xxjij.com
 xxkhr1iuvw3de.xyz
 xxkkjyb2uxbye.xyz
+xxkren.hkg.bcebos.com
 xxl17z.dnslog.cn
 xxlxali.ddns.net
 xxnbvb.quest
@@ -42780,6 +42830,7 @@ zovwowgyl.spoticualpe1970.workers.dev
 zowiabgex.com
 zowsifcfmlj.org
 zp9u2sk8nz5.com
+zpalmd178-1431217372.cos.ap-jakarta.myqcloud.com
 zpeifujz.top
 zplbrx.com
 zpmbnoxf.crazydocuments.com
@@ -42818,6 +42869,7 @@ zsernfl.com
 zsf.red
 zsgnlc8k.ru
 zsiwvo.com
+zsldy.raccoonwhere29j.org
 zsqwwxcgtyu.cf
 zsqwwxcgtyu.ml
 zswphyrjfa.duckdns.org

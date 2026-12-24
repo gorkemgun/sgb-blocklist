@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution IP (MI)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MI
-# Records: 199
-# Last change: 2026-12-20 22:30:11 UTC (sync mode: full)
+# Records: 200
+# Last change: 2026-12-24 18:51:25 UTC (sync mode: delta)
 0x666.info
 1235saddfs.icu
 20gbhediyemiz.com
@@ -198,6 +198,7 @@ xoilacxe.co
 yasklehahapirtes.com
 yygp4pdh.apexharvestor.digital
 z.hxhk.cc
+zongkun.cc
 zxcvz.net
 zyber-i.com
 zynaris.io
