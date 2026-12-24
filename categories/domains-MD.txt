@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 67042
-# Last change: 2026-12-23 17:55:50 UTC (sync mode: delta)
+# Records: 67044
+# Last change: 2026-12-24 11:37:26 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -26039,6 +26039,7 @@ gaawvazzne.duckdns.org
 gab992p.duckdns.org
 gabana14.duckdns.org
 gabengpay.com
+gabimaru.live
 gablocokotenzent.zapto.org
 gabnskfzvp.duckdns.org
 gabrielleaugustine.net
@@ -35618,6 +35619,7 @@ lancolombia.org
 land-atlanta.net
 land-create.com
 land-pipe-spray.com
+land.k8n8.shop
 landdjoskull.zapto.org
 landdumpycolorwskfw.shop
 landing-page-copywriting-marketing-analytics-solana-astro-nuxt.surge.sh

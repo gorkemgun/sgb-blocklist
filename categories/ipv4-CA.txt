@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - IPv4 address - Cyber Attack (Port Scan, Brute Force etc.) (CA)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=ip&desc=CA
-# Records: 1306
-# Last change: 2026-12-23 17:55:50 UTC (sync mode: delta)
+# Records: 1307
+# Last change: 2026-12-24 11:37:26 UTC (sync mode: delta)
 1.162.7.130
 1.220.95.214
 2.27.160.29
@@ -711,6 +711,7 @@
 134.209.103.208
 134.209.146.186
 134.209.252.157
+136.0.57.36
 137.184.105.192
 137.184.226.250
 137.220.134.223
