@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 43058
-# Last change: 2026-12-24 23:31:30 UTC (sync mode: delta)
+# Records: 43068
+# Last change: 2026-12-25 14:50:21 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -390,6 +390,7 @@
 1770000000.xyz
 178.landexuan.site
 1783804155.dfgqdsd.ru
+179-43-183-154.sslip.io
 17c45148.top
 17kp.xyz
 18-22-59.com
@@ -1718,6 +1719,7 @@
 93deity.consentesto.ru
 93dhmp7ipsp.com
 93f4dd91315c84da.com
+93ymtz.dnslog.cn
 940598.com
 943275330.dfgqdsd.ru
 946aaa.net
@@ -4130,6 +4132,7 @@ app12345678.cyou
 app1mel.click
 app2mel.click
 app3mel.click
+app9090.meitosogyo.dpdns.org
 apparatus3432.xyz
 apparatustruck.xyz
 appbrxxbr.top
@@ -7208,6 +7211,7 @@ c1t1rc595.xyz
 c1v9j2pahfi8w1f.biz
 c1v9l8s6yei8w1f.info
 c2-51-20-36-117.eu-north-1.compute.amazonaws.com
+c2.179.43.183.154.sslip.io
 c2.baobeihuijia.cyou
 c2.fvbonk.buzz
 c2.installscenter.com
@@ -7218,6 +7222,7 @@ c2.shopreviewt.top
 c2.sould.me
 c2.tralalarkefe.com
 c2.vpnhub.it.com
+c2.wesszaoopepekudo.tech
 c233o.mylogin365.com
 c23nu.uqauv.cn
 c277777.vip
@@ -12223,6 +12228,7 @@ edevlet-sosyaldestek.com
 edevvlett-des-tekk.com
 edfsg.icu
 edfwn923sfdml237vm90sdl23k.com
+edge.0x07.tech
 edge568.xyz
 edgecloudc.com
 edgekey.live
@@ -16240,6 +16246,7 @@ gqlgzcvnggaxsqunk8.com
 gqmasbdc.com
 gqmaztf.in
 gqnzu.com
+gqocy-216-164-49-117.free.pinggy.net
 gqrmaz.com
 gqsbtieku.com
 gqsqwk.com
@@ -26777,6 +26784,7 @@ nufliy.com
 nuhcld.com
 nuihuw.top
 nujtec.shop
+nukerat29.duckdns.org
 nulekz.com
 nuljjjnuli.org
 nullbytes.duckdns.org
@@ -29460,6 +29468,7 @@ prettyposseapparel.com
 prettyshluk.icu
 prevalentrat.ddns.net
 preview.jpainting.ca
+previous-ideally-parade.ngrok-free.dev
 previous.petsquickscan.com
 previousthrill.site
 prey.fit
@@ -40013,6 +40022,7 @@ wesir.net
 wesooo.no-ip.biz
 wespeaktruthtoman.sytes.net
 wespeaktruthtoman12.sytes.net
+wesszaoopepekudo.tech
 westbeast.monster
 westchesterhomesource.com
 westernuniunobanc.xyz

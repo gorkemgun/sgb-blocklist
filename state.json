@@ -1,38 +1,38 @@
 {
   "layout": 3,
-  "last_run": "2026-12-25 06:17:38",
+  "last_run": "2026-12-25 14:50:21",
   "last_full": "2026-12-25 06:17:38",
-  "last_mode": "full",
-  "date_gte": null,
-  "newest_record_date": "2026-12-25 06:12:59.518945",
+  "last_mode": "delta",
+  "date_gte": "2026-12-25 00:17:38",
+  "newest_record_date": "2026-12-25 14:44:07.623196",
   "fetched": {
-    "domain": 487970,
-    "url": 6927,
-    "ip": 19493,
-    "ip6": 6,
+    "domain": 91,
+    "url": 0,
+    "ip": 33,
+    "ip6": 0,
     "ip6net": 0
   },
   "counts": {
-    "domains.txt": 487925,
+    "domains.txt": 488012,
     "urls.txt": 6927,
-    "ipv4.txt": 19493,
+    "ipv4.txt": 19526,
     "ipv6.txt": 6,
     "ipv6net.txt": 0,
-    "url-list.txt": 514351,
+    "url-list.txt": 514471,
     "domains-from-urls.txt": 3305
   },
   "category_counts": {
-    "categories/domains-BP.txt": 261482,
+    "categories/domains-BP.txt": 261491,
     "categories/domains-CA.txt": 186,
-    "categories/domains-MC.txt": 43058,
+    "categories/domains-MC.txt": 43068,
     "categories/domains-MD.txt": 67049,
     "categories/domains-MI.txt": 200,
     "categories/domains-MU.txt": 759,
-    "categories/domains-PH.txt": 115208,
+    "categories/domains-PH.txt": 115276,
     "categories/ipv4-BP.txt": 106,
     "categories/ipv4-CA.txt": 1316,
-    "categories/ipv4-MC.txt": 12671,
-    "categories/ipv4-MD.txt": 486,
+    "categories/ipv4-MC.txt": 12703,
+    "categories/ipv4-MD.txt": 487,
     "categories/ipv4-MI.txt": 4215,
     "categories/ipv4-MU.txt": 64,
     "categories/ipv4-PH.txt": 635,
@@ -45,17 +45,20 @@
     "categories/urls-PH.txt": 272
   },
   "delta_vs_previous": {
-    "domains_added": 4,
+    "domains_added": 87,
     "domains_removed": 0
   },
   "changed_files": [
+    "categories/domains-BP.txt",
+    "categories/domains-MC.txt",
     "categories/domains-PH.txt",
+    "categories/ipv4-MC.txt",
+    "categories/ipv4-MD.txt",
     "domains.txt",
+    "ipv4.txt",
     "url-list.txt"
   ],
-  "skipped": {
-    "domain": 4
-  },
+  "skipped": {},
   "api": "https://siberguvenlik.gov.tr/api/address/index",
   "generator": "scripts/sgb_sync.py"
 }
