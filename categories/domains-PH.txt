@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115204
-# Last change: 2026-12-24 23:31:30 UTC (sync mode: delta)
+# Records: 115208
+# Last change: 2026-12-25 06:17:38 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -31892,6 +31892,7 @@ e-onlinebasvuru.digital
 e-onlineiadeportali.tk
 e-onlinem.com
 e-onlinemagaza.com.tr
+e-onlinesbm.org
 e-ortaksbayis.net
 e-pandemi-heemen-simdi-al.xyz
 e-pandemi-hemen-simdii-al.xyz
@@ -52715,6 +52716,7 @@ infosync.top
 infosysdata.store
 infosystem5234.world
 infotelegram.org
+infoterix.com
 infotrsk.casa
 infoupdatefebruary.com
 infoview.online
@@ -72555,6 +72557,7 @@ odetraffkt21osde.net
 odexme-ivdvergiler1.gq
 odeyetkisizde.com
 odeyip-al.com.tr
+odgiris.app
 odgiris.com
 odinbabamyerin.shop
 odincheck.xyz
@@ -99162,6 +99165,7 @@ togg.lat
 togg.life
 togg.live
 togg.lol
+togg.netlify.app
 togg.onsatisbasvur.com
 togg.pro
 togg.satisonbasvuru.com
