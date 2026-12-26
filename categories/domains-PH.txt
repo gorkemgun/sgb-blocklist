@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115336
-# Last change: 2026-12-25 20:36:00 UTC (sync mode: delta)
+# Records: 115340
+# Last change: 2026-12-26 01:15:43 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -29303,6 +29303,7 @@ dijiitaallbbvaa791102.top
 dijiitalbbvvaa23514.top
 dijiitalkanal22342344234.sbs
 dijiitalkanal23465744234.sbs
+dijiitalkanal2424714.sbs
 dijiitalkanal452344234.sbs
 dijiitalkanal453426542631.sbs
 dijiitalkanal4563231.sbs
@@ -88305,6 +88306,7 @@ sendeburadagrantiniall.net
 sendeburadakal.net
 sendeburadakalbenimle.net
 sendeburadanhizlicaal.com
+sendeburadanuzagagitme.com
 sendeburdanbakbize45.ink
 sendedestekol.com
 sendedurdesiddete.web-tr.xyz
@@ -99279,6 +99281,7 @@ togg.best
 togg.cam
 togg.casa
 togg.cc
+togg.geostatix.com
 togg.lat
 togg.life
 togg.live
@@ -107042,6 +107045,7 @@ vlvlvlvlvl1.sbs
 vlvlvlvlvl3.sbs
 vmblislmgirism.com
 vmdopx.top
+vmkgame3.xyz
 vmkinc.site
 vmvcif.top
 vn1rml.cyou
