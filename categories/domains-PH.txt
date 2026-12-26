@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115432
-# Last change: 2026-12-26 14:56:29 UTC (sync mode: delta)
+# Records: 115467
+# Last change: 2026-12-26 19:26:32 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -443,6 +443,7 @@
 101-kasimozel.com.tr
 101-klimaozel.com.tr
 101-kstra.s3.eu-north-1.amazonaws.com
+101-mobil-alisveris-online-extra-siparis-indirim-tr.vzz03331.site
 101-mobil-alisveris-online-tr.kasim-ozel.online
 101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
 101-mobil-alisvers-online-ozel-tr.sponsorda.online
@@ -492,6 +493,7 @@
 101-mobilde-sadece-online-ozel-alisveris-indirimleri-tr.payssepet.site
 101-ocak-indirimleri.net
 101-online-alisveris-tr.cebinde-giris.online
+101-online-extra-alisveris-pazar-ozel-store-tr.der034.site
 101-online-extra-siparis.mobilservisde.online
 101-online-mobil-ozel-extra-tr.alisverisdemobilde.store
 101-pazar-zamani.com
@@ -6339,6 +6341,8 @@ ahlatcihizli.online
 ahlatcihizli.shop
 ahlatcimenkuldegerler.xyz
 ahlatcimenkulkiymetler.com
+ahlatcimenkulonline.com
+ahlatcimenkultr.com
 ahlatcionline.com
 ahlatciyatirim.co
 ahlatyatirim.com
@@ -6948,6 +6952,7 @@ aksanal.site
 aksandaal.com.tr
 aksandaal.online
 aksandaal.xyz
+aksarackiralama.com
 aksatrafiksigorta.com.tr
 akseninyaninda.xyz
 aksesmuhiddin.xyz
@@ -7733,6 +7738,7 @@ aliveintrinsically.top
 aliveris-sadece-mobile-ozel-tr.alisverisdeyiz.store
 alivesensational.top
 aliviateconmigo.com.co
+aliyecicek.com
 alizade.com.tr
 alkalinealive.net
 alkyldhizmet.com
@@ -9215,6 +9221,7 @@ aps-agrra-lt.myonlineportal.ch
 aps-aworld-aty.myonlineportal.ch
 aps.one-view-truist.cc
 apslmonest.duckdns.org
+apsojdfoisdjfads.store
 apssainikschoolinrajasthan.com
 apswpdpawepwpe.sbs
 aptappendix.top
@@ -10432,6 +10439,7 @@ asdboloa.com
 asdcgfdscax123xsada.cfd
 asddas.shop
 asddasdfasfasf.click
+asddsadsadsadsatwea.store
 asddsdesdsdfsfdfebimcell444.net
 asddsxdsazsd.net
 asdedfvbnmhytrdfsewqasfgvbndgswtghytsdaeswbvn.website
@@ -10559,6 +10567,7 @@ asfaswrsdf.online
 asfdasfasf.xyz
 asfdcsadfvds.duckdns.org
 asfdsafdsadfasdfads.store
+asfdsagfadgfdasfsadfas.store
 asffsafsfsa.net
 asfgashjfgahjsfgashjfgashjfasghjasjhasgjh.cfd
 asfgaxq.sbs
@@ -11971,6 +11980,7 @@ avsotomobilkirala.com
 avsotomobilmerkezi.com
 avsotomobiltr.com
 avsotomotivkirala.com
+avsotomotivtr.com
 avsotomotivturkiye.com
 avsotorentacar.com
 avsotorentacar.online
@@ -12476,6 +12486,7 @@ babalaraliskinn.click
 babalarapro.biz
 babalarbasladi01.duckdns.org
 babalarburda.xyz
+babalardanparagelirbabaladan.duckdns.org
 babalarfirar.pw
 babalargununecokeozel20gbhediye.com
 babalarjet.pro
@@ -14811,6 +14822,7 @@ bigpara-hissealsat.com
 bigtakip.com
 bigtakip.net
 bigtakipci.com
+bihtercicek.com
 biiesnfsvics.sbs
 biijimcll.com
 biikingcoonfirmation.com
@@ -16095,6 +16107,7 @@ bizede-bu-guzel-zamani-gosterirsen-olacak.com
 bizegelgidelimelele.net
 bizegelin.net
 bizegelinoylegidin.net
+bizekimsevuramaz.cfd
 bizendra.com.np
 bizepayimiziverceksin.shop
 bizeulasin.club
@@ -27220,6 +27233,7 @@ davahzmgov.com
 davalayap.com
 davalidosyam.com
 davamerkezi.org
+davasicil.com
 davasorgula.com
 davasorgula.online
 davasorgusu.com
@@ -34193,6 +34207,7 @@ enabiz-gov-tr.site
 enabiz-mhrsrandevu.lol
 enabizgovtr.com
 enabizgovtr.mosbatbilit.com
+enabizrandevunmhrs.lol
 enablediminish.top
 enableeclipse.top
 enablefather.top
@@ -37753,6 +37768,7 @@ fikrinesahip.xyz
 fikstr.ne.olursa.sizde.ffas2dasqw.click
 file-alisveris.my-homeip.de
 file-market.com
+file-toptangida.my-homeip.de
 file-yeni.duckdns.org
 file.marketbugun.cfd
 file3x34531x23.duckdns.org
@@ -59982,6 +59998,7 @@ kredikartiaidatodeme.com
 kredikartigiriskapisi-govtr.com
 kredikartiiiadee.net
 kredikartiniz-iade.com
+kredikolay-basvuru.myonlineportal.de
 kredikullandiracikdenizmobil.com
 krediler.aliegencbasvuruturkiye.com
 krediler.basvuruailegenc.com
@@ -64455,6 +64472,7 @@ mapuscommunity.com.tr
 mapxis.ink
 maqreta.com
 maracticecons.top
+maralcicek.com
 marat-celoyklmede.net
 marathonakin.top
 marathoncercation.top
@@ -68467,6 +68485,7 @@ mtdhnl.top
 mtevem.net
 mtevyuklwmlrrinyap.net
 mtf.truaxis.coinbase-com.info
+mtfkgerc.opik.net
 mtftheatre.com
 mtgqzt.top
 mtietw.xyz
@@ -73956,6 +73975,7 @@ onlinesubelive.gq
 onlinesubesizv2denizden.co.vu
 onlinetakip.cloud
 onlinetalepbasvuru.sbs
+onlineticaretmagaza.com
 onlinetkgm.com.tr
 onlinetlpaket.com
 onlinetoki.org
@@ -73979,6 +73999,7 @@ onlineveznedanisman.com
 onlinevitrini.com.tr
 onlineyaninda.com.tr
 onlineyapay.duckdns.org
+onlineyapay.org
 onlineyedeparcacin.com
 onlineyolcu360.co
 onlineyolcu360.com
@@ -84529,6 +84550,7 @@ romotionssale.shop
 romuai-web.pages.dev
 ronesanspaketleme.com
 ronninwllut.webflow.io
+ronskurumsalfilo.com
 rontglobalx.com
 rooakcnmanskdasdg.theworkpc.com
 roofcapable.top
@@ -87172,6 +87194,7 @@ sariyerharb-471b76746d0e.herokuapp.com
 sariyerharbiilili-53757851f232.herokuapp.com
 sarkilarsokaklaraait.net
 sarkoypansiyon.org
+sarkurumsalfilo.com
 sarmissa.click
 sarnelix.digital
 sarp.site
@@ -87201,6 +87224,7 @@ satellitediversion.top
 satellitedivine.top
 satellitejuvenile.top
 satellitobilize.top
+satfilo.com
 satici0erhantoksoy-satinal-paramgvende-com.tk
 satici0muratgzelli-satinal-paramgvende.tk
 saticiprofilim.com.tr
@@ -87587,6 +87611,7 @@ sdadsadsadadadsbbbmmmcelll444www.net
 sdadvt-dcvdvtt.com
 sdafadsfafsdfsdfpaket.org
 sdafewaegdvsa23rdsfa.cfd
+sdafsdflkoasokdjnfjaoukdbsofn.store
 sdag32o32ggds.net
 sdaqraswqa.site
 sdasdsadasda.tk
@@ -92971,6 +92996,7 @@ sponsorlukrehberi.online
 sponsorlumarketim.com.tr
 sponsorluorganizasyon.online
 sponsorlur3.shop
+sponsorlur4.shop
 sponsorlureklam-16.xyz
 sponsorlureklam-30.xyz
 sponsorlureklam-31.online
@@ -94298,6 +94324,7 @@ stur21dywarrior.top
 sturdys-id5832.world
 sturdyversatile.top
 stutorialretort.top
+stvalemhrle.cfd
 stw-bursturkiye.com
 styaor.top
 stye-aktrrici-hzzli-gvuleni-ynldime.sbs
@@ -96536,6 +96563,7 @@ tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
+tarmkoopmarksgitruykekre.blogdns.org
 tarmkoopmarksgv.blogdns.org
 tarmkoopmarksgvitley.blogdns.org
 tarmkoopmarksgvitruy.blogdns.org
@@ -99949,9 +99977,11 @@ toprkmahuslleri.com
 topshotta.cfd
 topsmot.pro
 topstocksolutions.com
+toptan-file.my-homeip.de
 toptanalisverismarketi.com
 toptancinizburada.sbs
 toptanfiyatina.perakendemagazazincirleri.com
+toptangida-file.my-homeip.de
 toptangida.my-homeip.de
 topticketlawyer.com
 toptrytactics.com
@@ -105442,6 +105472,7 @@ vakifusomsever.tk
 vakifweb-kampanya-vakifdijital.xyz
 vakifyeniyilkrdinct.xyz
 vakifzamani.tk
+vakiifbnk.com
 vakiifiphone13hediyeleri2022.com
 vakiifiphone13hediyelerim2022.com
 vakitdigital-ozelkampanya.xyz
@@ -106632,6 +106663,7 @@ veyron.social
 veyronix.biz
 veyrouna.com
 veyselgeliyorumdiyarbakir.tk
+vez6174.site
 veznebayi.com
 veznecimonline.xyz
 veznesibayisi.com
@@ -107033,6 +107065,7 @@ vixmenor.com
 vixonar.com
 vixor.qpon
 vizacdth.com
+vizar12.site
 vizegirisler.fun
 vizeitalya.com
 vizsel.net
@@ -111126,6 +111159,8 @@ www-tesctb-exit-cepte.myonlineportal.ch
 www-tesptb-cepte-wond.myonlineportal.ch
 www-thattb-remotevp-info01.myonlineportal.ch
 www-thatytb-remotevp-info.myonlineportal.ch
+www-this-careervp1-veptany.myonlineportal.ch
+www-thisbt-cptayr-tanveb2.myonlineportal.de
 www-tkgm-gov-tr.translate.goog
 www-tl-xxx2.blogspot.com
 www-togg-com-tr-1.blogspot.com
