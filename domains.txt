@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - all categories
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain
-# Records: 488241
-# Last change: 2026-12-26 19:26:32 UTC (sync mode: delta)
+# Records: 488261
+# Last change: 2026-12-26 23:43:19 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -2679,6 +2679,7 @@
 10101010111.cloud
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
+101010111010101101.webredirect.org
 101010119111333.cloud
 101010190101011019tr.cloud
 10101019991.cloud
@@ -2686,6 +2687,7 @@
 1010102200.cloud
 101010233123.duckdns.org
 101010922-12-2.cloud
+101011110101.myddns.me
 101011aktuelim.com
 1010140ileheemen.webredirect.org
 1010192922123.cloud
@@ -34797,6 +34799,7 @@ ads.teleryanhart.com
 ads.wcond.site
 ads33188.site
 adsaara.sbs
+adsadasdasd.xyz
 adsadburadanhemenalve.digital
 adsadburadanhemenalvesa.digital
 adsaddasddasdasds.sbs
@@ -58515,6 +58518,7 @@ avisaraclar.site
 avisaraclar724.online
 avisaraclari724.online
 avisaraclistesi.site
+avisaracmerkezi.com
 avisauto.com.tr
 avisbayramfirsatlar.com
 avisbayramfirsatlari.com
@@ -58740,6 +58744,7 @@ avisotokoc.com
 avisotokoc.net
 avisotokocfilo.com
 avisotokoconline.com
+avisotokocresmi.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -63140,6 +63145,7 @@ bananapicamisoyleyemezmanitam.blogspot.com
 bananasquad.ru
 bananeelaaa.app
 bananesananesdadsa.site
+bananlapq-nqhsqlakw.icu
 banaonaylazimm.ga
 banaozel--sahibinden.com
 banaozel-alisveris.com
@@ -101732,6 +101738,7 @@ cdrxmy.top
 cds-tickets.ru
 cds203.ddns.net
 cdsbml.top
+cdscsbebd.giize.com
 cdscscsdcsf.top
 cdsflclkaskdcaskcdas.bond
 cdsflclkaskdcaskcdas.cfd
@@ -131628,6 +131635,8 @@ dijiital-vakifbireysellgrb.tk
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
 dijiitaldeniz-onlinekampanyav2.tk
+dijiitalkanal19115.sbs
+dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
 dijiitalkanal22342344234.sbs
 dijiitalkanal22523124234.sbs
@@ -162724,6 +162733,7 @@ evasivesuperstition.top
 evasivetemporal.top
 evastaflip.top
 evastatasd.giize.com
+evasyuton.gleeze.com
 evatandas-aidatiadelerindesongun.com
 evatandas-aidatiadelerindesongun.net
 evatandas-aidatiadelerindesongunler.net
@@ -262380,6 +262390,7 @@ kedicik.vip
 kedicikno1.xyz
 kediciksorgupaneli.online
 kedilicuzdan.com
+kedimamalarisatisiburada.sbs
 kediralopez.church
 kedkeldoeldeqdsd123dsad23123.net
 kedmolorop.com
@@ -272914,6 +272925,7 @@ kurumsal-iade34.com
 kurumsal-ilan-671828.com
 kurumsal-indirim.com.tr
 kurumsal-indirimler.com.tr
+kurumsal-indirimler.pages.dev
 kurumsal-internet-sube-giris.com
 kurumsal-kampanyalar.onlineislemler.kampanyayonetimi.com
 kurumsal-kredi-denizbank.duckdns.org
@@ -307335,6 +307347,7 @@ neravcavece.gleeze.com
 neravella.com
 neraviona.xyz
 nerbacfvd.giize.com
+nerbasdve.giize.com
 nerbzdcm.com
 nerd6ebuhzalkimbenim82.net
 nerdealibabacif.duckdns.org
@@ -378998,6 +379011,7 @@ sepetler-tr.com
 sepetler.com.tr
 sepetlerim.com.tr
 sepetlerimiz.com.tr
+sepetleriniz-sizin.com.tr
 sepetlerinizeaksin.xyz
 sepetlerlmlzdeucuzluklarvar.com
 sepetlertukeniyor.site
@@ -405921,6 +405935,7 @@ tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksgitruykekre.blogdns.org
+tarmkoopmarksgitruykneh.blogdns.com
 tarmkoopmarksgv.blogdns.org
 tarmkoopmarksgvitley.blogdns.org
 tarmkoopmarksgvitruy.blogdns.org
@@ -405974,6 +405989,7 @@ tarmkopmeratflndmrleri.does-it.net
 tarmkopmsrkdf.is-a-llama.com
 tarmkopmsrrkdflleyey.endofinternet.org
 tarmkopmsrrkdflleykay.endofinternet.org
+tarmkopmsrrkdflleykuy.gotdns.org
 tarmkopmsrrkdflruyley.dontexist.org
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
@@ -411414,6 +411430,7 @@ tereyopli-gereyupi.lol
 terezoreolugi.webflow.io
 terfegneder.net
 terfioxf.info
+tergesns.giize.com
 terhgs.com
 teriar.cyou
 teribahnmean.com
@@ -424496,6 +424513,7 @@ troublevegetation.top
 troubleyourappleid-231.duckdns.org
 trougefils.info
 troulesmeluinous.top
+troumore-t10x.shop
 trouserlanditd.com
 trousernterent.buzz
 trousersembodiment.top
@@ -461273,6 +461291,7 @@ www-thatytb-remotevp-info.myonlineportal.ch
 www-thatytb-remotevp-info21.myonlineportal.ch
 www-this-careervp1-veptany.myonlineportal.ch
 www-thisbt-cptayr-tanveb2.myonlineportal.de
+www-thisbtb-veptan-shtm0.myonlineportal.de
 www-thunderblrd.top
 www-tkgm-gov-tr.translate.goog
 www-tl-xxx2.blogspot.com
@@ -477025,6 +477044,7 @@ yeniyil-a101-cekilisleri.jumpingcrab.com
 yeniyil-acikdenizdehediyeler.com
 yeniyil-acikdenizv2denizbankbasvuru.com
 yeniyil-bntr.com
+yeniyil-cepteteb.my-homeip.de
 yeniyil-denizle.com
 yeniyil-etkinlikler.click
 yeniyil-etkinlikler.com

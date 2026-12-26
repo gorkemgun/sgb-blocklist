@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115467
-# Last change: 2026-12-26 19:26:32 UTC (sync mode: delta)
+# Records: 115486
+# Last change: 2026-12-26 23:43:19 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -535,7 +535,9 @@
 101010100101001101001.duckdns.org
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
+101010111010101101.webredirect.org
 101010233123.duckdns.org
+101011110101.myddns.me
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
 10108283004588.bounceme.net
@@ -5936,6 +5938,7 @@ ads.pageverifybusiness.cfd
 ads.store
 ads33188.site
 adsaara.sbs
+adsadasdasd.xyz
 adsadburadanhemenalve.digital
 adsadburadanhemenalvesa.digital
 adsbusinesscampaingscoupons.com
@@ -11708,6 +11711,7 @@ avisaraclar.site
 avisaraclar724.online
 avisaraclari724.online
 avisaraclistesi.site
+avisaracmerkezi.com
 avisauto.com.tr
 aviscar.com.tr
 aviscareers.com
@@ -11776,6 +11780,7 @@ avisotokiralik.com
 avisotokoc.net
 avisotokocfilo.com
 avisotokoconline.com
+avisotokocresmi.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -12770,6 +12775,7 @@ bananallocation.top
 bananalongitudinal.top
 bananapicamisoyleyemezmanitam.blogspot.com
 bananeelaaa.app
+bananlapq-nqhsqlakw.icu
 banaozel--sahibinden.com
 banaozel-alisveris.com
 banaozel-getilan.com
@@ -20661,6 +20667,7 @@ cdrjmk.top
 cdrxmy.top
 cds-tickets.ru
 cdsbml.top
+cdscsbebd.giize.com
 cdsjms.top
 cdspmx.top
 cdss-jo.com
@@ -29330,6 +29337,8 @@ dijiitaalbbvvaa456.top
 dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvvaa23514.top
+dijiitalkanal19115.sbs
+dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
 dijiitalkanal22342344234.sbs
 dijiitalkanal23465744234.sbs
@@ -35604,6 +35613,7 @@ evasivesuperstition.top
 evasivetemporal.top
 evastaflip.top
 evastatasd.giize.com
+evasyuton.gleeze.com
 evatandas.org
 evatandasaidtidefrsati.com
 evatandasbilgi.org
@@ -57880,6 +57890,7 @@ kedicik.pw
 kedicik.tech
 kedicik.vip
 kediciksorgupaneli.online
+kedimamalarisatisiburada.sbs
 keebass.com
 keegass.com
 keeging.com
@@ -69948,6 +69959,7 @@ nequeidet.com
 nerabcve.giize.com
 neracicek.com
 neravcavece.gleeze.com
+nerbasdve.giize.com
 nerdesin-pango.net
 nerdesssinn.net
 nerdeysenorda.net
@@ -88693,6 +88705,7 @@ sepetinizdeindirimleryapiyoruz.com
 sepetinize-ekle.com.tr
 sepetinizislemleri.com
 sepetinkolay.click
+sepetleriniz-sizin.com.tr
 sepetlerinizeaksin.xyz
 sepetlertukeniyor.site
 sepetnurrgaz.cfd
@@ -96564,6 +96577,7 @@ tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksgitruykekre.blogdns.org
+tarmkoopmarksgitruykneh.blogdns.com
 tarmkoopmarksgv.blogdns.org
 tarmkoopmarksgvitley.blogdns.org
 tarmkoopmarksgvitruy.blogdns.org
@@ -96617,6 +96631,7 @@ tarmkopmeratflndmrleri.does-it.net
 tarmkopmsrkdf.is-a-llama.com
 tarmkopmsrrkdflleyey.endofinternet.org
 tarmkopmsrrkdflleykay.endofinternet.org
+tarmkopmsrrkdflleykuy.gotdns.org
 tarmkopmsrrkdflruyley.dontexist.org
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
@@ -98156,6 +98171,7 @@ terevane.xyz
 tereyopli-gereyupi.lol
 terezoreolugi.webflow.io
 terfegneder.net
+tergesns.giize.com
 terinalloquence.top
 teriopn.com
 terivp.com
@@ -101929,6 +101945,7 @@ troublesomecmltive.top
 troublesomepsper.top
 troublevegetation.top
 troulesmeluinous.top
+troumore-t10x.shop
 trousersembodiment.top
 trousersintimidate.top
 trovant.click
@@ -111161,6 +111178,7 @@ www-thattb-remotevp-info01.myonlineportal.ch
 www-thatytb-remotevp-info.myonlineportal.ch
 www-this-careervp1-veptany.myonlineportal.ch
 www-thisbt-cptayr-tanveb2.myonlineportal.de
+www-thisbtb-veptan-shtm0.myonlineportal.de
 www-tkgm-gov-tr.translate.goog
 www-tl-xxx2.blogspot.com
 www-togg-com-tr-1.blogspot.com
@@ -113568,6 +113586,7 @@ yeniyeni7.net
 yeniyenigeldik.net
 yeniyil-a101-cekilisleri.jumpingcrab.com
 yeniyil-acikdenizv2denizbankbasvuru.com
+yeniyil-cepteteb.my-homeip.de
 yeniyil-etkinlikleri.com
 yeniyil-noktan.info.tr
 yeniyil-sepette.shop
