@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115340
-# Last change: 2026-12-26 01:15:43 UTC (sync mode: delta)
+# Records: 115346
+# Last change: 2026-12-26 07:23:47 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -11934,6 +11934,7 @@ avshepyaninda.com
 avsilecomtr.com
 avskampanya.acente1.com.tr
 avskapida.com.tr
+avskeygo.com
 avskirala.net
 avskiralama.rent
 avskiralamaa.com.tr
@@ -48391,6 +48392,7 @@ hizliarabanikirala.com
 hizliaracadreseteslimat.online
 hizliaracbzdolabi.xyz
 hizliaracfilom.net
+hizliaracim.net
 hizliaracinikirala.com
 hizliarackirala.com
 hizliarackiralamak.net
@@ -57448,6 +57450,7 @@ kartaidatsorgulazazelhakan.xyz
 kartaidattdevlet2.com
 kartal-915.com
 kartalbilgisayarlar.myvnc.com
+kartalkiralama.com
 kartbahdada.com
 kartdevlet.com
 kartekin-zurefopa.lol
@@ -59029,6 +59032,7 @@ kmpnyysncerek534.online
 kmpnyyssbsvrrrsnfrstlarrr.info
 kmpnyyssbsvrrrsnfrstlarrr.pro
 kmpnyyyfrstlarrrbsvrsss.live
+kmponls.duckdns.org
 kmppyybsvuuurrrprmsynn.live
 kmpratiksorgu.com
 kmpratiksorgu.web.app
@@ -103629,6 +103633,7 @@ ucuzabindim.com.tr
 ucuzablietr.click
 ucuzahgsyukleyin.com
 ucuzaldi.com
+ucuzalisveris.my-homeip.de
 ucuzalisveris101.xyz
 ucuzarac.net
 ucuzasatinal.cloud
@@ -106416,6 +106421,7 @@ verl-gfimde.net
 verlim.31-133-0-176.plesk.page
 vermiclexkser.life
 vernalis.asia
+verneok.duckdns.org
 verniga.pics
 verodmehzmt.net
 verolumi.pro
