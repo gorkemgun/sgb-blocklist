@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115486
-# Last change: 2026-12-26 23:43:19 UTC (sync mode: delta)
+# Records: 115489
+# Last change: 2026-12-27 05:54:46 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -57048,6 +57048,7 @@ kampetu.xyz
 kampgeldikassimdi.online
 kampira.xyz
 kampixo.xyz
+kampkaravanoutdoor.live
 kamplog1o1.online
 kampnayadakiindiirmler.cfd
 kampnayalrdssasnfrsitlar.live
@@ -69141,6 +69142,7 @@ myfllom.2023araclar.xyz
 myfntiumzwalet.webflow.io
 myformview24.click
 myfridgefood.live
+mygiftofficial.vercel.app
 myglobaldocument.com
 mygood-2go.com
 mygrntisrvrwebsite.site
@@ -113590,6 +113592,7 @@ yeniyil-cepteteb.my-homeip.de
 yeniyil-etkinlikleri.com
 yeniyil-noktan.info.tr
 yeniyil-sepette.shop
+yeniyil-teb.my-homeip.de
 yeniyil.club
 yeniyil2026.my-homeip.com
 yeniyila-ozel.com

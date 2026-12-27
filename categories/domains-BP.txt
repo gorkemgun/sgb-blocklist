@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261502
-# Last change: 2026-12-26 23:43:19 UTC (sync mode: delta)
+# Records: 261511
+# Last change: 2026-12-27 05:54:46 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -30176,6 +30176,7 @@ avisotokiralla.gq
 avisotokiralla.online
 avisotokiralla.tk
 avisotokoc.com
+avisotokockiralama.top
 avisotolistesi.site
 avisozlesmepolicem.com
 avispaketleme.com
@@ -87915,8 +87916,10 @@ enuygunaraba.com.tr
 enuygunarabakirala.com.tr
 enuygunarabakiralama.com
 enuygunarabakiralama.com.tr
+enuygunarabakiralama.xyz
 enuygunarackirala.com.tr
 enuygunarackirala.rest
+enuygunarackirala.xyz
 enuygunarackiralama.rest
 enuygunarackiralamalar.com
 enuygunburadanalinir.net
@@ -115276,7 +115279,9 @@ havalimanarackiralamahizmet.com
 havalimanarackiralamahizmetlerii.com
 havalimaniaarackiralasana.com
 havalimaniarabakiralama.com.tr
+havalimaniarabakiralama.xyz
 havalimaniarabakiralamabirimi.com
+havalimaniarackiralama.xyz
 havalimanienuygunaracinikirala.online
 havalimanifilokirala.com
 havalimanihizliarackirala.online
@@ -117801,6 +117806,7 @@ hemenrandavu.app
 hemenrandevu.b-cdn.net
 hemenrandevunuala.b-cdn.net
 hemenrandxvu.net
+hemenrezervasyonfilo.xyz
 hemenrezervasyonsagla.online
 hemenrezervasyonyap.online
 hemensansburaya.online
@@ -150536,6 +150542,7 @@ kilomtresorgulmahizli.web.app
 kilomtresorgulmaychp.web.app
 kilomtresorgusuchp.web.app
 kilomtresorgusuonline.web.app
+kilomtresorguzmani.web.app
 kilomtresorrgu.web.app
 kilomtresrguchp.xyz
 kilomtreustasi.cfd
@@ -160357,6 +160364,7 @@ marketindirimgunleri.xyz
 marketindirimkacmaz.duckdns.org
 marketindirimkataloglari.cfd
 marketindirimlerfirsatisbs.com
+marketinfirsatlari.click
 marketing-success-site.online
 marketing24-online.online
 marketinga101de.duckdns.org
@@ -232924,6 +232932,7 @@ uygunalisverisleronline.xyz
 uygunarabakirala.com.tr
 uygunarabakirala.net
 uygunarackirala.net
+uygunarackirala.xyz
 uygunarackiralama.org
 uygunarackirama-avis.com
 uygunasendealkargonnkapiaaa.com
