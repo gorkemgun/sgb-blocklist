@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115489
-# Last change: 2026-12-27 05:54:46 UTC (sync mode: delta)
+# Records: 115516
+# Last change: 2026-12-27 13:29:36 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -1807,6 +1807,7 @@
 2169fd22.7832iweof8ds.org.cn
 217-195-202-19.plesk.page
 21812821727327272.duckdns.org
+2184924.sbs
 218772142121.duckdns.org
 219561651651.net
 21alsdcjkweqwez123.cfd
@@ -2943,6 +2944,7 @@
 605nseu.cn
 6060606000001.cloud
 60g.api18.shop
+611a.duckdns.org
 61250-coinbase.com
 6126666.xyz
 612a.duckdns.org
@@ -9669,6 +9671,7 @@ aracmuayenerandevutescil.xyz
 aracmuayenerehberiniz.web.app
 aracmuayenesiservisi.com
 aracmuayenesonuc.com
+aracmuayenesorgulagovtr.xyz
 aracmuayenesorgulamalar.com
 aracmuayenetabiki.blogspot.com
 aracmuayenetdk.sbs
@@ -11723,6 +11726,7 @@ avisfilo.net
 avisfilo.rent
 avisfiloacenta.com
 avisfilom.tk
+avisfilomerkez.com
 avisfilomerkezi.com
 avisfilotr.com
 avisfilotr.net
@@ -11851,6 +11855,7 @@ avnarabakiralama.com
 avndsalpokjbv.duckdns.org
 avnfilo.com
 avnfilo.net
+avnrentacar.com
 avnrentcar.com
 avnuozphlia1.sbs
 avodemsahisgecis.xyz
@@ -11931,6 +11936,7 @@ avsfiloturkey.net
 avsglobalkiralama.xyz
 avsgoarac.com
 avsgocar.com
+avsgocar.online
 avsgroupcar.com
 avsgroupcar.online
 avsgroupcargo.online
@@ -14828,6 +14834,7 @@ bigpara-hissealsat.com
 bigtakip.com
 bigtakip.net
 bigtakipci.com
+bihaberci.com
 bihtercicek.com
 biiesnfsvics.sbs
 biijimcll.com
@@ -30458,6 +30465,7 @@ dogrutanavantaj.xyz
 dogruyadogruslemler.online
 doguburs.net
 doguranium.top
+dogus2filo.com
 dogusholdingburs.com
 dogusholdingvakfi.com
 dogusigortabroker.net.tr
@@ -31098,6 +31106,7 @@ driv.memerax.com
 drive-mofa-account-downlaod-folder-production.up.railway.app
 drive-mofa-account-download-folder-production.up.railway.app
 drive-roketsans-com-tr-account-files.netlify.app
+drivecarsfilo.com
 drivemyfile.com
 drivenarrow.com
 drivenpropel.top
@@ -37807,6 +37816,7 @@ filekurumsalsatisplatformumarket.shop
 filemagazakampanyalariplatformu.sbs
 filemarket.sbs
 filemarket.teb.com.se
+filemarketalisverisrehberi.cfd
 filemarketalisverisrehberimarket.cfd
 filemarketalisverisrehberimarket.sbs
 filemarketi.com.tr
@@ -37897,6 +37907,7 @@ filokampanyali.com.tr
 filokapi.com
 filokapida.com.tr
 filokapida.live
+filokirala360.com
 filokiram.com.tr
 filokoc.net
 filokoc.org
@@ -38581,6 +38592,8 @@ firsatttqr-lexacan.work
 firsattttheandkcampaing.xyz
 firsatuelduyuru.net
 firsaturunhaftasi.com.tr
+firsaturunler.click
+firsaturunler.xyz
 firsaturunleral.com
 firsaturunlerdepo.com.tr
 firsaturunlerialdin-aldin.com
@@ -45355,6 +45368,7 @@ habtodayturkprom.com
 haburadadad.com
 habynujolo.company
 hacgapp.top
+hacikadinnerde.com
 haciko-sokakhayvanlarinadestek.cf
 hacinur.online
 haciodeme.net
@@ -59624,6 +59638,7 @@ koopmarkt.app
 koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
 koopratftmatkrde.blogdns.org
+koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
 kooprmarktctvbv.blogdns.org
 kooprmarktrk.blogdns.org
@@ -64644,6 +64659,7 @@ marketinapp.com
 marketindirim.click
 marketindirimlerisizinle.duckdns.org
 marketindirmleri.xyz
+marketinfirsatlari.xyz
 marketing-solutions.guru
 marketingalisveris.sbs
 marketingbysteve.com
@@ -67729,6 +67745,7 @@ mobilservis-43.sbs
 mobilservis-44.sbs
 mobilservis-61.sbs
 mobilservis-62.sbs
+mobilservis-65.sbs
 mobilservis-87.sbs
 mobilservisi-4.com
 mobilservisin-10.sbs
@@ -70011,6 +70028,7 @@ nesinem.com
 nesinesorgula.com
 nespressoturkiye.com
 nesrincicek.com
+nessotokiralama.com
 nestarwell.live
 nesthotelincheon.com
 nestlatitude.top
@@ -70408,6 +70426,7 @@ newswave.company
 newswisp.today
 newswoven.com
 newsx24daily.com
+newsy0-ut85.cfd
 newsystemcontrol.com
 newsystemcontroltr.com
 newtechnow.online
@@ -74837,6 +74856,7 @@ otomobilcekilisivakifta.cf
 otomobilkiralama.online
 otomobillermax.online
 otomobilvergi.org
+otomotivkiralago.com.tr
 otomotivkiralamago.com.tr
 otomtkdesinbizlerle.net
 otonom-dailyblog.info
@@ -90897,6 +90917,7 @@ skatteetatei.top
 skbkjacmazvl.com
 skdapersmbfrstkpidaucrtszkrgfrsti.tech
 skde.top
+skdfgnkdfngk.sbs
 skdijital.com
 skdkasdasda.shop
 skechers-turkey.com
@@ -91913,6 +91934,7 @@ son2026indirimleri101.biz
 son26adetkalanize32tas.blogspot.com
 sonaaericekkyakind141.online
 sonajans24.net
+sonarackiralama.com
 sonbaharfirsati.abrdns.com
 sonbaharfirsatibance.tech
 sonbahrdakasmfrsi.online
@@ -96575,6 +96597,7 @@ tarmkoopmarkktcvc.blogdns.com
 tarmkoopmarkltcv.blogdns.org
 tarmkoopmarkonlcn.blogdns.org
 tarmkoopmarkonlnodeme.blogdns.com
+tarmkoopmarksades.blogdns.org
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
@@ -96727,6 +96750,7 @@ tatfx.buzz
 taticoverrid.top
 tatil-sepeti.com
 tatil.son.bitti.eldengelenler.click
+tatilburada.net
 tatildekieviniz.tk
 tatilhediyesi.cf
 tatilsepeti.deney.in
@@ -96809,6 +96833,7 @@ tb3vq2q.cn
 tbaccesonline.com
 tbackend-production-39ca.up.railway.app
 tbasvuruyap.com
+tbb-ebasvuruorg.online
 tbbccmmr-1014.ga
 tbbccmmr-1038.ga
 tbbccmmr-1046.ga
@@ -99374,6 +99399,7 @@ todaystoocampaniaforseven.net
 todayverse.online
 toddlerchronic.top
 todeskcn.com
+todolistk.click
 toduhu.info
 toegleon.com
 toehome.click
@@ -113346,6 +113372,7 @@ yenibirsorgu-d53dbd8d8326.herokuapp.com
 yenibirsorgus-65fd8106f1b1.herokuapp.com
 yenibirumutvar.org
 yenibolge.online
+yenibulten1.ooguy.com
 yenibvruu90.click
 yenicagir.online
 yenicekilismiznew2024.online
