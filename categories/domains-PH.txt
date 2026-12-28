@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115583
-# Last change: 2026-12-27 22:55:49 UTC (sync mode: delta)
+# Records: 115586
+# Last change: 2026-12-28 02:53:36 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -18689,6 +18689,7 @@ bugunun-alisveris-listesi.new.tg
 bugunun-ozel-indirimleri.com
 bugunungundemakisi.live
 bugunungundemnotu.news
+bugununhaberdunyasi.news
 bugununindirimleri.com.tr
 bugununozelbeyramflsrati.sa.com
 bugunyasam.com
@@ -29364,6 +29365,7 @@ dijiitalkanal19115.sbs
 dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
 dijiitalkanal22342344234.sbs
+dijiitalkanal23454631.sbs
 dijiitalkanal23465744234.sbs
 dijiitalkanal2424714.sbs
 dijiitalkanal452344234.sbs
@@ -113664,6 +113666,7 @@ yeniy87.info
 yeniy89.info
 yeniy9.com
 yeniy93.info
+yeniyasambilgileri.info
 yeniyazfirsatiaccountbnance.net
 yeniyazkampanayasinda.net.tr
 yeniyazkampanyalari.com
