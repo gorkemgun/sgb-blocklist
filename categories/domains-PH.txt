@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115748
-# Last change: 2026-12-28 22:35:58 UTC (sync mode: full)
+# Records: 115751
+# Last change: 2026-12-29 04:40:34 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -15778,6 +15778,7 @@ biradetcalim.com
 birakbenikazanayim.net
 birakilmayan-sozlerin-ardindan-gelenler.top
 biralanabirharikaekmekveriyorum.space
+biralsanavm.com
 biramodi-folepara.lol
 birances.shop
 birandasepetteurunler.com.tr
@@ -32354,6 +32355,7 @@ eavukatgib.com
 eb-nanc-ebakiye-iiade.net
 eb289d5c-5.b-cdn.net
 eb8qlso.cn
+eba-auth.pages.dev
 eba-ogrencitabletdestek.com
 ebabasvuru.com
 ebagiris.com
@@ -59674,6 +59676,7 @@ kontrolislemlerimde.life
 kontrolleryapiliyor.com
 kontrollumerkez.com
 kontt.click
+kontubasvuru.com
 konukweb.wtf
 konumateslimatmax.online
 konumateslimoto.online
