@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Cyber Attack (Port Scan, Brute Force etc.) (CA)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=CA
-# Records: 186
-# Last change: 2026-12-24 18:51:25 UTC (sync mode: delta)
+# Records: 187
+# Last change: 2026-12-29 13:37:54 UTC (sync mode: delta)
 1-free-reward.netlify.app
 6465522534.cloud
 98aiblog.com
@@ -148,6 +148,7 @@ owa.apmmacleans.ca
 permanent-bluetick.netlify.app
 permanent-reward-03.netlify.app
 permanent-reward-04.netlify.app
+qd.scriptcachehub.com
 qt-proxy.org
 qtproxy.xyz
 qtxjsverzn.dgrh3.cn

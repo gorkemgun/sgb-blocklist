@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 43202
-# Last change: 2026-12-28 22:35:58 UTC (sync mode: full)
+# Records: 43230
+# Last change: 2026-12-29 13:37:54 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -815,6 +815,7 @@
 2zb3g5.inamc.ru
 2zr1.tr3z7.com
 3-nine.net
+3-shared-ai.theworkpc.com
 3.duckdns.org
 3.zajil.shop
 3000allfitheyito.blogspot.com
@@ -1054,6 +1055,9 @@
 43rw98nop8.m1p8z.com
 44.gubudakis.com
 44.takespection.com
+442.bot-ports.com
+442.fast-ports.com
+442.open-fast-ports.com
 442337224.goloser.ru
 44255.online
 442fe7151fb1e9b5.com
@@ -9433,6 +9437,7 @@ cpt.vnptnet.inf
 cpuconfig.com
 cpudgvclgb.duckdns.org
 cpuproc.com
+cpuz.online
 cpwphocfthlonnh.ru
 cq1tw.top
 cqcrqxidpxxylmxvm.org
@@ -9637,6 +9642,7 @@ cryptostore.publicvm.com
 cryptoworl857.ddns.net
 cryptserver.hopto.org
 cryptyk.info
+crystal-diskinfo.net
 crystal-maker.com
 crystalmaker.pro
 crystalnba.com
@@ -11103,10 +11109,12 @@ dkvyf.com
 dkwugl.com
 dkwzqyt.com
 dkyafowrx.com
+dl.ddu.software
 dl.kasperskyupdates.com
 dl.micbig.top
 dl.nmcyclingexperience.com
 dl.quorvim.com
+dl.services-manager.org
 dl.sogouzhuyin.com
 dl.wel1.ru
 dl1.sync-share.com
@@ -11525,6 +11533,7 @@ download-desktops-app.com
 download-desktops-pc.com
 download-desktops.com
 download-pc-app.com
+download-putty.org
 download-version.1-5-8.com
 download-windows-desktops.com
 download.98aicode.com
@@ -11559,6 +11568,8 @@ downloaddining.com
 downloadessays.net
 downloadmicrosoft.ddns.net
 downloadp4rfile.com
+downloadputty.io
+downloadputty.net
 downloadrezerves.ru
 downloads-app-pc.com
 downloads-app.com
@@ -12784,6 +12795,8 @@ ensdigit.quest
 ensjbaoui.com
 ent2amsdqq1.ddns.net
 ental-implants-58831.bond
+enter.fast-ports.com
+enter.open-fast-ports.com
 enterassimonad.com
 enteresanmisinsenla.com
 enterprise999.ddns.net
@@ -14606,6 +14619,7 @@ forthedoglover.com
 forthenight.one
 forthewin.ddns.net
 forti.access.ly
+forticlient.io
 fortigate.forticloud.online
 fortimn.com
 fortinet-gateway.cc
@@ -17361,6 +17375,7 @@ hhwebmail.com
 hi12345.ddns.net
 hibh.info
 hibiscusproxy.lol
+hibit-uninstaller.com
 hicbirinizbiseybilmezsnz8.com
 hicham11.ddns.net
 hicham22.ddns.net
@@ -27058,6 +27073,7 @@ ocalien.fit
 ocateur.com
 occludes398.xyz
 occoman.com
+occt.dev
 occupy-blushi.sbs
 occur436.xyz
 oceane-crooks.pserver.ru
@@ -27617,6 +27633,8 @@ open-project.org
 open-sessions.at.ply.gg
 open-translator.at.ply.gg
 open.gdriveshareslink.xyz
+open.open-port-online.xyz
+open2.trusts-vpns.top
 open389-59301.portmap.io
 openai-pidor-with-ai.com
 openaigptforgg.site
@@ -29931,6 +29949,7 @@ pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-45c2577dbd174292a02137c18e7b1b5a.r2.dev
 pub-54cb593a0a9b451bbc544ee51025009a.r2.dev
 pub-626890a630d8418ea6c2ef0fa17f02ef.r2.dev
+pub-6a90252f6d70443d960d6ac029dbd446.r2.dev
 pub-71997e79ae6b4983830507f5999f7668.r2.dev
 pub-7c9b7b0164b0481a9ca111c28a2c2de9.r2.dev
 pub-7dcf3f68279c48d487e72ad644e6ace0.r2.dev
@@ -29939,6 +29958,7 @@ pub-8ba7be1893df42c39afc6fe1ebb97863.r2.dev
 pub-8c469686ecb34304864e58edf5ab4597.r2.dev
 pub-945c471b2637475ca2c0967787c5e5b8.r2.dev
 pub-959ff112c2eb41ce8f7b24e38c9b4f94.r2.dev
+pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 pub-cc0734481ae445c58ee69b19c44d315d.r2.dev
 pub-ce02802067934e0eb072f69bf6427bf6.r2.dev
@@ -32208,6 +32228,7 @@ safe-car.ru
 safe-connection.online
 safe-naver-mail.pe.hu
 safe-picvault.info
+safe.trusts-vpns.top
 safedatabox.net
 safedoc-storage.info
 safedoc-vault.info
@@ -35312,6 +35333,8 @@ support.gdrvcheck.co
 support.hosting-hero.com
 support.ms-live.us
 support.myfirstdealplaybook.com
+support.open-port-online.xyz
+support.open-port-vpn.top
 support.private-meeting.online
 support.serevantaitalio.pro
 support.trustmeeting.online
@@ -38157,6 +38180,7 @@ update.softhouse.store
 update.softupdate-online.top
 update.stuseamandesilt.org
 update.sysupdates.org
+update.tap-vpns.top
 update.transferusee.com
 update.update-fall.com
 update.updatemicfosoft.com
@@ -38167,6 +38191,8 @@ update.zoho-software.com
 updatea1.com
 updatebeacon.duckdns.org
 updatebeta.app
+updateblocker.io
+updateblocker.org
 updatec.lat
 updatecatalogs.com
 updateccdata.duckdns.org
@@ -38874,6 +38900,7 @@ venom123000.duckdns.org
 ventagl.cyou
 ventasio.info
 ventilateainest.azurewebsites.net
+ventoy.io
 venumxmasz.club
 venusimperativa.online
 venusmedicalarts.com
@@ -40401,6 +40428,7 @@ wings2fly4life.website
 winhgf.buzz
 winkos.net
 winlogon.publicvm.com
+winmerge.io
 winmslaf.xyz
 winningeleven3.re
 winnlinne.com
