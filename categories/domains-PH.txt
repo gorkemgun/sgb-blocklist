@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 116069
-# Last change: 2026-12-30 17:43:09 UTC (sync mode: delta)
+# Records: 116098
+# Last change: 2026-12-30 23:41:56 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -3105,6 +3105,7 @@
 68935ce4.dj-hd5kfu.shop
 693c4bef.ns-u629df.shop
 693yz5o.cn
+695snfrsltarkmpny.online
 696666612352.cloud
 698574sonfnrsltarrkpnyaabsvrrrrr.info
 698619018.cprecnepal.org
@@ -3472,6 +3473,7 @@
 854526542.cloud
 856346352.duckdns.org
 8569i21.cn
+8574bsvrkmpnya543.online
 85888884564564.cloud
 8589656226245.cloud
 8595646basvrsnkmpnyaa.click
@@ -10028,6 +10030,7 @@ arclrizimuyaneservisi.net
 arcmamsak.net
 arcmarcmyasdnamsx.net
 arcmrysunrshckcs.store
+arcmsqyensansdanismanlik.blogspot.com
 arcmsyenedanismanlik.blogspot.com
 arcmsyenesdanismanlik.blogspot.com
 arcmsyensansdanismanlik.blogspot.com
@@ -11634,9 +11637,12 @@ avantgardecollections.com
 avantle.net
 avanttajlikampny.pro
 avaraj.my-homeip.de
+avararargtar.32423543535.sbs
 avararargtar.3453345345.sbs
 avararargtar.678678645645678.sbs
+avararargtar.78664563785634.sbs
 avararargtar.7895463453.sbs
+avararargtar.9846816465.sbs
 avaregtb-thang-ceptetb.myonlineportal.ch
 avavetom.org
 avazazkirkanka.linkpc.net
@@ -12018,6 +12024,7 @@ avsgroupcar.online
 avsgroupcargo.online
 avsgroupcarline.com
 avsgroupcarline.online
+avsgroupcartukey.online
 avsgroupfilo.com
 avsgroupfilo.online
 avsgroupfilom.online
@@ -29457,6 +29464,7 @@ dignitywarranty.top
 digntyer.top
 digomine.com
 diigitaal100yilgarantislemenu.com
+diiijiitaallbbvva324.sbs
 diijiital-isbank-platform-com-tr.cf
 diijiital-vakifbank-platform-com-tr.tk
 diijiitalbbvva5235123.top
@@ -29492,6 +29500,7 @@ dijiitalkanal2316512.sbs
 dijiitalkanal23454631.sbs
 dijiitalkanal23465744234.sbs
 dijiitalkanal2347654.sbs
+dijiitalkanal237523.sbs
 dijiitalkanal2424714.sbs
 dijiitalkanal452344234.sbs
 dijiitalkanal453426542631.sbs
@@ -29575,6 +29584,7 @@ dijitalbasvuru-simdikampanya.duckdns.org
 dijitalbasvurugiris-denizacik.com
 dijitalbbvaagiiriisincepte36422.top
 dijitalbbvaagirsim46523.top
+dijitalbbvaamobile35.top
 dijitalbbvvaa21554.top
 dijitalbbvvaa3251.top
 dijitalbbvvaagirisincepte2531.top
@@ -29586,6 +29596,7 @@ dijitalbilgiform.sbs
 dijitalbilgiharitasi.info
 dijitalbilgilendirme.sbs
 dijitalbilgilendirmeler.xyz
+dijitalbilgiportali.online
 dijitalbilgirehberi.info
 dijitalbinancekampanya.net
 dijitalbirlik.art
@@ -38025,6 +38036,8 @@ fileonline365market.shop
 fileonlinemagaza.b-cdn.net
 fileonlineteslimat.com
 filepazarison.giize.com
+fileperakendeticaretmerkezimarket.cfd
+fileperakendeticaretmerkezimarket.shop
 filepremium24market.shop
 files.mycoinba.se
 filesfunyunsd.giize.com
@@ -39990,7 +40003,9 @@ fringetomato.top
 frinvek.com
 frisatlarikacirna101.b-cdn.net
 frizend.com
+frkmetzcccaffttmeezz.online
 frkmetzcccaffttmeezz.sbs
+frkmetzcccaffttmeezz.xyz
 frlww.com
 frm1ktr.top
 froffisse.xyz
@@ -57963,6 +57978,7 @@ katkatfrst.sbs
 katkatla.duckdns.org
 katkatlahemen.duckdns.org
 katkatscnd.duckdns.org
+katkatt.duckdns.org
 katkidabulunuyoruz.site
 katlakatlakoop.duckdns.org
 katlanabilirmasasandalye.com
@@ -58358,6 +58374,7 @@ kerrmerrsdds.wiki
 kersmane.blogspot.com
 kertodayi.com
 kervan.online
+kervcvea.giize.com
 kesaiseac.cfd
 kesaiseac.sbs
 keshumeb.com
@@ -60053,6 +60070,7 @@ kosmolen.space
 kosmos-kkt.com
 kosmosenerji.space
 kospretaifshopingm.blogdns.com
+kosyonmarket.ath.cx
 kotartires.club
 kotb.top
 kotiri.store
@@ -66226,6 +66244,7 @@ merahchecker.xyz
 meraketmegir.online
 meralina.icu
 merasee.co
+meravde.giize.com
 meravito.com
 merayona.top
 merbacave.giize.com
@@ -67230,6 +67249,7 @@ migratsssin.top
 migros-indirim.com.tr
 migros-mall.com
 migros-mobilmarket.vercel.app
+migros-online.myftp.biz
 migros-onlineextra.vercel.app
 migros-sanalalisveris.com.tr
 migros-sanalmarket.vercel.app
@@ -69545,6 +69565,7 @@ mynethaber.cloud
 mynethaber.online
 mynewpasskey.com
 mynewsystemcontroll.com
+mynsfrrbzzantpmvkntayksmm.duckdns.org
 mynslemntvtruk.net
 mynslmlrntvuk.net
 mynslmlrnztvk.net
@@ -71486,6 +71507,7 @@ nopanel.shop
 nopanel.site
 nopanel.xyz
 nopanel2026.online
+nordelino.com
 nordin.toufanti.com
 nordline.vip
 noreplaydestekbinance.com
@@ -73790,6 +73812,7 @@ online-alimlarim.com.tr
 online-alimlariniz.com.tr
 online-alisveris-bugune-ozel-mobil.bilgilendirme101.site
 online-alisveris-cep-ozel-tr.101estra.site
+online-alisveris-cepte-mobil-tr.stores101.site
 online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-extra-bugune-ozel-tr.101bzza.site
 online-alisveris-extra-mobile-ozel-tr.432101.site
@@ -73904,6 +73927,7 @@ online-login-digital-mobile.com
 online-market.app
 online-marketim.info.tr
 online-merkez.com.tr
+online-migros.myddns.me
 online-mobil-alisveris-ozel-tr.101pzla.site
 online-mobil-alisveris-sadece-bugune-ozel-extra-tr.101pzla.site
 online-mobil-alisverise-ozel-tr.loroza121.site
@@ -97067,6 +97091,7 @@ tarmkoopmarksadukesreyy.doesntexist.org
 tarmkoopmarksadukesriy.boldlygoingnowhere.org
 tarmkoopmarksadukesruly.readmyblog.org
 tarmkoopmarksadukesruy.doesntexist.org
+tarmkoopmarksadukesruyll.is-found.org
 tarmkoopmarksaduleuy.endofinternet.org
 tarmkoopmarksaduleuy.from-me.org
 tarmkoopmarksadulsrteuy.dontexist.org
@@ -102260,6 +102285,7 @@ trmhsksrgpr.net
 trmhsrcmrt.net
 trmhsrcmrtw.net
 trmkaydss.net
+trmkrdimarket.blogsite.org
 trmkrgklrk.net
 trmkrlmklkr.net
 trmkrydsorgkm.net
@@ -104390,6 +104416,7 @@ ugrsbebirincisi.duckdns.org
 ugrsdrhdi.blogspot.com
 ugstaging2.com
 uguogashdashdhashd923asda.click
+ugur98nasz.duckdns.org
 ugurhanem.com
 ugyruzic.online
 ugziva.pro
@@ -107915,6 +107942,7 @@ vortexchase.com
 vortexharbor.com
 vortexium.live
 vortexmaulder.pro
+vortexrentacar.com
 vortexstream.online
 vortexza.com
 vortiqon.site
@@ -114975,6 +115003,7 @@ yuklemenoktasi.arabamuayenesi.xyz
 yuklemerkez.live
 yuklemeyapkentkart.com
 yuklemlerlenhhgs.net
+yukleniyor0234560.blogspot.com
 yukleonline-hgs.net
 yukleparki.net
 yukles.blogspot.com

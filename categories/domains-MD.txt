@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 67052
-# Last change: 2026-12-30 17:43:09 UTC (sync mode: delta)
+# Records: 67055
+# Last change: 2026-12-30 23:41:56 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -25896,6 +25896,7 @@ g1cm38g2h.duckdns.org
 g1e42vbf.duckdns.org
 g1fo77ob.duckdns.org
 g1h9hbe.duckdns.org
+g1ha.lol
 g1ikddcvns3sdsal.info
 g1qqbr.duckdns.org
 g1smurt.ru
@@ -36681,6 +36682,7 @@ london-escorts-agency.org.uk
 londonma.xyz
 londonscammer.ddns.net
 londontea.net
+londrix.co.uk
 lonelymanshadow.ddns.net
 long-an.com.tw
 longegamaurizio.it
@@ -66270,6 +66272,7 @@ zdccjno7d.duckdns.org
 zdesestvareznezahodi.com
 zdeuofjsc.duckdns.org
 zdjb3wq.duckdns.org
+zdjz.pages.dev
 zdnanfuj.duckdns.org
 zdojxwql.duckdns.org
 zdqp.pw
