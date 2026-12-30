@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - IPv4 address - all categories
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=ip
-# Records: 19641
-# Last change: 2026-12-29 21:16:11 UTC (sync mode: delta)
+# Records: 19643
+# Last change: 2026-12-30 09:26:59 UTC (sync mode: delta)
 1.12.37.113
 1.12.231.91
 1.13.102.222
@@ -745,6 +745,7 @@
 20.83.144.206
 20.90.118.92
 20.97.210.200
+20.98.234.24
 20.104.136.15
 20.107.43.31
 20.107.69.222
@@ -11920,6 +11921,7 @@
 143.92.43.231
 143.92.43.241
 143.92.57.75
+143.92.60.204
 143.92.60.246
 143.92.137.106
 143.95.229.66
