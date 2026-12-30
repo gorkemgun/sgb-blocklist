@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 43230
-# Last change: 2026-12-30 01:56:59 UTC (sync mode: full)
+# Records: 43235
+# Last change: 2026-12-30 17:43:09 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -16246,6 +16246,7 @@ gop4y.xyz
 goplygolf.com
 goponl.online
 gopremium.mooo.com
+gordanmedusa.top
 gordon4375.xyz
 gordonharry37695.xyz
 gorgxwebset.com
@@ -21920,6 +21921,7 @@ legendnextdoor.com
 legendoffline.com
 leggelatez.lat
 legio.name
+legioncommandergoal.live
 legislature84.xyz
 leha.clay.rest
 lehelec.yachts
@@ -22130,6 +22132,7 @@ limitedtoday.com
 limitgrandmother.info
 limpilimpieza.net
 limpopo365year.ru
+linazeusrurbo.pro
 linbnkxrckro.xyz
 linda-callaghan.icu
 linda-gaytan.website
@@ -23636,6 +23639,7 @@ mardinurfakekoulakan.casa
 mardjdf.ug
 mardukoff.info
 marendoger.com
+marenozeus.pro
 margaery.co
 marginisbi.ru
 mariabellanathaniel.net
@@ -42669,6 +42673,7 @@ zakolibal.online
 zakorn.com
 zakrylki809.ru
 zalamafiapopcultur.eu
+zalegroobost.info
 zaletelicaferestoran.ru
 zalikomanperis.com
 zaliphone.com

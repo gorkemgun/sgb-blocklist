@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 67051
-# Last change: 2026-12-29 21:16:11 UTC (sync mode: delta)
+# Records: 67052
+# Last change: 2026-12-30 17:43:09 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -34725,6 +34725,7 @@ kkefgbi.duckdns.org
 kkemopes.ddns.net
 kkgkslokundeingd.ddns.net
 kkh56fuav.ru
+kkk.kj5599.com
 kkklll.zapto.org
 kkksqiwsrbjj.pw
 kkkt00quqt.ru

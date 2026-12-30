@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - IPv4 address - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=ip&desc=MC
-# Records: 12800
-# Last change: 2026-12-29 21:16:11 UTC (sync mode: delta)
+# Records: 12801
+# Last change: 2026-12-30 17:43:09 UTC (sync mode: delta)
 1.12.37.113
 1.12.231.91
 1.13.183.49
@@ -5697,6 +5697,7 @@
 95.128.43.213
 95.128.168.227
 95.133.243.159
+95.139.171.96
 95.140.148.120
 95.141.34.222
 95.141.41.12
