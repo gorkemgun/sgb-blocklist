@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 115886
-# Last change: 2026-12-29 21:16:11 UTC (sync mode: delta)
+# Records: 115888
+# Last change: 2026-12-30 01:56:59 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -64965,6 +64965,7 @@ marmaratr.weebly.com
 marmaryar.duckdns.org
 marnetico.com
 marnikovel.capital
+maro.lol
 maronler.com
 maroplo.com
 marperplexity.top
@@ -100578,6 +100579,7 @@ tpumpuam.cfd
 tpumpuhadibkm.cfd
 tpurandevolstur.uk
 tpurndvuhzli.cfd
+tpvtrsandevu.art
 tpxlolrkm.shop
 tpyyz-cmw.com
 tqkibasvrsu-lexacan.work
