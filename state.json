@@ -1,28 +1,28 @@
 {
   "layout": 3,
-  "last_run": "2026-12-30 23:41:56",
-  "last_full": "2026-12-30 01:56:59",
-  "last_mode": "delta",
-  "date_gte": "2026-12-30 11:43:09",
-  "newest_record_date": "2026-12-30 21:30:26.783077",
+  "last_run": "2026-12-31 06:38:21",
+  "last_full": "2026-12-31 06:38:21",
+  "last_mode": "full",
+  "date_gte": null,
+  "newest_record_date": "2026-12-31 00:12:43.144377",
   "fetched": {
-    "domain": 135,
-    "url": 0,
-    "ip": 6,
-    "ip6": 0,
+    "domain": 489139,
+    "url": 6927,
+    "ip": 19659,
+    "ip6": 6,
     "ip6net": 0
   },
   "counts": {
-    "domains.txt": 489083,
+    "domains.txt": 489084,
     "urls.txt": 6927,
     "ipv4.txt": 19659,
     "ipv6.txt": 6,
     "ipv6net.txt": 0,
-    "url-list.txt": 515675,
+    "url-list.txt": 515676,
     "domains-from-urls.txt": 3305
   },
   "category_counts": {
-    "categories/domains-BP.txt": 261566,
+    "categories/domains-BP.txt": 261567,
     "categories/domains-CA.txt": 187,
     "categories/domains-MC.txt": 43235,
     "categories/domains-MD.txt": 67055,
@@ -45,17 +45,17 @@
     "categories/urls-PH.txt": 272
   },
   "delta_vs_previous": {
-    "domains_added": 33,
+    "domains_added": 1,
     "domains_removed": 0
   },
   "changed_files": [
     "categories/domains-BP.txt",
-    "categories/domains-MD.txt",
-    "categories/domains-PH.txt",
     "domains.txt",
     "url-list.txt"
   ],
-  "skipped": {},
+  "skipped": {
+    "domain": 4
+  },
   "api": "https://siberguvenlik.gov.tr/api/address/index",
   "generator": "scripts/sgb_sync.py"
 }
