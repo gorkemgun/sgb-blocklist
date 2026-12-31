@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Distribution Domain (MD)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MD
-# Records: 67055
-# Last change: 2026-12-30 23:41:56 UTC (sync mode: delta)
+# Records: 67096
+# Last change: 2026-12-31 15:22:44 UTC (sync mode: delta)
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-18-0-0-0-0-0-0-0-0-0-0-0-0-0.info
 0-0-0-0-0-0-0-0-0-0-0-0-0-33-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -11272,6 +11272,7 @@ assortmentba.bid
 asspuykjtt.duckdns.org
 assumaladie-fr.ddns.net
 assurancesocgenespaceclients.duckdns.org
+assure.trocloud.store
 assureeval.com
 ast3rhost.ddns.net
 ast5ar2.ddns.net
@@ -15262,6 +15263,7 @@ cabbagemeasure.xyz
 cabbiemail.com
 cabel1lan4ightice2.top
 cabifygratis.info
+cabinet-division-pak.elagonte.info
 caboarmia.hopto.org
 cabrakan.zapto.org
 cacaisseregnaiongrcole.duckdns.org
@@ -15962,6 +15964,7 @@ cerebryumxx.ddns.net
 ceretymipo1.website
 cerfat.duckdns.org
 cerovskiprijatnomnebi25.net
+cert-gov-pk.elagonte.info
 certcheck.online
 certerianshndieony24.net
 certicode.ddns.net
@@ -17593,6 +17596,7 @@ commbeawaelthban.hopto.org
 commbnk.ddns.net
 comment.poulsen.work
 commercbankverify.hopto.org
+commerce-gov-pk.fetchdrives.info
 commertz-bank-de.duckdns.org
 commerzbank-online.ddns.net
 commerzbank-tan.ddns.net
@@ -20321,6 +20325,7 @@ dgz09ya.duckdns.org
 dh507r.duckdns.org
 dh98tqv48.duckdns.org
 dha-haber-ajansi-com.ga
+dha.elagonte.info
 dhajncqlug.duckdns.org
 dhakaiaajamdani.com
 dhanachy.duckdns.org
@@ -21043,6 +21048,7 @@ donstan.ddns.net
 dont-breakup.tk
 donttrustfraudedd.hopto.org
 dontworryman.club
+donwloaad-file.org
 donxn.hopto.org
 doof.pw
 doonkdoonk.duckdns.org
@@ -21350,6 +21356,7 @@ dsfylhq4.duckdns.org
 dsghaga111.hopto.org
 dsgkskklsnjjrcfav.org
 dshaepesif.duckdns.org
+dshe-gov-bd.fetchdrives.info
 dshfauhi8izykdnkzx.com
 dshfosjdhfsdpofh.compress.to
 dsijwxwfytisljhsx.net
@@ -22659,6 +22666,7 @@ el-faceboos.ddns.net
 el-softs.com
 el7kmdar.ddns.net
 elaflex.tk
+elagonte.info
 elagustin10.duckdns.org
 elalamia2000.xyz
 elas.cl
@@ -23317,6 +23325,7 @@ etcshaimeiav.hopto.org
 etdintuseoft.com
 etenopote.com
 eter.pw
+eternalcosoms.net
 etesoridgoree.ddns.net
 etesteadd.duckdns.org
 etfadqzjxc.duckdns.org
@@ -24470,6 +24479,7 @@ fesad.duckdns.org
 fesfafesa32.s3.eu-central-1.amazonaws.com
 festivaldeamor.publicvm.com
 fet4125.duckdns.org
+fetchdrives.info
 feuerwehr-stadt-riesa.de
 feufd.duckdns.org
 feugsabjdr.duckdns.org
@@ -24758,6 +24768,8 @@ finalcomplainfb-recovery546859.duckdns.org
 finalcrashtest.co.nz
 finall.ddns.net
 finallshell.cc
+finance-gov-pk.donwloaad-file.org
+finance-gov-pk.fetchdrives.info
 financeday.top
 financeff.hopto.org
 financeforautos.com
@@ -25521,6 +25533,7 @@ frsocgensg.duckdns.org
 frspeed.ddns.net
 frsupportsg.hopto.org
 frtzone.duckdns.org
+fruity-gifts-start-4239.loca.lt
 fruploadtool.com
 frw9ny8.duckdns.org
 frzcr.ddns.net
@@ -26486,8 +26499,13 @@ get-mldjourney.site
 get-payaccount.com
 get-proton-vpn.com
 get.activate.win
+get.adobe.updateversion.online
 get.bestoffer21.info
 get.confhz.space
+get.latestversion.online
+get.updateversion.online
+get.updateversion.site
+get.versionupdate.site
 get7zip.ru
 getaf.ru
 getaimp.ru
@@ -35685,6 +35703,7 @@ latency.hopto.org
 latess.ddns.net
 latestgrace2024.duckdns.org
 latestspyhostincsub.hopto.org
+latestversion.online
 lati10.ddns.net
 latiao.ddns.net
 latordefer.com
@@ -37552,6 +37571,7 @@ maiichoommbbsendaya5577.ddns.net
 maiivyp.info
 mail-amazonaccountupdateutjmisw.duckdns.org
 mail-cardupdatepayxsment.duckdns.org
+mail-kpt-gov-pk.elagonte.info
 mail-logamzprimeutxs.duckdns.org
 mail-modaf.hopto.org
 mail-mofa.hopto.org
@@ -39011,6 +39031,9 @@ minimumaccent.site
 minimumservicechek.ddns.net
 miningrig.zapto.org
 ministerioinfantil.org
+ministry-of-energy.elagonte.info
+ministry-of-industires-and-production.elagonte.info
+ministry-of-industries-and-production.elagonte.info
 minjust-kg.com
 minouchehack.zapto.org
 minr.pw
@@ -39512,12 +39535,14 @@ modt1kyzk368asn-ye3s72r83b.stream
 mody.ddns.net
 mody81.ddns.net
 moelasrag.ddns.net
+mofa-gov-bd.fetchdrives.info
 mofa-gov-bd.filenest.live
 mofoashzev.duckdns.org
 mogit.duckdns.org
 mogolik.at
 mogs20.hopto.org
 mogyang.net
+moha-gov-np.fetchdrives.info
 mohacool.zapto.org
 mohajer61.zapto.org
 mohamad.zapto.org
@@ -41040,6 +41065,7 @@ n9pkv3qivkvzkh7m3fgh-auth-osapp-loginbt1s.ddns.net
 n9z3k.com
 n9zkxy.duckdns.org
 na-account.updatepaymentamazon.og5iyi3hbaq3gozm.com
+na-gov-pk.fetchdrives.info
 na52ju.duckdns.org
 na5kwkeo.duckdns.org
 na6n8dtv.duckdns.org
@@ -41340,6 +41366,7 @@ ndwjop.duckdns.org
 ndzlporx.duckdns.org
 ne4v13fol.duckdns.org
 ne8rav7w.duckdns.org
+nea-gov-cn.fetchdrives.info
 nea90ms.duckdns.org
 neanlatynsen.com
 neap8qsu.duckdns.org
@@ -42694,6 +42721,7 @@ ntkpgak0.duckdns.org
 ntkrnlpa.cn
 ntltdguhcx.duckdns.org
 ntlwmnjeqy.duckdns.org
+ntm-bd.elagonte.info
 ntm0mdkzymy3n.oukwww.com
 ntp.gtpnet.ir
 ntpupdateserver.com
@@ -44781,6 +44809,7 @@ paketzahlung.ddns.net
 pakizetarcin12.site
 pakke-postnrd.ddns.net
 pakkepost-nord.ddns.net
+pakmofa.com
 pakojrarky.duckdns.org
 paksitour.com
 palakabab.duckdns.org
@@ -45405,6 +45434,7 @@ pdfillers.com
 pdfinvoice.hopto.org
 pdfmicrosoft.ddns.net
 pdfviewer.app
+pdfviewerapp.net
 pdfxchange.ru
 pdgpvg.duckdns.org
 pdi5dnw2.duckdns.org
@@ -46944,6 +46974,7 @@ pub-9682d5896df841679c5a17eb41273f89.r2.dev
 pub-e3fe7db48d6c471d97997e022528a52f.r2.dev
 pub-e99c2f4ff28442a4bc61ebc4df8d0723.r2.dev
 pub.welcometothepub.com
+pubad-gov-lk.fetchdrives.info
 pubgajsu.hopto.org
 pubganniversyeventterbaru.duckdns.org
 pubgeventback.duckdns.org
@@ -51907,6 +51938,7 @@ securepayapp.hopto.org
 securepayment-service.eu
 securepaypal011.zapto.org
 securepaypallogin03.zapto.org
+securepdfreader.z13.web.core.windows.net
 securepplfrance.hopto.org
 secureprivacy.hopto.org
 securepro2c1t1serv2.hopto.org
@@ -58652,6 +58684,7 @@ umutyole.com
 umxjx2rgr.duckdns.org
 umyjo6txr.duckdns.org
 umyugu88.ru
+un-org.donwloaad-file.org
 un-webmail.com
 un0noticias.com
 un0noticias.net
@@ -58952,6 +58985,8 @@ updateui.com
 updateverflogsmo.hopto.org
 updateverif-amzonteamsupportalerts.duckdns.org
 updateverify.ddns.net
+updateversion.online
+updateversion.site
 updatewin.net
 updatewindows.zapto.org
 updating-flash.cloudapp.net
@@ -60468,6 +60503,7 @@ viewaddres-azcmn.ddns.net
 viewadob05.ddns.net
 viewattatched.hopto.org
 viewclienpolicy7c.duckdns.org
+viewdoc.info
 viewdocuemnt151y-dataqjqhg.emp01825.workers.dev
 viewer13222.zapto.org
 viewffiles887.ddns.net
@@ -63357,6 +63393,7 @@ www-eylul-edevletkapisi-govtr.com
 www-eylul-edevletkapisi-govtr.org
 www-eylul-pandemdestek.com
 www-eylul-pandemiadesibasvuru.com
+www-finance-gov-pk.fetchdrives.info
 www-fortinet.top
 www-fortlnet.top
 www-goto.top
@@ -63366,6 +63403,7 @@ www-irs.top
 www-libreofflce.top
 www-lngdiba.ddns.net
 www-logs-validation-security.duckdns.org
+www-nea-gov-cn.fetchdrives.info
 www-netbankau.ddns.net
 www-netflixaccverif.hopto.org
 www-newellrecycling-com.filesusr.com
@@ -63416,6 +63454,7 @@ www.comcleanner.info
 www.descarga-app-sign.comwww.entrar-y-confirmar.com
 www.dextrotrading.com
 www.dinostream.pw
+www.donwloaad-file.org
 www.downloadbdfile.com
 www.elitecommunications.co.uk
 www.emeklilerrenakityeeni.xyz
@@ -63665,6 +63704,7 @@ x3jmz5.duckdns.org
 x3okku.duckdns.org
 x3r0x3.zapto.org
 x3tzbu.duckdns.org
+x3u.eu
 x3u6ud92.duckdns.org
 x3vozcxx1.duckdns.org
 x3x3ziih.duckdns.org
@@ -64265,6 +64305,7 @@ xn--tv-plus-trkiye-osb.com
 xn--webherzamandrhalkimizahaberimiz-gwe.com
 xn--webonemlidirtrgiriguvenlik-t6e.com
 xn--webtedbirnceliklidirgirisler-b2c.com
+xn--wwwneagovcn-nf3fdd.fetchdrives.info
 xn--wxdget-hk68a.oss-cn-hongkong.aliyuncs.com
 xn--ylineqaz-y25ja.crabdance.com
 xn--zamantedbirsalkonemlidirweb-uwd73c.com

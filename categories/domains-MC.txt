@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Malware Command Center (MC)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=MC
-# Records: 43235
-# Last change: 2026-12-30 17:43:09 UTC (sync mode: delta)
+# Records: 43414
+# Last change: 2026-12-31 15:22:44 UTC (sync mode: delta)
 0-000-0.pages.dev
 0-day.us
 0.solucionegos.top
@@ -55,6 +55,7 @@
 09c1bf27a36e8bf37890545a958fa2c3.de
 09ccav.xyz
 09dfwss6g1v73sya.online
+09y2wnve3qlikv4p.yzvvb.net
 0a305ffb2a1d41f6870eac02f9afce89.xyz
 0a33ad4f7f11h.net
 0aa0cf0637d66c0d.com
@@ -990,6 +991,7 @@
 3in1coffeecup.website
 3izxohhwhgmlg4bc4t6.net
 3jsufi.com
+3k0f77f4nq7qa4a.icu
 3k7d7v5hn.workers.dev
 3k7m1n9p4q2r6s8t0v5w2x4y6z8u9.com
 3llah23.run.place
@@ -1569,6 +1571,7 @@
 7yp9nc.info
 7ze0wimrtm606phmg9j.iaffx.ru
 7zip.golf
+8.www.simplns.xyz
 80001.me
 8000n.uqin.ru
 800822028.corolain.ru
@@ -1643,6 +1646,7 @@
 897midasgold.ddns.me
 89d65.naderiata0.com
 89fj.com
+89ucw96djpr6lzc.icu
 8a7186awkjsdf.site
 8a77d.uqauv.cn
 8adiletasarim.com
@@ -1691,6 +1695,7 @@
 8uop1iz87fw4k2q68q.icro6.ru
 8vh7uizstjhnb.life
 8y46.msserveruploadresetsystemsrts.com
+8yh2189d.xyz
 8yz14ajtw7rg9gqv4d14x0mee1zx9sqg35.click
 900xw.candid1.com
 909nu3dx3rgk13.com.de
@@ -2025,7 +2030,12 @@ aa1232211.com
 aa369369.f3322.org
 aa86a52a98162b7d.com
 aa87e6e6163f807b6fd9a2d57e9c99f0.com
+aaa.dailyaswuse.site
 aaa.gggatat456.com
+aaa.imline.cc
+aaa.oceanconservancy.organic
+aaa.simplns.xyz
+aaa.wishmeanswish.com
 aaa.xxxatat456.com
 aaa.xyz
 aaa777.ddnsking.com
@@ -2621,6 +2631,7 @@ advantagepointbeavioral.com
 advcl.com
 advenced-ip-scanner.com
 advennture.top
+adventcookie.com
 adventsales.co.uk
 adventure65.xyz
 advertbart.com
@@ -2637,6 +2648,7 @@ advertxman7x.xyz
 advfiit.com
 adviceturn.xyz
 advisary.army-govbd.info
+advisorstatistic.sbs
 advisory.army-govbd.info
 advkpokybyroajmle.org
 advnaced-ip-skanner.top
@@ -5301,6 +5313,7 @@ bahaius.info
 bahasaindowerguj.club
 bahrdevo.endoftheinternet.org
 bahri.site
+baidu.dailyaswuse.site
 baidu.gddos.com
 baidwxgr.com
 baiksan-kr.com
@@ -5554,6 +5567,7 @@ bb14cdc38bd26237.com
 bb62sbtk3yi.com
 bbaa.store
 bbad1dcadd801af41da97ecf292b147f.xyz
+bbb.dailyaswuse.site
 bbb.wordpressau.com
 bbb1-9we.pages.dev
 bbbbkkkk.com
@@ -5944,6 +5958,7 @@ bghjpy.biz
 bghyh.cf
 bgjuknsx.com
 bgkfnx.com
+bgkt.net
 bgobgogimrihehmxerreg.site
 bgrcjfvixkqmlif.ru
 bgrkj.com
@@ -6999,6 +7014,7 @@ builderwebsite.biz
 building4business.net
 buildneeds.net
 buildoc.co.jp
+buildthekingdoms.com
 buildthenations.info
 builtx.ddns.net
 bujoke.com
@@ -7103,6 +7119,7 @@ butardeang.leneterade.ru
 butikleyla.ga
 butiksude.tk
 butungecegozum.xyz
+buud.top
 buuncanlidersvarmi11.com
 buutzohvrb.duckdns.org
 buvatanhepimizin.xyz
@@ -7129,6 +7146,7 @@ buyvault.shop
 buzz4375.xyz
 buzzedcompany.com
 buzzybeet.net
+bv3.fiveice.shop
 bvcinema.net
 bvgroupcos.com
 bvgtt5.gq
@@ -7255,13 +7273,16 @@ c2.baobeihuijia.cyou
 c2.fvbonk.buzz
 c2.installscenter.com
 c2.ios.catcoinglobal.top
+c2.ios116.eu.cc
 c2.ios8get.com
+c2.kuihuakeji.top
 c2.saintpetersburgresident.ru
 c2.shopreviewt.top
 c2.sould.me
 c2.tralalarkefe.com
 c2.vpnhub.it.com
 c2.wesszaoopepekudo.tech
+c2.wisecieaner.com
 c233o.mylogin365.com
 c23nu.uqauv.cn
 c277777.vip
@@ -7491,6 +7512,7 @@ canyonmere.cc
 canyouse.duckdns.org
 caodaydungso.ddns.net
 caoliao.co
+caomei.bar
 caowo0.ddns.net
 caoy9n.c1.biz
 caoyong5.com
@@ -7717,6 +7739,10 @@ cc5034.com
 ccammutom.ddnsgeek.com
 ccarden.com
 ccb112e217d4.com
+ccc.dailyaswuse.site
+ccc.imline.cc
+ccc.oceanconservancy.organic
+ccc.wishmeanswish.com
 cccodes.cloud
 ccenter.tech
 ccgmfbhaogcudtb.cn
@@ -8464,6 +8490,8 @@ ciuscorp.com
 civicoscolombia.com
 civicpulse.info
 civilarsea.surf
+civitasglobalinsight.com
+civitasglobalinsighte.com
 ciwder.ddns.net
 cixarnjjsuybstm.com
 ciyejmogsxnefypiwpew.com
@@ -8575,6 +8603,7 @@ clickmsummer.com
 clicko.click
 clickproductionteamru.top
 clickthistogo.com
+client.8yh2189d.xyz
 client.cloudocs.space
 client.googleapis.online
 clientlogin.blitzcapital.net
@@ -8677,6 +8706,7 @@ cloudaskquestioning.eastus.cloudapp.azure.com
 cloudaskquestioning.eastus.cloudapp.azure.com.net
 cloudataserver.com
 cloudcenter.top
+cloudcenterm.homes
 cloudchat-dl.com
 clouderive.com
 cloudfiles.club
@@ -9679,6 +9709,7 @@ cskh.evnspo.cc
 cskh.evnspr.cc
 cskpdg.com
 csmbuildersllc.com
+csnew.8848global.cc.cd
 csnwlanfzv.duckdns.org
 csob-93ef49e7a.tbc-app.life
 csomfdujfgpwkot.cn
@@ -9986,6 +10017,7 @@ d.diragame.com
 d.knskjb.info
 d.p.formaxprime.co.uk
 d.wanyouxi7.com
+d.www.buildthekingdoms.com
 d001.ddns.net
 d027d8e364a6187.ticat31.ru
 d089981453d4.com
@@ -10093,6 +10125,7 @@ daichetmob.sbs
 dailteeau.com
 daily.alltop.asia
 daily.getfreshdata.com
+dailyaswuse.site
 dailydownloads.net
 dailyemploy.com
 dailyglad.org
@@ -10380,6 +10413,7 @@ ddws.ddns.net
 ddyxwhgipanvlvj.su
 de-msupdate.com
 de.ztec.store
+de26y4jg1.mydomain2026.xyz
 dead1.ddns.net
 deadcpaping.club
 deaddereaste.today
@@ -10751,6 +10785,7 @@ dexglcuornlolte.cn
 dexspot2x.xyz
 dexterenterprise.net
 df.dvdstoreshopper.org
+df.fs11111.xyz
 df1.kamalak.at
 df1b8j2iwbl33n.life
 df2f2f2f2f2f2.xyz
@@ -10824,6 +10859,7 @@ dhdsjsdjxc.duckdns.org
 dhemgldxkv.com
 dhflvowjs.com
 dhgdhgjid.my.id
+dhhe.net
 dhhlllde.cfd
 dhhlllde.sbs
 dhhuxsutrbvp.info
@@ -11111,6 +11147,7 @@ dkwugl.com
 dkwzqyt.com
 dkyafowrx.com
 dl.ddu.software
+dl.hb6ywyh5v6jmlfw.icu
 dl.kasperskyupdates.com
 dl.micbig.top
 dl.nmcyclingexperience.com
@@ -11316,6 +11353,7 @@ document-share.info
 document-share.live
 document-sharing.online
 document-view.live
+document.precisionediting.online
 document.support-recoverycustomers.services
 documentapproved.click
 documentation.ddns.net
@@ -11330,6 +11368,7 @@ documents-preview.com
 documents-view.live
 documents.accounts-support.services
 documents.mobile-messengerplus.network
+documents.un.precisionediting.online
 documentsfilesharing.cloud
 documentshare.info
 documshare.org
@@ -11583,6 +11622,7 @@ downloads-pc-desktop.com
 downloads-windows-app.com
 downloads-windows-apps.com
 downloads.flashplayerup.com
+downloads.longtermwinds.com
 downloads.softupdate-online.top
 downloads.trendav.vip
 downloadsbeta.com
@@ -12709,6 +12749,7 @@ emydga.com
 emydh4vzvk.cn
 emyeju21.ddns.net
 emyeju22.duckdns.org
+en.cibercuba.buildthekingdoms.com
 en.eredirected.xyz
 en.mcafee-service.us.com
 en1inei2.top
@@ -14320,6 +14361,7 @@ fiunzcsmj.com
 five.drinkypalapp.com
 five.nameapp.xyz
 fivebit.io
+fiveice.shop
 fivemanchool.com
 fivemhostconnect.ddns.net
 fivepagegames.ddns.net
@@ -14767,6 +14809,7 @@ frankfurt.de.socialfreedom.party
 frankgavin47.xyz
 frankiechristensen487.xyz
 frankkystein.art
+franknews.imline.cc
 frankooxyz2.ddns.net
 fransislopesierra09.duckdns.org
 frantinhoothetan.cf
@@ -14908,6 +14951,7 @@ frystmor.city
 fs.fdghe.icu
 fs.vjddg.icu
 fs.zvdeasa.icu
+fs11111.xyz
 fs5daf9asd5841as8d.digital
 fsakjasfjk215512.xyz
 fsasafsaf215.xyz
@@ -15334,6 +15378,8 @@ gazete.freeddns.org
 gazianteprecorddss.com
 gazlagelsindedikb.tk
 gazozsarap1d.com
+gb26y4jp1.mydomain2026.xyz
+gb26y4jp2.mydomain2026.xyz
 gbackup.gogleshare.xyz
 gbbrg45g.gb.net
 gbc0m4yh5rixmlqhwvo.com
@@ -15834,6 +15880,8 @@ glass47485.xyz
 glchqx.com
 glecekyil123.site
 gledajtv.online
+glginsights.precisionediting.dailyaswuse.site
+glginsights.precisionediting.online
 glib-warnings.000webhostapp.com
 glidehigh.es
 glitch-vibe.com
@@ -17023,6 +17071,7 @@ hazemmohamed0018.myftp.org
 hazinebakanligi-pandemiyardim.com
 hazoma9.hopto.org
 hb-devletpaketdestekleri.com
+hb6ywyh5v6jmlfw.icu
 hbakun.geek
 hbbjlufrhq.ainhow.ru
 hbcgdzye.com
@@ -17483,6 +17532,8 @@ hjvmtdddlqqsjwi.ru
 hjyov.com
 hk.demo-staging.leansitekit.com
 hk.myshujuku.com
+hk26y1jxb.mydomain2026.xyz
+hk26y1jxb2.mydomain2026.xyz
 hk3000.ddns.net
 hkdauaysyjceqjo.su
 hkdhhwsafvnef.site
@@ -17501,6 +17552,7 @@ hkjhz9bd1gpj4nfez.com
 hkjrfmxu.com
 hkjtgvtatifjkmk.cn
 hkjvvutlkcbj.xyz
+hkkh2026.mydomain2026.xyz
 hkmtdr.ddns.net
 hko1yucr.ga
 hkrevolt.com
@@ -17511,6 +17563,7 @@ hkslesa4.com
 hkslesa5.com
 hkslesa8.com
 hkslesa9.com
+hktest1.mydomain2026.xyz
 hkulibjxdemoock.ru
 hkxpqdtgsucylodaejmzmtnkpfvojabe.com
 hl8x3kjqj0f9jk6.icu
@@ -17985,6 +18038,8 @@ hurr.zapto.org
 hurremsultatsk.tk
 hurricane.myq-see.com
 hurricaneletmedie.ddns.net
+hurriyet.oceanconservancy.organic
+hurriyet.precisionediting.online
 hurse.ddns.net
 hus999.ddns.net
 husd8uasd9.online
@@ -18240,6 +18295,7 @@ idjhvn4m.pro
 idjyx.com
 idkfcn.com
 idkff7m1lac3g.biz
+idkh2026.mydomain2026.xyz
 idlvlcsmcqgtwpxwi.org
 idmemndakkahuhp.cn
 idms-manage-on.linedata.sbs
@@ -18424,6 +18480,7 @@ ilyes99.hopto.org
 ilyfk.com
 ilypvth.com
 ilz3zt.info
+im.3k0f77f4nq7qa4a.icu
 im.dev
 im.douwen.me
 im9ov070725iqu.com
@@ -18487,6 +18544,9 @@ imhoelec.yachts
 imhvclokyu.nfluen.ru
 imilarityapi.xyz
 imkansizgeceler.xyz
+imline.cc
+imline.com.simplns.xyz
+imline.precisionediting.online
 imloveratnik.ddns.net
 immafattyratty.ddns.net
 imme.cc
@@ -18532,6 +18592,12 @@ in-snoqualmievalley.com
 in-tollroadgouv1.com
 in-www.com
 in.statefinancebank.com
+in26y1jxb.mydomain2026.xyz
+in26y1jxb2.mydomain2026.xyz
+in26y1jxb3.mydomain2026.xyz
+in26y1jxb4.mydomain2026.xyz
+in26y4jp1.youdao.space
+in26y4jp2.youdao.space
 in32hbccw.oneconcord.net
 inaftsilas.incenctome.ru
 inam.ddns.net
@@ -19152,6 +19218,7 @@ ios.msg
 ios.teegrom.top
 ios.test
 ios.vdvd2026.com
+ios18.caomei.bar
 ios26.crowdsec.site
 ios33.crowdsec.site
 ios99.crowdsec.site
@@ -19644,6 +19711,7 @@ javaruntimeversioncheckingapi.azurewebsites.net
 javascript-67t.pages.dev
 javascriptdev.net
 javascriptnumber.com
+javascriptt.com
 javdjaqjegqj13gj1.xyz
 javdomdich.biz
 javlover.club
@@ -19669,6 +19737,7 @@ jbkza9h7.atwebpages.com
 jbltp.ddns.net
 jbmkdz.com
 jbmnx.com
+jbnggovh06njlfv.icu
 jbnvwpxokk.duckdns.org
 jbnwvs.com
 jbojtfevrslmfxrqn.net
@@ -20045,11 +20114,18 @@ jp.bit728.eu.cc
 jp.uubmi.com
 jp.videoyyy.com
 jp1y36.it2ua.com
+jp26y4jg1.mydomain2026.xyz
+jp26y4jg2.mydomain2026.xyz
+jp26y4jg2.youdao.space
+jp26y4jp.youdao.space
+jp26y4jp1.mydomain2026.xyz
 jpbxgs.com
 jpdcgb.com
 jpdga.com
 jperezprieto-prg.com
 jpghw.com
+jpkh2026.mydomain2026.xyz
+jpkh2026.yydshell.lat
 jpmorgan-fisrt.homelinux.com
 jpmsrg.com
 jpodl4n.kxq79.com
@@ -20343,6 +20419,7 @@ k5k87.eenho.ru
 k5kcubuassl3alrf7gm3.appsync-api.eu-west-1.avsvmcloud.com
 k5mh1nu4450.tradecur.ru
 k6ue95v1ca2r.online
+k7r2m9x4.com
 k7tgu.com
 k8ccyn.com
 k8cf0j5u.cf
@@ -21119,6 +21196,7 @@ klickus.com
 klickus.in
 klifers21.net
 kliktshirts.com
+klil.top
 klimam24derecexd.com
 klings-ai.com
 klingxai.com
@@ -21348,6 +21426,10 @@ kqknppfkmbhcqcft.com
 kqknppfkmbsiclrn.com
 kqlnppvkmbocqcvt.com
 kqlvpy.com
+kr2026y4j.mydomain2026.xyz
+kr2026y4jp2.youdao.space
+kr26y1jxb.mydomain2026.xyz
+kr26y1jxb2.mydomain2026.xyz
 kra231enikl.site
 kra2linar2est.site
 krakenfolio.com
@@ -21445,6 +21527,7 @@ kuerxgcxvpbjace.su
 kuhhukeshukhusehufsilawjiauwbwd.com
 kuhnyg.com
 kuicksy.in
+kuihuakeji.top
 kuikfyttsrjjahj.ru
 kukpofdgbro.pw
 kukurusa27.com
@@ -22555,6 +22638,7 @@ longitudde.digital
 longitude-powerpoint-geek-upgrade.trycloudflare.com
 longlakeweb.com
 longlonghair.top
+longtermwinds.com
 longtester.com
 lonriley.com
 lookinlip.info
@@ -22947,6 +23031,7 @@ m0.nu
 m0j97.aregive2.com
 m0troppm.site
 m1.uptime66.com
+m1234.icu
 m185w.ylogi.ru
 m1lgr4u.ddns.net
 m1ngs1.ddns.net
@@ -23412,6 +23497,7 @@ mailbox-inbox-bd.com
 mailbox3-inbox1-bd.com
 mailchimp-addons.com
 mailchimp-passkey.com
+mailcookies.net
 maildrive.email
 maildrive.icu
 maildumpbumpboot.xyz
@@ -23950,6 +24036,7 @@ medfastpower.weebly.com
 medfioytrkdkcodlskeej.net
 media-seoengine.com
 media.vietnamflash.com
+media.www.buildthekingdoms.com
 mediabox.live
 mediacloud.space
 mediaclouds.live
@@ -23988,6 +24075,7 @@ meet-work.info
 meet.atlanticcouncil.co
 meet.atlanticcouncil.live
 meet.caladangroup.xyz
+meet.parallel2026.space
 meet.selinicapital.xyz
 meet.ubi-safemeeting.online
 meeten.us
@@ -24530,6 +24618,7 @@ minernewage.com
 minerz.duckdns.org
 minetard.linkpc.net
 minewave.info
+minez.me
 minfintymexbr.geekgalaxy.com
 ming.chujong.com
 mingeloem.com
@@ -25464,6 +25553,7 @@ my1drv.live
 my1drv.online
 my1empire.duckdns.org
 my1stpandorabox.website
+my26y4jp1.mydomain2026.xyz
 my2cloudlive.com
 myaccount-googie.com
 myaccount.cgmail.pe.hu
@@ -25516,6 +25606,7 @@ mydesinger.com
 mydfoflvtxqckjj.com
 mydns101.ddns.net
 mydomain1442.ddns.net
+mydomain2026.xyz
 mydomainxyz.xyz
 mydownfile.z11.web.core.windows.net
 mydownload.z29.web.core.windows.net
@@ -25620,6 +25711,7 @@ mysteriodomundo.ddns.net
 mystorrpageee.rf.gd
 mystudyup.com
 mytaxclientcopy.com
+mytest1.mydomain2026.xyz
 mytestdomain3122021.duckdns.org
 mytraderstore.com
 mytrailinvest.net
@@ -26290,6 +26382,7 @@ nfiru.xyz
 nflrjsaqsvfwukg.ru
 nfmcq.com
 nfmmlrkagflemt.top
+nfoio.net
 nftmatrixed.info
 nfvksdh.com
 ng28jt.xyz
@@ -26667,6 +26760,7 @@ norpor.shop
 north-area.bbsindex.com
 north-star.vip
 northbridgeads.com
+northernirelandvvorld.com
 northewsd.site
 northice.xyz
 northogden572.xyz
@@ -27081,6 +27175,8 @@ occoman.com
 occt.dev
 occupy-blushi.sbs
 occur436.xyz
+oceanconservancy.oceanconservancy.organic
+oceanconservancy.organic
 oceane-crooks.pserver.ru
 oceansharebank.com
 oceansurvey.club
@@ -28093,8 +28189,11 @@ p.p.formaxprime.co.uk
 p.shadow-mods.net
 p0.lpjulidny7.com
 p0.r11n53.info
+p001.pw
 p02n.yk6zh.com
+p1.aaa.dailyaswuse.site
 p1.feefreepool.net
+p1.www.dailyaswuse.site
 p1ersonbro.com
 p1nkxxx.ddns.net
 p1snu5ihspw2hm.hwq0x.com
@@ -28121,6 +28220,8 @@ p3644.olinefw1.com
 p364y.canahe.ru
 p3jg5f.info
 p3t3rn819.hopto.org
+p4.aaa.dailyaswuse.site
+p4.bbb.dailyaswuse.site
 p4.lpjulidny7.com
 p4ersonbro.com
 p4iin47.ddns.net
@@ -28342,6 +28443,7 @@ parabizdeeee.surf
 parabmasale.com
 parachute35445.xyz
 paradiseadverts.ru
+parallel2026.space
 parallelsdesktop.pro
 parallelsmaster.com
 parapluie.ddns.net
@@ -29021,6 +29123,7 @@ pizdausa.pw
 pizz.site
 pizzachip.com
 pizzasreason.info
+pjdv.org
 pjflgk.com
 pjirpntioqogriq.ru
 pjmlwa.com
@@ -29055,6 +29158,7 @@ pkpfuqmwjmjsrmi.ru
 pkqont.com
 pkrdela.com
 pktveh.com
+pku.mirrorfinish.lol
 pkxlncghq.com
 pkzybgc.com
 pl.fhm.icu
@@ -29535,6 +29639,7 @@ preach687786.xyz
 prebwle.su
 precede7687686.xyz
 precisionbiomeds.com
+precisionediting.online
 precisiongmbh.tk
 predator.host
 predatorx.one
@@ -30140,6 +30245,7 @@ pzxyhbdlm.com
 q.cityitsol.com
 q.znnk.shop
 q0.wf
+q1.cloudcenterm.homes
 q1ls1ho9x7wsxlu.icu
 q43n4.4k01.com
 q5ncv0dekcm8a1p.biz
@@ -30201,6 +30307,8 @@ qconbnnmzm.duckdns.org
 qcqfhqaycelsvfr.cn
 qcsnz73dut3tobud2gr.com
 qcxjz.com
+qd.javascriptt.com
+qd.xixikeji.vip
 qdfgckvr.com
 qdgbxxnfgnejnpl.su
 qdh71-y6j7vxgw046v4cvgga.live
@@ -31907,6 +32015,7 @@ rtwsnepmd.com
 rtxqysvgu.com
 ru-passport.online
 ru.coziest.lol
+ru26y4jp1.youdao.space
 ru94cb2b5ed89d7c.ru
 rubbolt.xyz
 rubbot.xyz
@@ -32653,6 +32762,8 @@ scrkmdhvl.com
 scrkphw.com
 scropenpaz.subindometa.world
 scsmd.ddns.net
+scu.dailyaswuse.site
+scu.usatodayso.com
 scvpqsbeuajoyqt.su
 scxot.com
 scxvkqpctj.duckdns.org
@@ -33348,6 +33459,8 @@ sfwznex.com
 sfyra.com
 sfznqg.com
 sg.znav16.info
+sg26y4jg.mydomain2026.xyz
+sg26y4jp.youdao.space
 sgadvocats.com
 sgahugu4ijgji.xyz
 sgasecsstfukqcb.ru
@@ -33765,6 +33878,7 @@ simpleyo5.cf
 simpleyo5.tk
 simplifymedia.pw
 simplmizer.duckdns.org
+simplns.xyz
 simplyhoodclothing.com
 simplypetcharity.website
 simportexx.tk
@@ -35086,6 +35200,7 @@ streamingsite.xyz
 streamingsplays.com
 streamingszone.com
 streammobs.com
+streamzaply.com
 stredenpintal7.sistemapreparatorio.io
 stredential7.sistemaaproparatorio.io
 stredential7.sistemapreparatorio.io
@@ -36265,6 +36380,7 @@ tezevtax.xyz
 tezhelandimkro.top
 teztakmysle.ddns.net
 tf.iasxa3.info
+tf.p001.pw
 tfama.duckdns.org
 tfb75yh777mc9yg8q53xk9.org
 tfcueler.xyz
@@ -36294,6 +36410,7 @@ tgewtkyeccaplbx.cn
 tgfjswb.com
 tghkop.com
 tgjnyboh.com
+tgkh2026.mydomain2026.xyz
 tgoime.com
 tgqhenky.com
 tgqkuads.com
@@ -36721,6 +36838,25 @@ tjewrftldy.duckdns.org
 tjgkhqayz.com
 tjj.active-microsoft.com
 tjjmcitninqvovv.ru
+tjkehug1.mydomain2026.xyz
+tjkehug1.youdao.space
+tjkehug2.mydomain2026.xyz
+tjkehug2.youdao.space
+tjkehug3.youdao.space
+tjkehup1.mydomain2026.xyz
+tjkehup1.youdao.space
+tjkehup2.mydomain2026.xyz
+tjkehup2.youdao.space
+tjkehup3.mydomain2026.xyz
+tjkehup3.youdao.space
+tjkehup4.mydomain2026.xyz
+tjkehup4.youdao.space
+tjkehup5.mydomain2026.xyz
+tjkehup5.youdao.space
+tjkehup6.mydomain2026.xyz
+tjkehup6.youdao.space
+tjkehup7.mydomain2026.xyz
+tjkehup7.youdao.space
 tjnxbuwc.com
 tjuxvwn.com
 tjweifukeji.com
@@ -37479,6 +37615,7 @@ turkordusu1453.net
 turkoskeri.site
 turktelekom-5g.com
 turkyedu-online.com
+turn.parallel2026.space
 turn35223.xyz
 turn457.xyz
 turnkeyaiagents.com
@@ -37500,6 +37637,7 @@ tutm9tq5dicm7f1.icu
 tutoptut.top
 tutorat120.ddns.net
 tuvalul.cyou
+tuwan.yzvvb.net
 tuxgofp.com
 tuysfw.com
 tuyukj.eu
@@ -37535,6 +37673,10 @@ tw.5ljvjo.info
 tw.api.vpon.com
 tw.ggtot5.info
 tw.mcafee-upgrade.com
+tw26y4jp1.youdao.space
+tw26y4jp2.youdao.space
+tw26y4jxb.mydomain2026.xyz
+tw26y4jxb2.mydomain2026.xyz
 twbtc.space
 twcz.pro
 twczb.com
@@ -37982,6 +38124,7 @@ umxcubrail.xyz
 umxkexskgtctvws.cn
 umxpc.strovesqu.ru
 un-asia.co
+un.precisionediting.online
 un20250227-23.fun
 unalikeapparel.com
 unarvo.space
@@ -38377,6 +38520,15 @@ us06webzoomus.pro
 us2-mail-login-profile.site
 us2.login-users-account.site
 us2.s3bucket-azure.online
+us26y4jg.youdao.space
+us26y4jg1.mydomain2026.xyz
+us26y4jg2.youdao.space
+us26y4jp1.mydomain2026.xyz
+us26y4jp1.youdao.space
+us26y4jp2.mydomain2026.xyz
+us26y4jp2.youdao.space
+us26y4jp4.mydomain2026.xyz
+us26y4jp5.mydomain2026.xyz
 usa-careers.com
 usa-online-degree-29o.bond
 usa.4jrb7xn8rxsn8o4lghk7lx6vnvnvazva.com
@@ -38387,6 +38539,7 @@ usaa-unlock.com
 usaa-unlock.net
 usababa.myfw.us
 usama.duckdns.org
+usatodayso.com
 uscplxsecjs.ddnsgeek.com
 usd.jared-don.com
 usd7o88wemlutx5.xyz
@@ -38462,6 +38615,8 @@ usseorganizedw.shop
 ustam.cc
 ustate769.ddns.net
 usteouraph.com
+ustest1.mydomain2026.xyz
+ustest2.mydomain2026.xyz
 usteuste.site
 usto2.icu
 ustumbasimhalales.com
@@ -38631,6 +38786,7 @@ v-new.cloud
 v.qwezxcq18.pw
 v.verifyartical.com
 v0.ifvfre.info
+v0kez1gofqaec9j.icu
 v0rzpbu.com
 v0tingsystem.github.io
 v1.fym5gserobhh.pw
@@ -39048,6 +39204,7 @@ vhspvkpjssyhxay.ru
 vhsyofgq.com
 vhtevltbqxqlemyl2w.com
 vhu.kgfhre.icu
+vi0hgoreyvixybx.icu
 vialer.com.br
 vialikedin.org
 vibeportal.ddns.net
@@ -39352,6 +39509,7 @@ vmud.net
 vn-eid.com
 vn.grxfrp.info
 vn.mma888.cc
+vn26y4jp1.youdao.space
 vn404.008php.com
 vnc-new.ddns.net
 vnc.kcii2.com
@@ -39592,6 +39750,7 @@ vtkpjcmbkmhyvwl.ru
 vtlwxyhvcjfvype.ru
 vtqgo0729ilnmyxs9q.com
 vtr1rg2d9jq.jp
+vtxb.org
 vtxhospital.com
 vtykvjbmhkpah.hbmc.net
 vtylqdkoa.com
@@ -40466,7 +40625,9 @@ wirtualcleens.com
 wiry.feelingshapetrack.cc
 wisdomlawacademy.com
 wise3256.xyz
+wisecieaner.com
 wishgrove.cfd
+wishmeanswish.com
 wishnwish.com
 wishwoodenfish.com
 wislyytest.ddns.net
@@ -40960,13 +41121,16 @@ www.blackcat880.shop
 www.blacklace.club
 www.bmsafetyconsulting.com
 www.bodegabudeguer.com
+www.buildthekingdoms.com
 www.cancermassive.com
 www.capitalxpresslogistic.live.firstnationalbank.live
+www.ccc.oceanconservancy.organic
 www.cdn7854.workers.dev
 www.celtabet151.xyz
 www.chanderbhushan.com
 www.chasinglydie.com
 www.cheng770.cyou
+www.civitasglobalinsight.com
 www.civitize.com
 www.clutterfix.biz
 www.codingdrunk.in
@@ -41046,8 +41210,11 @@ www.holidayacrestreefarm.com
 www.homeadditon.com
 www.honeyhouse.biz
 www.huabei86.com
+www.hurriyet.precisionediting.online
 www.hvaycz.cf
 www.ig26.com
+www.imline.cc
+www.imline.precisionediting.online
 www.index-consulting.jp
 www.indiasunsung.com
 www.informationbike.com
@@ -41122,10 +41289,12 @@ www.perusmartcity.com
 www.philipfaziofineart.com
 www.phlovel.ru
 www.pinkkaszd.ws
+www.pku.mirrorfinish.lol
 www.plexisco.com
 www.ppp.gggatat456.com
 www.ppp.xxxatat456.com
 www.pqoyruw.ga
+www.precisionediting.online
 www.prismlab.xyz
 www.profile-keybord.com
 www.pv.porno-apk.com
@@ -41169,6 +41338,7 @@ www.service-management.tk
 www.seventhcircleofhelena.com
 www.shenshi58.com
 www.shipcardonlinehelp.com
+www.simplns.xyz
 www.sirtechie.xyz
 www.sitennews.com
 www.sitesafecdn.dynamic-dns.net
@@ -41232,9 +41402,11 @@ www.webgplsolucoes.xyz
 www.wetnat049.xyz
 www.wghakt016.xyz
 www.whyog.ml
+www.wishmeanswish.com
 www.wonderwritings.com
 www.wpenglneweb.com
 www.wqplw.ml
+www.www.simplns.xyz
 www.wxqzav.com
 www.xiaojue.cyou
 www.xn--666-8ja.com
@@ -41563,6 +41735,7 @@ xisgerhn.com
 xistroom.ddns.net
 xiuxw.com
 xixi.dj111.top
+xixikeji.vip
 xiyost.com
 xizr.inteleksys.com
 xj39k2update.pythonanywhere.com
@@ -41573,6 +41746,7 @@ xjkbhysexthnpl.top
 xjki5.bszu53.ru
 xjl5a.unkdj.xyz
 xjpakmdcfuqe.biz
+xjpkh2026.mydomain2026.xyz
 xjpmorganx.app
 xjpvvwngkscyylw.cn
 xjroy.com
@@ -41930,6 +42104,7 @@ xzz.pier46.com
 y-ml.co
 y.p.formaxprime.co.uk
 y.szmr.org
+y.tuwan.yzvvb.net
 y123aesrg3g2jm.site
 y1ly6n.us
 y1mee.net
@@ -41945,6 +42120,7 @@ y6n.riyll.ru
 y78a4.baza01.com
 y7c.no-ip.info
 y7moj.uqauv.cn
+y92v1hipjcv5cuu.icu
 y97h32.store
 y9hlw51.osor1.com
 ya-support.com
@@ -42401,6 +42577,7 @@ youcinetv.app
 youcinetv.page.link
 youcy2222.codns.com
 youdad.ru
+youdao.space
 youdaoah.top
 youdaomjsyu.icu
 youdaoselw.icu
@@ -42619,6 +42796,7 @@ yzbngpf.com
 yzpgxoq.com
 yzsjwdhg.com
 yzsp3x.info
+yzvvb.net
 z.madagent.tm
 z00nn.one-platform-to-connect.group
 z0gg.me
@@ -43193,6 +43371,7 @@ zxewnsj.com
 zxg4jy1ssoynji24po.com
 zxgnbt.com
 zxjwwwvinm.duckdns.org
+zxkl.org
 zxlfsnkvr.com
 zxmdwqarf.com
 zxntbhqwe.com
