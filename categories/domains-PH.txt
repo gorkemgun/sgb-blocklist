@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 116170
-# Last change: 2026-12-31 15:22:44 UTC (sync mode: delta)
+# Records: 116188
+# Last change: 2026-12-31 21:54:07 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -4022,6 +4022,7 @@ a101-23nisanozel.com
 a101-aktuel-kapida.site
 a101-aktuel-kurumsal-satislari.xyz
 a101-aktuel.com
+a101-aldinaldin.shop
 a101-alisveris.com
 a101-alisveris.smacsepet.net
 a101-alisverisramazan.click
@@ -4671,6 +4672,7 @@ a1o1frsatlaribugunburda.blogspot.com
 a1o1fsuanozfelfrsat.blogdns.com
 a1o1halftaninflrsatlari.duckdns.org
 a1o1haziranfirsati.com
+a1o1hftninfrsltriyldizlari.duckdns.org
 a1o1i.net
 a1o1ileindirmegel.com
 a1o1indir.com
@@ -7285,6 +7287,7 @@ akyatidrimverc.vercel.app
 akyatirim-tr.cfd
 akyatirim.info
 akyatirim.online
+akyatirim.sol.site
 akyquiz.site
 al-a101.online
 al-app.com.tr
@@ -10238,6 +10241,7 @@ aroraonlinestore.com
 aroraorijinalparca.com
 aroraorijinalparcalari.com
 aroraparca.com
+aroraparcasatis.com
 arorasatisnoktasi.com
 aroraturkiyesatis.com
 aroraurunleri.com
@@ -14095,6 +14099,7 @@ bbtgov.top
 bbtruckings.net
 bbva0faiz.com
 bbvaaahizligiriiis4421.top
+bbvaaast.shop
 bbvabasvur.com.tr
 bbvafaizsizler.com
 bbvagaranti.ylbsifirsat-moblgir.com
@@ -20509,6 +20514,7 @@ carsambasabahi5-2.com
 carsgarenta.online
 carsigorta.site
 carsigortan.site
+carsim-avm-magaza.mysticgrebe514.chatgpt.site
 carslamla.com
 carsrandvuma.app
 carssentral.com
@@ -48389,6 +48395,7 @@ hisler-sizinle-yaklasip-sade-rahatlik-verir.com.tr
 hislerinkalbindebunlar.com
 hissebono.com
 hissedalgasi.com
+hissepaylasim.biz
 hissepetrol-tr.com
 hisseplatform-tr.com
 hissesepetim.com
@@ -67291,6 +67298,7 @@ migros-onlineextra.vercel.app
 migros-sanalalisveris.com.tr
 migros-sanalmarket.vercel.app
 migros-tr.com
+migros-yilbasi.ddns.net
 migros.bounceme.net
 migros.elevateinnovatepro.com
 migros.myddns.me
@@ -67830,6 +67838,7 @@ mobil-101.com.tr
 mobil-ak-eylulfirsati.click
 mobil-alisveris-indirimi-tr.sepetimde.store
 mobil-alisveris-online-extra-tr.101onlines.site
+mobil-alisveris-online-tr.s101cs.site
 mobil-alisveris-sepeti-tr.alisverissepeti.store
 mobil-alisveris-sepetim.pc.ci
 mobil-bahardenizv2denizbank.online
@@ -68134,6 +68143,7 @@ mobilsepetlerimtralimlar.online
 mobilsepetlerimtrservis.online
 mobilsepetlerin-alimlar-1.sbs
 mobilservis-34.sbs
+mobilservis-38.sbs
 mobilservis-43.sbs
 mobilservis-44.sbs
 mobilservis-61.sbs
@@ -70053,6 +70063,7 @@ navesensn.xyz
 navesenyn.xyz
 naveyun.com
 navi-happy.ink
+navi.ly
 naviakavtnvs.net
 navigatepreoccupied.top
 navigationconsecutive.top
@@ -74280,6 +74291,7 @@ onlineindianews.com
 onlineindirimgunlerin.com
 onlineindirimlersadeceonlineozel.online
 onlineindirimliurumler.com.tr
+onlineinsightpro.com
 onlineisbanknet.com
 onlineislem.luxurybrandsturkey.com
 onlineislemgarantihazirkredi.co.vu
@@ -74906,6 +74918,7 @@ oreversa.com
 orevision.click
 orevuc.com
 orfinkredi.com
+orfinkredi.net
 org-bitbuuyllogn.webflow.io
 organdeviation.top
 organforum.top
@@ -76213,6 +76226,7 @@ panelcik.org
 panelcik.us
 panelcik.xyz
 panelciler-1.xyz
+panelciler-2.xyz
 panelciler.xyz
 panelconviction.top
 panelexponential.top
@@ -89156,6 +89170,7 @@ sepet-onayi-25.sbs
 sepet-plus.online
 sepet-pttavm.com.tr
 sepet-pttavm.info.tr
+sepet-sizin.com.tr
 sepet-tedarikte.com
 sepet-yonet.online
 sepet101.top
@@ -100794,6 +100809,7 @@ tpetrolinvest.com
 tpetrul.life
 tpk-rndv-tkgg.online
 tpklekrk.web.app
+tpksvbdsg.art
 tpkulesrglm.click
 tplllerks.click
 tplmrpc.online
@@ -101025,6 +101041,7 @@ tr-sahibinden.com.tr
 tr-sarar.com
 tr-satis-kurumsal.com.tr
 tr-satis.com.tr
+tr-satisi.online
 tr-satislarimionaylamatr-2.online
 tr-satisofisi.com.tr
 tr-secure.com.tr
@@ -114434,6 +114451,7 @@ yil-snu-flrstlri-a1-01den.cfd
 yil68ozelvkf.com
 yilandaginakaryagmisbabus.com
 yilbasi-firsatlari.name.tr
+yilbasi-migros.myddns.me
 yilbasi-mujdesi-denizuyelere.ml
 yilbasi-mujdesi-denizuyelere.tk
 yilbasi-ogsaidat.tk

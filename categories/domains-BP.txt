@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Financial Phishing (BP)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=BP
-# Records: 261575
-# Last change: 2026-12-31 15:22:44 UTC (sync mode: delta)
+# Records: 261583
+# Last change: 2026-12-31 21:54:07 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-114848323232.cloud
@@ -38968,6 +38968,7 @@ biletbayisii.com
 biletigo.net.tr
 biletim.xyz
 biletindirme.com
+biletsorgulama.web.app
 biletwixe.net
 bilg1-check.free.nf
 bilgatesbileonayladix.online
@@ -78733,6 +78734,7 @@ e-sbe-tebde.click
 e-sbe-tebde.site
 e-sbimcell.net
 e-sbimcells.net
+e-sbm.online
 e-secure--paramguvende-get-sahibinden--com.tk
 e-secure-girisyap-sahibinden-com.tk
 e-secureget.online
@@ -153376,6 +153378,7 @@ konyaodeme3d.xyz
 konydyi.com
 konyyaakartdoldurr.net
 kooml-gov-qa.xyz
+koopcepte.org.tr
 kooperamtfmarket.dnsalias.com
 kooperamtfmarkettd.blogdns.com
 kooperamtfmarkettde.dnsdojo.com
@@ -162727,6 +162730,7 @@ migrosmarket.store
 migrosmarket.vip
 migrosmarketsanal.space
 migrosonlinekampanya.xyz
+migrosossanalmarket.duckdns.org
 migrossanalmarket.shop
 migrossanalmarketim.net
 migrossanalmarketim.vercel.app
@@ -188964,6 +188968,7 @@ ptt.govxc.cc
 ptt.govyr.cc
 ptt.govyu.vip
 ptt.gowt.top
+ptt.gptch.eu.cc
 ptt.guvenle-ode.sbs
 ptt.gvo1.top
 ptt.gzjzu.qpon
@@ -189798,6 +189803,7 @@ pttbankgirisyap.online
 pttbanki.com
 pttbasvurumonline.com
 pttbayisi-hgsdolum.tk
+pttbilet.store
 pttbireyselgiris.net
 pttbireyselgiris.org
 pttbiring.xyz
@@ -198863,6 +198869,7 @@ sahibinden-p.ilanlar-get-tr.com
 sahibinden-p.ml
 sahibinden-para-guven.com
 sahibinden-para-guvende.com
+sahibinden-para-guvende.gt.tc
 sahibinden-para-guvende.online
 sahibinden-para-guvende.xyz
 sahibinden-para-mguvende.online
@@ -232753,6 +232760,7 @@ uyapcezasorgulamasi.com
 uyapcezasorgusu.com
 uyapcezauzlasmasi.com
 uyapdava.com
+uyapdavalarim.xyz
 uyapdavasorgula.cfd
 uyapdavasorgula.com
 uyapdevlet.duckdns.org
