@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 116188
-# Last change: 2026-12-31 21:54:07 UTC (sync mode: delta)
+# Records: 116197
+# Last change: 2027-01-01 11:17:09 UTC (sync mode: full)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -12004,6 +12004,7 @@ avscarfilom.com
 avscarline.com
 avscarrent.genel-merkez.com.tr
 avscarrental.net
+avscars.net
 avscarsfilo.com
 avscarturkey.com
 avscarturkey.net
@@ -12121,6 +12122,7 @@ avsrezervasyon.com
 avsskiirala.com
 avsturkiye.com
 avsturkiyefilo.com
+avsviprent.com
 avsyaninda.com
 avtakip-websorgu.info
 avtakip.info
@@ -34848,6 +34850,7 @@ enuygun-aal.site
 enuygun-kiralama.com
 enuygun.rent
 enuygunalisveris.com
+enuygunarac.net
 enuygunaracinikirala.com
 enuygunfilo.com
 enuygunfilom.com
@@ -59722,6 +59725,7 @@ kocotomobil.com
 kocotomonlineodeme.com
 kocotorent.com
 kocotorent.net
+kocotorentcar.com
 kocotorentcars.com
 kocotorezervasyon.com
 kocplatform-set.com
@@ -59801,6 +59805,7 @@ kolaycaalissverisyap.com
 kolaycadevur.online
 kolaycadevur.store
 kolaycaodeme.com
+kolaycarskirala.com.tr
 kolaycasnedlkdmkdlrlr.duckdns.org
 kolaydegflsf.net
 kolaydiploma.com
@@ -67299,6 +67304,7 @@ migros-sanalalisveris.com.tr
 migros-sanalmarket.vercel.app
 migros-tr.com
 migros-yilbasi.ddns.net
+migros-yilbasiozel.myddns.me
 migros.bounceme.net
 migros.elevateinnovatepro.com
 migros.myddns.me
@@ -75707,6 +75713,7 @@ ozelsiplerinizkapinizakadar.sbs
 ozelsistem.cfd
 ozeltarifeler.com
 ozerpvc.com
+ozfilo.com
 ozguregitimv.org
 ozguregitimva.org
 ozguregitimvak.org
@@ -97109,6 +97116,7 @@ tarimmoalis.xyz
 tarimmrketkoop.giize.com
 tarimmsqae.net
 tarimorman-gov.weebly.com
+tarimozel.ddnsfree.com
 tarimsapetti2.ooguy.com
 tarimsgunlrskmp.duckdns.org
 tarimtarimurun.giize.com
@@ -99873,6 +99881,7 @@ tmoasdggdsdfdfgdsda.com
 tmofidanibb.net
 tmogov.online
 tmoiletisim.app
+tmoilkgunu.doomdns.com
 tmoislemlerimiz.net
 tmoislmwqsfmvals.net
 tmokasssrandevs.net
