@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - all categories
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain
-# Records: 489470
-# Last change: 2027-01-02 00:46:54 UTC (sync mode: delta)
+# Records: 489498
+# Last change: 2027-01-02 07:48:34 UTC (sync mode: delta)
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -42539,6 +42539,7 @@ aktifprbmonline.com
 aktifpromosyonlar.com
 aktifresmiprbgiris.com
 aktifsayfa.net
+aktifsepet.com.tr
 aktifsigortam.net
 aktifsikayetler.cf
 aktifsistem724.com
@@ -43908,6 +43909,7 @@ albarakakatilim.com
 albarakakatilim.prosad.org
 albarakakatilim.tk
 albarakakatilimi.tk
+albarakalogin.teb.com.se
 albarakam.com
 albarakamemnuniyetiniz.ml
 albarakamemnuniyetiniz.tk
@@ -45572,9 +45574,12 @@ alisveris-odemesepeti.com
 alisveris-odemesi.com
 alisveris-onay.com.tr
 alisveris-online-cep-extra-tr.101stores.site
+alisveris-online-cep-mobil-tr.lrs101.site
 alisveris-online-kampanya.fun
 alisveris-online-mobil-extra-tr.zashop3321.site
+alisveris-online-mobil-tr.101desite.site
 alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
+alisveris-online-ozel-mobil-extra-tr.101lerce.site
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
 alisveris-online-ozel-mobil-extra-tr.ozks443.site
 alisveris-online-ozel-sadece-mobilde-tr.101estras.site
@@ -59077,6 +59082,7 @@ avmogustoskampanyalari.online
 avmogustoskampanyalarii.online
 avmonines.com
 avmonlinep-tt.com
+avmonlinesiparislerim.com
 avmpromo.xyz
 avmptt.com
 avmpttonline.online
@@ -92435,6 +92441,7 @@ bsvrkmpnyaprmsynnnn.live
 bsvrkmpnyaprmsynnnn.pro
 bsvrkmpnyyprmsynnkrdi214785930.info
 bsvrkmpnyyprmsynnkrdi214785930.pro
+bsvrkpnpy42399.online
 bsvrkrdfrm.xyz
 bsvrlmiztki.sbs
 bsvrlrm-tok.com
@@ -131948,6 +131955,7 @@ dijiitalkanal452344234.sbs
 dijiitalkanal453426542631.sbs
 dijiitalkanal4563231.sbs
 dijiitalkanal53223.sbs
+dijiitalkanalgiris12632123.sbs
 dijiitallbbvva332.top
 dijiitallbbvvaa2351235.top
 dijiitallbbvvaa78945.top
@@ -147178,6 +147186,7 @@ ebebabasvurutabletdestegi.com
 ebebebebebebekkk.xyz
 ebebebebek.xyz
 ebebek-store.ir
+ebebek.antecharger.com
 ebebek.deepee.com
 ebebek.hediyegunleri.xyz
 ebebek.marckbikes.com
@@ -178591,6 +178600,7 @@ frstlrkcmzgbndeglds.shop
 frstlrkcrlmzhmnsndykl.org.tr
 frstlrkcrlmzhmnsndykla.online
 frstlrkmnpya85699.online
+frstlrkmpny45436.online
 frstlrkmpnyssbsvrrrprmoo.info
 frstlrkmpnyssbsvrrrprmoo.live
 frstlrnengzlgunleriyle.com
@@ -211863,6 +211873,7 @@ hemenonlinekredi.online
 hemenonlinesosyalkont.com
 hemenonlniislem.net
 hemenotoarackiralama.com
+hemenotocars.com
 hemenotokirala.net
 hemenotokiralama.net
 hemenotokiralama.online
@@ -268113,6 +268124,7 @@ kmpnyabsvbrrprmsynn147852.online
 kmpnyabsvbrrprmsynn147852.pro
 kmpnyabsvrgrntt.info
 kmpnyabsvronline.click
+kmpnyabsvrormsyn4235.online
 kmpnyabsvrr138213.click
 kmpnyabtmsnhiceylbz.giize.com
 kmpnyacklsbsvru.info
@@ -269342,6 +269354,7 @@ kokaina.org
 kokakola.ddns.net
 kokcbxaopb.duckdns.org
 kokfiloarackiralama.com
+kokinacicek.com
 kokinacicekcilik.com
 kokisalt.com
 koko1144.ddns.net
@@ -280112,6 +280125,7 @@ localservice.ddns.net
 localsurfer.buzz
 localvulgar.top
 locandasolagna.xyz
+locapanel.online
 locar.com
 locash.hopto.org
 locateadolescent.top
@@ -294092,6 +294106,7 @@ migros-hizla-tikla.com.tr
 migros-hizla-tikla.xyz
 migros-indirim.com.tr
 migros-mall.com
+migros-market.redirectme.net
 migros-marketcepte.vercel.app
 migros-marketsanal.vercel.app
 migros-mobilgiris.vercel.app
@@ -294101,6 +294116,7 @@ migros-online.vercel.app
 migros-onlineextra.vercel.app
 migros-sanal-marketim.vercel.app
 migros-sanalalisveris.com.tr
+migros-sanallq.ddns.net
 migros-sanalmarket.com.tr
 migros-sanalmarket.pro
 migros-sanalmarket.vercel.app
@@ -320675,8 +320691,11 @@ online-alisveris-mobil-extra-tr-cebinde.101bilgisi.site
 online-alisveris-mobil-ozel-extra-tr.101estra.site
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
 online-alisveris-mobil-ozel-tr.101serc.site
+online-alisveris-mobil-tr.birs101.site
 online-alisveris-mobil-tr.biza101.site
+online-alisveris-mobilde-tr.101de.site
 online-alisveris-mobilde-tr.101dese.site
+online-alisveris-mobilde-tr.stors101.site
 online-alisveris-ode.com.tr
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
@@ -320687,6 +320706,7 @@ online-alisveris-onayin66.sbs
 online-alisveris-onayin89.sbs
 online-alisveris-onayin92.sbs
 online-alisveris-onayli.org
+online-alisveris-ozel-cepte-tr.ops101.site
 online-alisveris-sadece-extra-mobil-tr.101bzza.site
 online-alisveris-sadece-extra-mobil-tr.101ok54.site
 online-alisveris-sahibinden.com
@@ -320814,6 +320834,7 @@ online-cekilisbasvuruonay.com
 online-cekls-ekrani.com
 online-cep-btk-duyuru.ml
 online-cep-btk-duyuru.tk
+online-cep-extra-alisveris-tr.mobls101.site
 online-cep-garanti-firsat-tr.cf
 online-cep-mobil-girisvakif-bank.ml
 online-cep-subesi-yapi-kredi-tr.cf
@@ -328668,6 +328689,7 @@ ozeldestekyardimipandem.online
 ozeldigitalhediyebance.net
 ozele-ozel-destek-bireysel-basvurular.xyz
 ozelekran4.abrdns.com
+ozelekran5.abrdns.com
 ozelekran6.abrdns.com
 ozelekran9.abrdns.com
 ozelesatisagustoskazanci.online
@@ -332521,6 +332543,7 @@ paramguvende-sahiibinden1.xyz
 paramguvende-sahilinden.com
 paramguvende-sahiniden.com
 paramguvende-sahlbinden.ga
+paramguvende-satis-get.online
 paramguvende-satisonline.xyz
 paramguvende-tr.com
 paramguvende-tr.online
@@ -344345,6 +344368,7 @@ prmosynnnbsvrrqnb.click
 prmosyonbasvr.click
 prmosyonbasvrlar.click
 prmsnykmpnyaagrnt.info
+prmsnynblknmbsa3543.online
 prmsnynkbmp412.online
 prmsnynkmpnyabasrvr6546.online
 prmsnynkmpnybsvr45.online
@@ -365588,6 +365612,7 @@ s-param-guvende-hizmet.com
 s-param-guvende-hizmeti.com
 s-param-guvende-ile-odeme-yap--com.tk
 s-param-guvende-ile-odemeyap-com.tk
+s-param-guvende-islemlerim-sa.com
 s-param-guvende-odeme-mobil.com
 s-param-guvende-odeme.com.tr
 s-param-guvende-online.epizy.com
@@ -427084,6 +427109,7 @@ ttkktktktkkt.site
 ttkl.cc
 ttklscksclsc.net
 ttkoop.duckdns.org
+ttkoopdansongunn.dvrdns.org
 ttkoopklylrysnh.dyndns-web.com
 ttkoopklylrysnhlyesle.homeftp.org
 ttkoopklylrysnhlyeslekrt.dontexist.com
@@ -480007,6 +480033,7 @@ yilsonndkrclr.cfd
 yilsonu-900tlkampanya-bireysel-online.tk
 yilsonu-aktuel.shop
 yilsonu-bireyselkampanya-isbak-online.ml
+yilsonu-cepteteb-kampanyalari.my-homeip.de
 yilsonu-enforum-bireysel-kampanya.ga
 yilsonu-hizlisepetkampanyasi.shop
 yilsonu-indirimleri.com
@@ -485501,6 +485528,7 @@ zinaatkampanyam.shop
 zinarhdlkkhl.com
 zinavolabs.store
 zincir-aktuel.net
+zincir.onlinebasvuru.yyuyy.com
 zinciretkinlik.online
 zincirmarketfirsatlari.com.tr
 zincirmarketfirsatlari.online
