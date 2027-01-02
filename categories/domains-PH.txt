@@ -1,7 +1,7 @@
 # T.C. Siber Guvenlik Baskanligi - Domain - Phishing (PH)
 # Source : https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH
-# Records: 116230
-# Last change: 2027-01-01 18:55:55 UTC (sync mode: delta)
+# Records: 116241
+# Last change: 2027-01-02 00:46:54 UTC (sync mode: delta)
 0-0.coinbase-com.info
 0-bltstnal.net
 000-authent-777-serv-000.pages.dev
@@ -7694,6 +7694,7 @@ alisveris-kapida.app
 alisveris-kapinda.app
 alisveris-kapinizda.tv.tr
 alisveris-marketplace.online
+alisveris-migros.myddns.me
 alisveris-mobil-extra-tr.101geze.site
 alisveris-mobil-extra-tr.mobilalisveristr.top
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
@@ -8410,6 +8411,7 @@ ana-sayfa-web.biz
 ana1o1.net
 anaatasoy.online
 anabayiavis.com.tr
+anabayiotoplus.com
 anabsuzizsg.com
 anacrogynae.com
 anadexa.live
@@ -38520,6 +38522,7 @@ firsat-kapinda-devam-ediyor.online
 firsat-kazanmakicinhemenbasvur.com
 firsat-klimakampnya.site
 firsat-mbl.click
+firsat-migros.myddns.me
 firsat-ode.com
 firsat-oncedensize-geldi.xyz
 firsat-online-kacmaz.com.tr
@@ -57660,6 +57663,7 @@ karacasales.shop
 karacasell.shop
 karacasepet.homes
 karacasepet.shop
+karacaseppete.dns.army
 karacashop.club
 karacashop.homes
 karacashopping.homes
@@ -58444,6 +58448,7 @@ kespola.surf
 kessml.com
 kestrelbreeze.site
 kesvandrel-tr.com
+ketasola.dns.army
 ketatolaras.dns.army
 ketencicek.com
 ketepenksa.icu
@@ -80831,6 +80836,7 @@ ptt.govcza.help
 ptt.govsf.life
 ptt.govsk.homes
 ptt.govsm.homes
+ptt.gptmb.eu.cc
 ptt.gptoc.eu.cc
 ptt.gunsg.eu.cc
 ptt.homes
@@ -87639,6 +87645,7 @@ sancaklarhomes.com
 sancaktanek.gleeze.com
 sanchar6t.in
 sanchez.tr
+sanchezz.online
 sanco.it
 sanctionaffixation.top
 sanctionalloy.top
@@ -97172,6 +97179,7 @@ tarmkoopmarhgh.blogdns.com
 tarmkoopmarhghdaakt.blogdns.com
 tarmkoopmarhghdaaktto.blogdns.com
 tarmkoopmarkdgh.from-ia.com
+tarmkoopmarkeonlcvcv.blogsite.org
 tarmkoopmarket-onl.blogdns.com
 tarmkoopmarketccv.blogdns.com
 tarmkoopmarketcecev.blogdns.com
@@ -97252,6 +97260,7 @@ tarmkopmarksgruyyu.hobby-site.org
 tarmkopmarkskkgruysglylt.endoftheinternet.org
 tarmkopmarksleyleyley.dynalias.org
 tarmkopmarkvcc.blogdns.com
+tarmkopmarskncv.blogspot.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkopmsrkdf.is-a-llama.com
 tarmkopmsrrkdfleeykayade.endofinternet.org
@@ -100035,6 +100044,7 @@ togg-e.com
 togg-finans-kredim.com
 togg-finansman.com
 togg-hizlisiparis.xyz
+togg-kampanya.com
 togg-kredim.com
 togg-nato-ozel-cekilis.space
 togg-nato-ozel-cekilis.xyz
@@ -106182,6 +106192,7 @@ vakifzamani.tk
 vakiifbnk.com
 vakiifiphone13hediyeleri2022.com
 vakiifiphone13hediyelerim2022.com
+vakiiifbn.com
 vakitdigital-ozelkampanya.xyz
 vakitdigital-ozelsistem.xyz
 vakkfff.com.tr
